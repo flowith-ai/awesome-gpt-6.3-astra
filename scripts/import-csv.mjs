@@ -4,12 +4,14 @@
 //          demo_or_other_url, likes, retweets, replies, views, created_at_cst, summary_zh, tweet_text
 // - A post already in the data (same status id) keeps everything it has; the CSV only fills what is missing
 //   (category, rank, mp4, code and demo links).
-// - New posts get the author's own words as their text (an excerpt of tweet_text) in both languages. From
+// - New posts get a short quote of the author's own words (at most 25 words) as their title and text in both
+//   languages, shown in quotes until someone rewrites them in our words (wording: "ours"; see CONTRIBUTING.md). Tools
+//   the post's own text names (Three.js, Blender, Suno…) are added to tools (lib.mjs toolsInText). From
 //   summary_zh only the bracketed tags are kept: tools, models compared, and the author's own time and cost
 //   (dropped when the number is not in the post). Run node scripts/refresh.mjs next to set flags.
 // Then run node scripts/refresh.mjs for numbers, covers and exact times.
 import fs from 'node:fs';
-import { loadData, saveData, postId, excerpt, firstSentence, fromSummary } from './lib.mjs';
+import { loadData, saveData, postId, firstSentence, fromSummary, proofQuote, quoteWords, toolsInText, QUOTE_WORDS } from './lib.mjs';
 
 const args = process.argv.slice(2);
 const opt = (k, d) => { const i = args.indexOf(k); return i >= 0 ? args[i + 1] : d; };
@@ -38,12 +40,6 @@ const cstToUtc = (s) => new Date(s.replace(' ', 'T') + ':00+08:00').toISOString(
 const num = (s) => (s === '' ? null : Number(String(s).replace(/,/g, '')));
 const kebab = (s) => s.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
 const link = (en, zh, url) => ({ label: { en, zh }, url });
-// The sentence that says 6.3, so the proof is the author's own words.
-function proofOf(text) {
-  const clean = String(text).replace(/https?:\/\/t\.co\/\S+/g, '').replace(/\s+/g, ' ').trim();
-  const parts = clean.split(/(?<=[.!?。！？])\s+/);
-  return excerpt(parts.find((s) => /6\.3/.test(s)) || clean, 240);
-}
 
 const data = loadData();
 const rows = parseCsv(fs.readFileSync(file, 'utf8').replace(/^﻿/, ''));
@@ -85,10 +81,11 @@ for (const r of rows) {
     stats: { views, likes, reposts: num(r.retweets), replies: num(r.replies), at: null, from: SOURCE },
     video: null,
     media: { cover: null, mp4: r.video_url || null },
-    proof: proofOf(r.tweet_text),
-    title: { en: firstSentence(r.tweet_text, 90), zh: firstSentence(r.tweet_text, 90) },
-    what: { en: excerpt(r.tweet_text, 240), zh: excerpt(r.tweet_text, 240) },
-    tools: tags.tools, vs: tags.vs, authorSays: tags.authorSays, links: extra, related: [],
+    // The sentence that says 6.3, so the proof is the author's own words; everything quoted stays short.
+    proof: proofQuote(r.tweet_text),
+    title: { en: quoteWords(firstSentence(r.tweet_text, 90), QUOTE_WORDS), zh: quoteWords(firstSentence(r.tweet_text, 90), QUOTE_WORDS) },
+    what: { en: quoteWords(r.tweet_text, QUOTE_WORDS), zh: quoteWords(r.tweet_text, QUOTE_WORDS) },
+    tools: [...tags.tools, ...toolsInText(r.tweet_text, tags.tools)], vs: tags.vs, authorSays: tags.authorSays, links: extra, related: [],
     flowith: { state: 'idea', alike: [] },
     board: { export: false },
     flags: [],

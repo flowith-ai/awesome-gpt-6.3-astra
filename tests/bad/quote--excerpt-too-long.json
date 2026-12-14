@@ -1,0 +1,70 @@
+{
+  "id": "example-user-121921",
+  "category": "3d",
+  "rank": 250,
+  "added": "2026-12-12",
+  "source": "dk-1212",
+  "x": {
+    "url": "https://x.com/example_user/status/2131468152685121921",
+    "handle": "@example_user",
+    "name": "Example User",
+    "posted": "2026-12-10T12:00:00Z"
+  },
+  "stats": {
+    "views": 800,
+    "likes": 20,
+    "reposts": 10,
+    "replies": 4,
+    "at": "2026-12-12T03:12:03Z",
+    "from": "x"
+  },
+  "video": {
+    "seconds": 60,
+    "width": 3840,
+    "height": 1608
+  },
+  "media": {
+    "cover": "https://pbs.twimg.com/amplify_video_thumb/1/img/a.jpg",
+    "mp4": "https://video.twimg.com/amplify_video/1/vid/avc1/1920x1080/a.mp4?tag=16"
+  },
+  "proof": "Welcome to GPT-6.3 Astra! The first demo I want to show you is a Blender scene.",
+  "title": {
+    "en": "Insane. GPT-6.3 Astra made this.",
+    "zh": "Insane. GPT-6.3 Astra made this."
+  },
+  "what": {
+    "en": "word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word",
+    "zh": "word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word word"
+  },
+  "tools": [
+    "Blender"
+  ],
+  "vs": [
+    "Opus 5.6"
+  ],
+  "authorSays": [
+    {
+      "en": "Built in 4 hours",
+      "zh": "搭了 4 小时"
+    }
+  ],
+  "links": [],
+  "related": [],
+  "flowith": {
+    "state": "idea",
+    "alike": [
+      "castle-at-sunset"
+    ],
+    "remake": {
+      "status": "wanted"
+    }
+  },
+  "board": {
+    "export": false
+  },
+  "flags": [
+    "pre-release",
+    "below-bar"
+  ],
+  "caveats": ""
+}

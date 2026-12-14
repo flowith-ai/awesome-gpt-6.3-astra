@@ -3,30 +3,20 @@
 
 # Awesome GPT‑6.3 Astra
 
-**2,908 things people made with GPT‑6.3 Astra and posted on X, and 46 resources to make your own.**<br>
+**2,906 things people made with GPT‑6.3 Astra and posted on X, 366 of them with code, a demo, a prompt or a recipe to start from, and 46 resources to make your own.**<br>
 Every card shows the post's own cover and links the original post, the MP4, and the code or demo when there is one.
 
-**Updated as new works appear on X.** ⭐ Star or 👀 Watch the repo to see new ones first.
+**New works are added as they appear on X, and the numbers are re-read every day.** ⭐ Star or 👀 Watch the repo to see new ones first.
 
-### 🧰 Make your own, all on Flowith
+Want to make one? [Flowith](https://flowith.io/?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=header) runs Codex with GPT‑6.3 Astra, Blender on a cloud Mac, and the top image, video and music models, on one canvas. **[▶ Start on Flowith](https://flowith.io/blank?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=header-start)**
 
-1 in 5 of the works here that name their tools also used a separate AI tool for pictures, clips, voice or music (Suno, Nano Banana, Higgsfield, Seedance, ElevenLabs…), on top of a coding agent and often Blender. [Flowith](https://flowith.io/?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=studio) puts all of it on one canvas:
+[简体中文](README.zh-CN.md) · [🔧 Ready to rebuild](#rebuild) · [🧱 By stack](#stacks) · [📊 What the works tell us](INSIGHTS.md) · [📚 Resources](RESOURCES.md) · [🤖 For agents](#agents) · [Changelog](CHANGELOG.md) · [Add a project](CONTRIBUTING.md)
 
-| 💻 Code | 🧊 3D and rendering | 🎬 Pictures, video, voice and music |
-|:---|:---|:---|
-| Codex with GPT‑6.3 Astra, and Claude Code | A Mac in the cloud for every run, with Blender, a terminal and a browser | The top models in one place: GPT Image, Nano Banana, Seedream, Seedance, Kling, Veo |
-
-What each step makes lands on the same canvas, ready for the next. Nothing to install.
-
-**[▶ Start a project on Flowith](https://flowith.io/blank?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=studio-start)** · **[💻 Codex and Claude Code on Flowith](https://flowith.io/canvas/claude-code?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=studio-codex)** · **[🤖 Using Codex or Claude Code already? Add Flowith to it](https://flowith.io/agent?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=studio-agent)**
-
-[简体中文](README.zh-CN.md) · [📚 Resources](RESOURCES.md) · [🤖 For agents](#agents) · [Flowith Community](https://flowith.io/community?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=header) · [Changelog](CHANGELOG.md) · [Add a project](CONTRIBUTING.md)
-
-<sub>2,908 projects · sorted by engagement · numbers read from X between Dec 12, 15:58 UTC and Dec 13, 17:02 UTC</sub>
+<sub>2,906 projects · sorted by engagement · numbers read from X between Dec 13, 16:49 UTC and Dec 13, 17:02 UTC</sub>
 
 <sub>🎬 [Audio, video &amp; multimodal](cases/av.md) · ⚖️ [Model comparisons](cases/compare.md) · 🧊 [3D &amp; physics](cases/3d.md) · 🎮 [Games &amp; interactive](cases/games.md) · 🖥️ [Front-end UI &amp; web design](cases/ui.md) · 🤖 [Agents &amp; automation](cases/agents.md) · 🎨 [Creative visuals, SVG &amp; shaders](cases/visuals.md) · 🚀 [Official launch &amp; benchmark demos](cases/official.md) · ⚙️ [Code engineering &amp; algorithms](cases/engineering.md) · 📊 [Data visualization &amp; animation](cases/dataviz.md) · 🧪 [Education &amp; science simulations](cases/education.md) · ✨ [More standouts](cases/more.md)</sub>
 
-<sub>🆕 This week (Dec 14): recipes for 25 hot cases · 1,845 new works (2,908 in all) · a skill so your agent can search it · [Changelog →](CHANGELOG.md)</sub>
+<sub>🆕 This week (Dec 14): every work described in our own words, in English and Chinese · what you can rebuild, by stack · what the works tell us · recipes for 25 hot cases · 1,845 new works (2,908 in all) · [Changelog →](CHANGELOG.md)</sub>
 
 </div>
 
@@ -38,19 +28,22 @@ What each step makes lands on the same canvas, ready for the next. Nothing to in
 <td width="33%" valign="top">
 <a href="https://x.com/OpenAI/status/2131466959531442389"><img src="https://pbs.twimg.com/media/HZSqUCta8AA8gsE.jpg" width="260" alt="The launch film 6.3 Astra made itself"></a><br>
 <b><a href="https://x.com/OpenAI/status/2131466959531442389">The launch film 6.3 Astra made itself</a></b><br>
+<sub><code>📖 Recipe</code></sub><br>
 <sub><a href="https://x.com/OpenAI">@OpenAI</a> · 18.7M views · 90.3K likes · Dec 11</sub><br>
 <sub><a href="https://x.com/OpenAI/status/2131466959531442389">Post</a> · <a href="https://video.twimg.com/amplify_video/2131461993253273600/vid/avc1/1920x1080/1-DO9Bta6hp_8Dem.mp4">▶ Watch (MP4)</a> · <a href="https://openai.com/index/introducing-gpt-6-3-astra/">Demo</a> · <a href="https://github.com/flowith-ai/awesome-gpt-6.3-astra/blob/main/skills/gpt-6-3-astra-cases/recipes/gpt-6-3-astra-launch-film.md">📖 Recipe</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/xikhar/status/2131710174582960467"><img src="https://pbs.twimg.com/amplify_video_thumb/2131709398519336960/img/51x6o_nHbwnjgIw5.jpg" width="260" alt="GPT 6.3 Astra."></a><br>
-<b><a href="https://x.com/xikhar/status/2131710174582960467">“GPT 6.3 Astra.”</a></b><br>
+<a href="https://x.com/xikhar/status/2131710174582960467"><img src="https://pbs.twimg.com/amplify_video_thumb/2131709398519336960/img/51x6o_nHbwnjgIw5.jpg" width="260" alt="A 12-hour Unreal, fal and Blender preview"></a><br>
+<b><a href="https://x.com/xikhar/status/2131710174582960467">A 12-hour Unreal, fal and Blender preview</a></b><br>
+<sub><code>📖 Recipe</code></sub><br>
 <sub><b>How it was made</b>: Unreal Engine, fal, Blender · author says: 12 hours of work</sub><br>
 <sub><a href="https://x.com/xikhar">@xikhar</a> · 9.86M views · 40.2K likes · Dec 12</sub><br>
 <sub><a href="https://x.com/xikhar/status/2131710174582960467">Post</a> · <a href="https://video.twimg.com/amplify_video/2131709398519336960/vid/avc1/1920x1080/Ft0wmp2EpYnzIVfR.mp4">▶ Watch (MP4)</a> · <a href="https://github.com/flowith-ai/awesome-gpt-6.3-astra/blob/main/skills/gpt-6-3-astra-cases/recipes/xikhar-960467.md">📖 Recipe</a> · <a href="https://flowith.io/community/x/xikhar-960467?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=xikhar-960467"><b>Make one like it on Flowith</b></a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/Elizaveta_ai/status/2131841074440118479"><img src="https://pbs.twimg.com/amplify_video_thumb/2131841008300101632/img/EgRuwue5uhBOBeKM.jpg" width="260" alt="This is wild."></a><br>
-<b><a href="https://x.com/Elizaveta_ai/status/2131841074440118479">“This is wild.”</a></b><br>
+<a href="https://x.com/Elizaveta_ai/status/2131841074440118479"><img src="https://pbs.twimg.com/amplify_video_thumb/2131841008300101632/img/EgRuwue5uhBOBeKM.jpg" width="260" alt="A dog that disappears when you pause"></a><br>
+<b><a href="https://x.com/Elizaveta_ai/status/2131841074440118479">A dog that disappears when you pause</a></b><br>
+<sub><code>📖 Recipe</code></sub><br>
 <sub><a href="https://x.com/Elizaveta_ai">@Elizaveta_ai</a> · 6.57M views · 36.7K likes · Dec 12</sub><br>
 <sub><a href="https://x.com/Elizaveta_ai/status/2131841074440118479">Post</a> · <a href="https://video.twimg.com/amplify_video/2131841008300101632/vid/avc1/1206x1106/CMfs-95zuDjqouT_.mp4">▶ Watch (MP4)</a> · <a href="https://github.com/flowith-ai/awesome-gpt-6.3-astra/blob/main/skills/gpt-6-3-astra-cases/recipes/elizaveta-ai-118479.md">📖 Recipe</a> · <a href="https://flowith.io/community/x/elizaveta-ai-118479?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=elizaveta-ai-118479"><b>Make one like it on Flowith</b></a></sub>
 </td>
@@ -59,14 +52,16 @@ What each step makes lands on the same canvas, ready for the next. Nothing to in
 <td width="33%" valign="top">
 <a href="https://x.com/mattshumer_/status/2131474253505573013"><img src="https://pbs.twimg.com/amplify_video_thumb/2131474037519921152/img/wh2qEhDb9W9OmStM.jpg" width="260" alt="A destruction game from one prompt"></a><br>
 <b><a href="https://x.com/mattshumer_/status/2131474253505573013">A destruction game from one prompt</a></b><br>
+<sub><code>📖 Recipe</code> <code>▶ Live demo</code></sub><br>
 <sub><i>The author's X bio lists an investment in Spawn, where the game is hosted.</i></sub><br>
 <sub><b>How it was made</b>: author says: Made in one go (“one-shotted”)</sub><br>
 <sub><a href="https://x.com/mattshumer_">@mattshumer_</a> · 6.07M views · 16.6K likes · Dec 11</sub><br>
 <sub><a href="https://x.com/mattshumer_/status/2131474253505573013">Post</a> · <a href="https://video.twimg.com/amplify_video/2131474037519921152/vid/avc1/3022x1586/ECSwMM4SeIe6iOCj.mp4">▶ Watch (MP4)</a> · <a href="https://www.spawn.co/@mattshumer/aftershock">Play it</a> · <a href="https://www.youtube.com/watch?v=-pgxbOjHsNA">YouTube</a> · <a href="https://github.com/flowith-ai/awesome-gpt-6.3-astra/blob/main/skills/gpt-6-3-astra-cases/recipes/aftershock-destruction-game.md">📖 Recipe</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/Dimillian/status/2131676819099361417"><img src="https://pbs.twimg.com/amplify_video_thumb/2131676259318939648/img/QWalpnq3MUB8JRuK.jpg" width="260" alt="Here is probably the most impressive demo you can experience right in your…"></a><br>
-<b><a href="https://x.com/Dimillian/status/2131676819099361417">“Here is probably the most impressive demo you can experience right in your browser…”</a></b><br>
+<a href="https://x.com/Dimillian/status/2131676819099361417"><img src="https://pbs.twimg.com/amplify_video_thumb/2131676259318939648/img/QWalpnq3MUB8JRuK.jpg" width="260" alt="Afterlight, a global illumination demo in the browser"></a><br>
+<b><a href="https://x.com/Dimillian/status/2131676819099361417">Afterlight, a global illumination demo in the browser</a></b><br>
+<sub><code>📖 Recipe</code></sub><br>
 <sub><b>How it was made</b>: author says: Started as a cleanroom global illumination build</sub><br>
 <sub><a href="https://x.com/Dimillian">@Dimillian</a> · 1.28M views · 11.4K likes · Dec 12</sub><br>
 <sub><a href="https://x.com/Dimillian/status/2131676819099361417">Post</a> · <a href="https://video.twimg.com/amplify_video/2131676259318939648/vid/avc1/3840x2160/z8vNYd89lhydwT0X.mp4">▶ Watch (MP4)</a> · <a href="https://github.com/flowith-ai/awesome-gpt-6.3-astra/blob/main/skills/gpt-6-3-astra-cases/recipes/dimillian-361417.md">📖 Recipe</a> · <a href="https://flowith.io/community/x/dimillian-361417?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=dimillian-361417"><b>Make one like it on Flowith</b></a></sub>
@@ -82,21 +77,23 @@ What each step makes lands on the same canvas, ready for the next. Nothing to in
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://x.com/norio/status/2131707015533871262"><img src="https://pbs.twimg.com/amplify_video_thumb/2131705034618687488/img/QBH0ZxNgX7XSuPoT.jpg" width="260" alt="GPT-6.3 Astra (max) が40分弱で出してきたもの・・・さっき夕飯を食べる前に初手の指示を出しておいて、食べ終わって確認してみたら、一発でこれ…"></a><br>
-<b><a href="https://x.com/norio/status/2131707015533871262">“GPT-6.3 Astra (max) が40分弱で出してきたもの・・・さっき夕飯を食べる前に初手の指示を出しておいて、食べ終わって確認してみたら、一発でこれ…”</a></b><br>
+<a href="https://x.com/norio/status/2131707015533871262"><img src="https://pbs.twimg.com/amplify_video_thumb/2131705034618687488/img/QBH0ZxNgX7XSuPoT.jpg" width="260" alt="A Tokyo station platform in Three.js"></a><br>
+<b><a href="https://x.com/norio/status/2131707015533871262">A Tokyo station platform in Three.js</a></b><br>
+<sub><code>📖 Recipe</code></sub><br>
 <sub><b>How it was made</b>: Three.js · author says: Max setting; finished in under 40 minutes</sub><br>
 <sub><a href="https://x.com/norio">@norio</a> · 1.31M views · 9.4K likes · Dec 12</sub><br>
 <sub><a href="https://x.com/norio/status/2131707015533871262">Post</a> · <a href="https://video.twimg.com/amplify_video/2131705034618687488/vid/avc1/1920x1080/FhoRIlmLBWhXcTNN.mp4">▶ Watch (MP4)</a> · <a href="https://github.com/flowith-ai/awesome-gpt-6.3-astra/blob/main/skills/gpt-6-3-astra-cases/recipes/norio-871262.md">📖 Recipe</a> · <a href="https://flowith.io/community/x/norio-871262?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=norio-871262"><b>Make one like it on Flowith</b></a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/OpenAIDevs/status/2131467777986945381"><img src="https://pbs.twimg.com/media/HZR-9F9bcAADf1_.jpg" width="260" alt="GPT-6.3 Astra is our new flagship model for coding, professional work, and…"></a><br>
-<b><a href="https://x.com/OpenAIDevs/status/2131467777986945381">“GPT-6.3 Astra is our new flagship model for coding, professional work, and design.”</a></b><br>
+<a href="https://x.com/OpenAIDevs/status/2131467777986945381"><img src="https://pbs.twimg.com/media/HZR-9F9bcAADf1_.jpg" width="260" alt="OpenAI Devs launch video for GPT-6.3 Astra"></a><br>
+<b><a href="https://x.com/OpenAIDevs/status/2131467777986945381">OpenAI Devs launch video for GPT-6.3 Astra</a></b><br>
 <sub><a href="https://x.com/OpenAIDevs">@OpenAIDevs</a> · 2.31M views · 11.9K likes · Dec 11</sub><br>
 <sub><a href="https://x.com/OpenAIDevs/status/2131467777986945381">Post</a> · <a href="https://video.twimg.com/amplify_video/2131467717488328704/vid/avc1/1920x1080/hf4NLyiDB2HTZCLM.mp4?tag=16">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/sharifshameem/status/2131470229683548483"><img src="https://pbs.twimg.com/amplify_video_thumb/2131468268355637248/img/okEkGGGRp1eaJiaX.jpg" width="260" alt="6.3 Astra recreates the Sutro Baths in Blender"></a><br>
 <b><a href="https://x.com/sharifshameem/status/2131470229683548483">6.3 Astra recreates the Sutro Baths in Blender</a></b><br>
+<sub><code>📖 Recipe</code></sub><br>
 <sub><i>The author's X bio: “making models @openai”.</i></sub><br>
 <sub><b>How it was made</b>: Blender · author says: The model found historic building plans and hundreds of old photos…</sub><br>
 <sub><a href="https://x.com/sharifshameem">@sharifshameem</a> · 2.39M views · 14.9K likes · Dec 11</sub><br>
@@ -105,42 +102,46 @@ What each step makes lands on the same canvas, ready for the next. Nothing to in
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://x.com/matteodotsui/status/2131776178218561556"><img src="https://pbs.twimg.com/amplify_video_thumb/2131776092750913537/img/KqrX59CMlfsy_rso.jpg" width="260" alt="I made the most magical dark mode toggle you’ll see today Model: GPT-6.3 Astra"></a><br>
-<b><a href="https://x.com/matteodotsui/status/2131776178218561556">“I made the most magical dark mode toggle you’ll see today Model: GPT-6.3 Astra”</a></b><br>
+<a href="https://x.com/matteodotsui/status/2131776178218561556"><img src="https://pbs.twimg.com/amplify_video_thumb/2131776092750913537/img/KqrX59CMlfsy_rso.jpg" width="260" alt="A glass dark mode toggle"></a><br>
+<b><a href="https://x.com/matteodotsui/status/2131776178218561556">A glass dark mode toggle</a></b><br>
+<sub><code>📖 Recipe</code></sub><br>
 <sub><a href="https://x.com/matteodotsui">@matteodotsui</a> · 611K views · 10K likes · Dec 12</sub><br>
 <sub><a href="https://x.com/matteodotsui/status/2131776178218561556">Post</a> · <a href="https://video.twimg.com/amplify_video/2131776092750913537/vid/avc1/3840x2160/XOw_eTykq6zNxdVH.mp4">▶ Watch (MP4)</a> · <a href="https://github.com/flowith-ai/awesome-gpt-6.3-astra/blob/main/skills/gpt-6-3-astra-cases/recipes/matteodotsui-561556.md">📖 Recipe</a> · <a href="https://flowith.io/community/x/matteodotsui-561556?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=matteodotsui-561556"><b>Make one like it on Flowith</b></a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/MatthewBerman/status/2131483662709592168"><img src="https://pbs.twimg.com/amplify_video_thumb/2131483325835694080/img/1x9RnV1okX7XhD6d.jpg" width="260" alt="“Make the most AI-slop video you possibly can”"></a><br>
 <b><a href="https://x.com/MatthewBerman/status/2131483662709592168">“Make the most AI-slop video you possibly can”</a></b><br>
+<sub><code>📖 Recipe</code> <code>💬 Prompt</code></sub><br>
 <sub><b>How it was made</b>: author says: Prompt: “Make the most AI-slop video you possibly can”, and “No notes” · prompt: <i>“Make the most AI-slop video you possibly can”</i></sub><br>
 <sub><a href="https://x.com/MatthewBerman">@MatthewBerman</a> · 825K views · 9.3K likes · Dec 11</sub><br>
 <sub><a href="https://x.com/MatthewBerman/status/2131483662709592168">Post</a> · <a href="https://video.twimg.com/amplify_video/2131483325835694080/vid/avc1/1080x1920/5cHKICPQ-2_9VP92.mp4">▶ Watch (MP4)</a> · <a href="https://github.com/flowith-ai/awesome-gpt-6.3-astra/blob/main/skills/gpt-6-3-astra-cases/recipes/most-ai-slop-video-6-3.md">📖 Recipe</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/aimikoda/status/2131560823101546625"><img src="https://pbs.twimg.com/amplify_video_thumb/2131560308162383873/img/2lxWtyg69QfuW1SP.jpg" width="260" alt="Tried turning GPT-6.3 Astra into a lie detector."></a><br>
-<b><a href="https://x.com/aimikoda/status/2131560823101546625">“Tried turning GPT-6.3 Astra into a lie detector.”</a></b><br>
+<a href="https://x.com/aimikoda/status/2131560823101546625"><img src="https://pbs.twimg.com/amplify_video_thumb/2131560308162383873/img/2lxWtyg69QfuW1SP.jpg" width="260" alt="An attempt to use the model as a lie detector"></a><br>
+<b><a href="https://x.com/aimikoda/status/2131560823101546625">An attempt to use the model as a lie detector</a></b><br>
 <sub><a href="https://x.com/aimikoda">@aimikoda</a> · 1.97M views · 12.3K likes · Dec 12</sub><br>
 <sub><a href="https://x.com/aimikoda/status/2131560823101546625">Post</a> · <a href="https://video.twimg.com/amplify_video/2131560308162383873/vid/avc1/1920x1080/NyxtNq5PYDOn9XeW.mp4">▶ Watch (MP4)</a></sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://x.com/adrianabelarde/status/2131606865507414464"><img src="https://pbs.twimg.com/amplify_video_thumb/2131606757634183168/img/Blx9eGFVXOJ57AAg.jpg" width="260" alt="GPT-6.3 Astra one-shotted this btw"></a><br>
-<b><a href="https://x.com/adrianabelarde/status/2131606865507414464">“GPT-6.3 Astra one-shotted this btw”</a></b><br>
+<a href="https://x.com/adrianabelarde/status/2131606865507414464"><img src="https://pbs.twimg.com/amplify_video_thumb/2131606757634183168/img/Blx9eGFVXOJ57AAg.jpg" width="260" alt="Garden House, a floor plan that opens into a 3D house"></a><br>
+<b><a href="https://x.com/adrianabelarde/status/2131606865507414464">Garden House, a floor plan that opens into a 3D house</a></b><br>
+<sub><code>📖 Recipe</code></sub><br>
 <sub><b>How it was made</b>: author says: Made in one shot</sub><br>
 <sub><a href="https://x.com/adrianabelarde">@adrianabelarde</a> · 995K views · 8K likes · Dec 12</sub><br>
 <sub><a href="https://x.com/adrianabelarde/status/2131606865507414464">Post</a> · <a href="https://video.twimg.com/amplify_video/2131606757634183168/vid/avc1/3840x1954/l0x7_fly_XYGP9ue.mp4">▶ Watch (MP4)</a> · <a href="https://github.com/flowith-ai/awesome-gpt-6.3-astra/blob/main/skills/gpt-6-3-astra-cases/recipes/adrianabelarde-414464.md">📖 Recipe</a> · <a href="https://flowith.io/community/x/adrianabelarde-414464?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=adrianabelarde-414464"><b>Make one like it on Flowith</b></a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/theo/status/2131469258349818179"><img src="https://pbs.twimg.com/amplify_video_thumb/2131468711362252800/img/AhKN3kf-1N7TLcn4.jpg" width="260" alt="GPT-6.3 Astra is the best model ever made."></a><br>
-<b><a href="https://x.com/theo/status/2131469258349818179">“GPT-6.3 Astra is the best model ever made.”</a></b><br>
+<a href="https://x.com/theo/status/2131469258349818179"><img src="https://pbs.twimg.com/amplify_video_thumb/2131468711362252800/img/AhKN3kf-1N7TLcn4.jpg" width="260" alt="Theo's 23-minute video on GPT-6.3 Astra"></a><br>
+<b><a href="https://x.com/theo/status/2131469258349818179">Theo's 23-minute video on GPT-6.3 Astra</a></b><br>
 <sub><a href="https://x.com/theo">@theo</a> · 1.75M views · 10.3K likes · Dec 11</sub><br>
 <sub><a href="https://x.com/theo/status/2131469258349818179">Post</a> · <a href="https://video.twimg.com/amplify_video/2131468711362252800/vid/avc1/3840x2160/beoJC4yBYTh1ZEmi.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/skirano/status/2131468244158726622"><img src="https://pbs.twimg.com/amplify_video_thumb/2131466621113769984/img/q5mB70q-CNTTHPx4.jpg" width="260" alt="A racing game from one prompt, built over 24 hours"></a><br>
 <b><a href="https://x.com/skirano/status/2131468244158726622">A racing game from one prompt, built over 24 hours</a></b><br>
+<sub><code>📖 Recipe</code></sub><br>
 <sub><i>Posted five minutes after the release, so it was built with access before launch.</i></sub><br>
 <sub><b>How it was made</b>: author says: One prompt, 24 hours of work in “persistence mode”</sub><br>
 <sub><a href="https://x.com/skirano">@skirano</a> · 660K views · 6.6K likes · Dec 11</sub><br>
@@ -151,44 +152,47 @@ What each step makes lands on the same canvas, ready for the next. Nothing to in
 <td width="33%" valign="top">
 <a href="https://x.com/Dimillian/status/2131468152685121921"><img src="https://pbs.twimg.com/amplify_video_thumb/2131286426536792064/img/DxmP4aAt6yYkazbw.jpg" width="260" alt="6.3 Astra rebuilds the Crystal Palace in Blender"></a><br>
 <b><a href="https://x.com/Dimillian/status/2131468152685121921">6.3 Astra rebuilds the Crystal Palace in Blender</a></b><br>
+<sub><code>📖 Recipe</code></sub><br>
 <sub><i>The author's X bio: “Developer Experience, Codex @OpenAI”.</i></sub><br>
 <sub><b>How it was made</b>: Blender · author says: “One of the most impressive Blender scenes I ever saw a model…</sub><br>
 <sub><a href="https://x.com/Dimillian">@Dimillian</a> · 847K views · 7K likes · Dec 11</sub><br>
 <sub><a href="https://x.com/Dimillian/status/2131468152685121921">Post</a> · <a href="https://video.twimg.com/amplify_video/2131286426536792064/vid/avc1/3840x1608/dYgVMHcPYODKeDGC.mp4">▶ Watch (MP4)</a> · <a href="https://github.com/flowith-ai/awesome-gpt-6.3-astra/blob/main/skills/gpt-6-3-astra-cases/recipes/crystal-palace-blender-6-3.md">📖 Recipe</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/TokenGremlin/status/2131546330287784256"><img src="https://pbs.twimg.com/amplify_video_thumb/2131546136460537856/img/5adVTRQ3ozlDhAUa.jpg" width="260" alt="I'm speechless."></a><br>
-<b><a href="https://x.com/TokenGremlin/status/2131546330287784256">“I'm speechless.”</a></b><br>
+<a href="https://x.com/TokenGremlin/status/2131546330287784256"><img src="https://pbs.twimg.com/amplify_video_thumb/2131546136460537856/img/5adVTRQ3ozlDhAUa.jpg" width="260" alt="A Three.js browser game with 80 Blender meshes"></a><br>
+<b><a href="https://x.com/TokenGremlin/status/2131546330287784256">A Three.js browser game with 80 Blender meshes</a></b><br>
+<sub><code>▶ Live demo</code></sub><br>
 <sub><b>How it was made</b>: Python, Blender, Three.js · author says: Took 50 minutes, using 2% of the Pro plan quota</sub><br>
 <sub><a href="https://x.com/TokenGremlin">@TokenGremlin</a> · 1.83M views · 8.4K likes · Dec 12</sub><br>
 <sub><a href="https://x.com/TokenGremlin/status/2131546330287784256">Post</a> · <a href="https://video.twimg.com/amplify_video/2131546136460537856/vid/avc1/2560x1440/43aRn2v3iO0OF-wc.mp4">▶ Watch (MP4)</a> · <a href="https://blackrain-last-district-7gz.tokengremlin.chatgpt.site">Demo</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/ChatGPT/status/2131482018211140040"><img src="https://pbs.twimg.com/amplify_video_thumb/2131481596868100097/img/26dhyxruuT2GZR5m.jpg" width="260" alt="GPT-6.3 Astra is all you need."></a><br>
-<b><a href="https://x.com/ChatGPT/status/2131482018211140040">“GPT-6.3 Astra is all you need.”</a></b><br>
+<a href="https://x.com/ChatGPT/status/2131482018211140040"><img src="https://pbs.twimg.com/amplify_video_thumb/2131481596868100097/img/26dhyxruuT2GZR5m.jpg" width="260" alt="ChatGPT's comparison of GPT-6.3 Astra and GPT-6.2"></a><br>
+<b><a href="https://x.com/ChatGPT/status/2131482018211140040">ChatGPT's comparison of GPT-6.3 Astra and GPT-6.2</a></b><br>
 <sub><a href="https://x.com/ChatGPT">@ChatGPT</a> · 842K views · 10.5K likes · Dec 11</sub><br>
 <sub><a href="https://x.com/ChatGPT/status/2131482018211140040">Post</a> · <a href="https://video.twimg.com/amplify_video/2131481596868100097/vid/avc1/1920x1080/NVwDE_RBUPKx-x_w.mp4">▶ Watch (MP4)</a> · <a href="https://openai.com/index/introducing-gpt-6-3-astra/">Demo</a></sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://x.com/FrenchRapUS/status/2131824202516947186"><img src="https://pbs.twimg.com/amplify_video_thumb/2131823855551262720/img/agbC0Cy-gTEFVY40.jpg" width="260" alt="🚨 L’AVENIR VA ÊTRE TERRIFIANT !"></a><br>
-<b><a href="https://x.com/FrenchRapUS/status/2131824202516947186">“🚨 L’AVENIR VA ÊTRE TERRIFIANT !”</a></b><br>
+<a href="https://x.com/FrenchRapUS/status/2131824202516947186"><img src="https://pbs.twimg.com/amplify_video_thumb/2131823855551262720/img/agbC0Cy-gTEFVY40.jpg" width="260" alt="A realistic futuristic game in the style of GTA"></a><br>
+<b><a href="https://x.com/FrenchRapUS/status/2131824202516947186">A realistic futuristic game in the style of GTA</a></b><br>
 <sub><i>Shared by @FrenchRapUS; someone else made it.</i></sub><br>
 <sub><b>How it was made</b>: author says: Made in 12 hours</sub><br>
 <sub><a href="https://x.com/FrenchRapUS">@FrenchRapUS</a> · 726K views · 5.7K likes · Dec 12</sub><br>
 <sub><a href="https://x.com/FrenchRapUS/status/2131824202516947186">Post</a> · <a href="https://video.twimg.com/amplify_video/2131823855551262720/vid/avc1/1180x652/UHyO7XaC-meQJ70E.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/studio_yebisu/status/2131579293029597259"><img src="https://pbs.twimg.com/amplify_video_thumb/2131579184141185025/img/qwXyeJ6WtQ8EdRGQ.jpg" width="260" alt="GPT-6.3-Astraで作った、私の全力全開の日本ではまだ誰もやってない驚かせ映像をお見せするぜ。"></a><br>
-<b><a href="https://x.com/studio_yebisu/status/2131579293029597259">“GPT-6.3-Astraで作った、私の全力全開の日本ではまだ誰もやってない驚かせ映像をお見せするぜ。”</a></b><br>
-<sub><b>How it was made</b>: C++ · author says: Written in C++, no live footage</sub><br>
+<a href="https://x.com/studio_yebisu/status/2131579293029597259"><img src="https://pbs.twimg.com/amplify_video_thumb/2131579184141185025/img/qwXyeJ6WtQ8EdRGQ.jpg" width="260" alt="A 19-shot film rendered in C++"></a><br>
+<b><a href="https://x.com/studio_yebisu/status/2131579293029597259">A 19-shot film rendered in C++</a></b><br>
+<sub><code>📖 Recipe</code></sub><br>
+<sub><b>How it was made</b>: C++, Three.js · author says: Written in C++, no live footage</sub><br>
 <sub><a href="https://x.com/studio_yebisu">@studio_yebisu</a> · 502K views · 5.2K likes · Dec 12</sub><br>
 <sub><a href="https://x.com/studio_yebisu/status/2131579293029597259">Post</a> · <a href="https://video.twimg.com/amplify_video/2131579184141185025/vid/avc1/2160x1080/eoEhFojsTU3dKFTz.mp4">▶ Watch (MP4)</a> · <a href="https://github.com/flowith-ai/awesome-gpt-6.3-astra/blob/main/skills/gpt-6-3-astra-cases/recipes/studio-yebisu-597259.md">📖 Recipe</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/Nostroah/status/2131796004521603208"><img src="https://pbs.twimg.com/amplify_video_thumb/2131795437103329280/img/j7m4qmHWrIfvTtQB.jpg" width="260" alt="This is unbelievable."></a><br>
-<b><a href="https://x.com/Nostroah/status/2131796004521603208">“This is unbelievable.”</a></b><br>
+<a href="https://x.com/Nostroah/status/2131796004521603208"><img src="https://pbs.twimg.com/amplify_video_thumb/2131795437103329280/img/j7m4qmHWrIfvTtQB.jpg" width="260" alt="A video breakdown of one of the author's favorite songs"></a><br>
+<b><a href="https://x.com/Nostroah/status/2131796004521603208">A video breakdown of one of the author's favorite songs</a></b><br>
 <sub><b>How it was made</b>: author says: Made on the first try</sub><br>
 <sub><a href="https://x.com/Nostroah">@Nostroah</a> · 428K views · 5.2K likes · Dec 12</sub><br>
 <sub><a href="https://x.com/Nostroah/status/2131796004521603208">Post</a> · <a href="https://video.twimg.com/amplify_video/2131795437103329280/vid/avc1/2160x2700/8IDEIPNrtbfz2b2X.mp4">▶ Watch (MP4)</a></sub>
@@ -198,43 +202,47 @@ What each step makes lands on the same canvas, ready for the next. Nothing to in
 <td width="33%" valign="top">
 <a href="https://x.com/theo/status/2131472985521607127"><img src="https://pbs.twimg.com/amplify_video_thumb/2131472570616872960/img/RR8bFsgGu0tM-SBu.jpg" width="260" alt="Slopwater, an underwater game you can play in the browser"></a><br>
 <b><a href="https://x.com/theo/status/2131472985521607127">Slopwater, an underwater game you can play in the browser</a></b><br>
+<sub><code>📖 Recipe</code> <code>▶ Live demo</code></sub><br>
 <sub><i>Posted 24 minutes after the release, so it was built with access before launch.</i></sub><br>
 <sub><b>How it was made</b>: author says: “A genuinely good game I have spent hours playing”</sub><br>
 <sub><a href="https://x.com/theo">@theo</a> · 798K views · 9.1K likes · Dec 11</sub><br>
 <sub><a href="https://x.com/theo/status/2131472985521607127">Post</a> · <a href="https://video.twimg.com/amplify_video/2131472570616872960/vid/avc1/1920x1080/_X_8zK0qo-8kqpOy.mp4">▶ Watch (MP4)</a> · <a href="https://games.tslop.org/slopwater/">Play it</a> · <a href="https://github.com/flowith-ai/awesome-gpt-6.3-astra/blob/main/skills/gpt-6-3-astra-cases/recipes/slopwater-underwater-game.md">📖 Recipe</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/techguyver/status/2131599554143510807"><img src="https://pbs.twimg.com/amplify_video_thumb/2131599483364605952/img/maDo7I-SsJBdLyYe.jpg" width="260" alt="holy fuck, gpt 6.3 astra can figure out HIDDEN HANDWRITTEN MESSAGES simply…"></a><br>
-<b><a href="https://x.com/techguyver/status/2131599554143510807">“holy fuck, gpt 6.3 astra can figure out HIDDEN HANDWRITTEN MESSAGES simply using video +…”</a></b><br>
+<a href="https://x.com/techguyver/status/2131599554143510807"><img src="https://pbs.twimg.com/amplify_video_thumb/2131599483364605952/img/maDo7I-SsJBdLyYe.jpg" width="260" alt="Reading hidden handwriting from video and sound"></a><br>
+<b><a href="https://x.com/techguyver/status/2131599554143510807">Reading hidden handwriting from video and sound</a></b><br>
 <sub><b>How it was made</b>: author says: Used only video and audio footage</sub><br>
 <sub><a href="https://x.com/techguyver">@techguyver</a> · 861K views · 4.3K likes · Dec 12</sub><br>
 <sub><a href="https://x.com/techguyver/status/2131599554143510807">Post</a> · <a href="https://video.twimg.com/amplify_video/2131599483364605952/vid/avc1/1924x1080/oKVJdS6OhkDgy-iF.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/OpenAI/status/2131478217202823298"><img src="https://pbs.twimg.com/media/HZSqgcpa8AAqene.jpg" width="260" alt="For the first time, GPT-6.3 Astra can perceive motion and sound directly."></a><br>
-<b><a href="https://x.com/OpenAI/status/2131478217202823298">“For the first time, GPT-6.3 Astra can perceive motion and sound directly.”</a></b><br>
+<a href="https://x.com/OpenAI/status/2131478217202823298"><img src="https://pbs.twimg.com/media/HZSqgcpa8AAqene.jpg" width="260" alt="OpenAI demo of Astra perceiving motion and sound"></a><br>
+<b><a href="https://x.com/OpenAI/status/2131478217202823298">OpenAI demo of Astra perceiving motion and sound</a></b><br>
 <sub><a href="https://x.com/OpenAI">@OpenAI</a> · 1.09M views · 7K likes · Dec 11</sub><br>
 <sub><a href="https://x.com/OpenAI/status/2131478217202823298">Post</a> · <a href="https://video.twimg.com/amplify_video/2131477596219289600/vid/avc1/1920x1080/Gi2SmQnTA5S66VSE.mp4">▶ Watch (MP4)</a></sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://x.com/Khazix0918/status/2131535183144996911"><img src="https://pbs.twimg.com/amplify_video_thumb/2131534807645696000/img/OBXStcrNXHPA3BnB.jpg" width="260" alt="我的GPT-6.3 Astra花了3小时做出来的《清明上河图》世界..."></a><br>
-<b><a href="https://x.com/Khazix0918/status/2131535183144996911">“我的GPT-6.3 Astra花了3小时做出来的《清明上河图》世界...”</a></b><br>
+<a href="https://x.com/Khazix0918/status/2131535183144996911"><img src="https://pbs.twimg.com/amplify_video_thumb/2131534807645696000/img/OBXStcrNXHPA3BnB.jpg" width="260" alt="The world of *Along the River During the Qingming Festival*"></a><br>
+<b><a href="https://x.com/Khazix0918/status/2131535183144996911">The world of *Along the River During the Qingming Festival*</a></b><br>
+<sub><code>📖 Recipe</code></sub><br>
 <sub><b>How it was made</b>: author says: Took 3 hours</sub><br>
 <sub><a href="https://x.com/Khazix0918">@Khazix0918</a> · 1.03M views · 5.9K likes · Dec 11</sub><br>
 <sub><a href="https://x.com/Khazix0918/status/2131535183144996911">Post</a> · <a href="https://video.twimg.com/amplify_video/2131534807645696000/vid/avc1/1920x1080/X2jIO9WWFS9pwAxa.mp4">▶ Watch (MP4)</a> · <a href="https://github.com/flowith-ai/awesome-gpt-6.3-astra/blob/main/skills/gpt-6-3-astra-cases/recipes/khazix0918-996911.md">📖 Recipe</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/krishnerkar/status/2131877531280347304"><img src="https://pbs.twimg.com/amplify_video_thumb/2131872402816765952/img/Xe0SxlHfebtWsjdg.jpg" width="260" alt="i gave gpt 6.3 astra one prompt to recreate a historically accurate cinematic…"></a><br>
-<b><a href="https://x.com/krishnerkar/status/2131877531280347304">“i gave gpt 6.3 astra one prompt to recreate a historically accurate cinematic timelapse…”</a></b><br>
+<a href="https://x.com/krishnerkar/status/2131877531280347304"><img src="https://pbs.twimg.com/amplify_video_thumb/2131872402816765952/img/Xe0SxlHfebtWsjdg.jpg" width="260" alt="Sagrada Família's 144-year construction as a timelapse"></a><br>
+<b><a href="https://x.com/krishnerkar/status/2131877531280347304">Sagrada Família's 144-year construction as a timelapse</a></b><br>
+<sub><code>📖 Recipe</code></sub><br>
 <sub><b>How it was made</b>: Blender · author says: One prompt</sub><br>
 <sub><a href="https://x.com/krishnerkar">@krishnerkar</a> · 555K views · 4.5K likes · Dec 12</sub><br>
 <sub><a href="https://x.com/krishnerkar/status/2131877531280347304">Post</a> · <a href="https://video.twimg.com/amplify_video/2131872402816765952/vid/avc1/3840x2160/62bHuBUTasz0naNA.mp4">▶ Watch (MP4)</a> · <a href="https://github.com/flowith-ai/awesome-gpt-6.3-astra/blob/main/skills/gpt-6-3-astra-cases/recipes/krishnerkar-347304.md">📖 Recipe</a> · <a href="https://flowith.io/community/x/krishnerkar-347304?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=krishnerkar-347304"><b>Make one like it on Flowith</b></a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/Lumesssss/status/2130421958408044773"><img src="https://pbs.twimg.com/amplify_video_thumb/2130421005344464899/img/bjrpmuJg7_Spnfkc.jpg" width="260" alt="Opus 5.6 vs ChatGPT 6.3 Astra vs Neon 4 No fancy prompt."></a><br>
-<b><a href="https://x.com/Lumesssss/status/2130421958408044773">“Opus 5.6 vs ChatGPT 6.3 Astra vs Neon 4 No fancy prompt.”</a></b><br>
+<a href="https://x.com/Lumesssss/status/2130421958408044773"><img src="https://pbs.twimg.com/amplify_video_thumb/2130421005344464899/img/bjrpmuJg7_Spnfkc.jpg" width="260" alt="One cat prompt in Opus 5.6, GPT-6.3 Astra and Neon 4"></a><br>
+<b><a href="https://x.com/Lumesssss/status/2130421958408044773">One cat prompt in Opus 5.6, GPT-6.3 Astra and Neon 4</a></b><br>
+<sub><code>💬 Prompt</code></sub><br>
 <sub><b>How it was made</b>: vs Opus 5.6 · author says: Took 61 minutes, cost $4.20 · prompt: <i>“make my favorite cat.”</i></sub><br>
 <sub><code>Early access, posted before launch</code></sub><br>
 <sub><a href="https://x.com/Lumesssss">@Lumesssss</a> · 3.13M views · 513 likes · Dec 8</sub><br>
@@ -243,22 +251,22 @@ What each step makes lands on the same canvas, ready for the next. Nothing to in
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://x.com/teKa088/status/2131741919051137442"><img src="https://pbs.twimg.com/amplify_video_thumb/2131740989156929536/img/0JKbU8DydBYkcuZy.jpg" width="260" alt="le pedí a GPT-6.3 Astra que hiciera un GOKU SSJ3 y me muestre todo el proceso…"></a><br>
-<b><a href="https://x.com/teKa088/status/2131741919051137442">“le pedí a GPT-6.3 Astra que hiciera un GOKU SSJ3 y me muestre todo el proceso de…”</a></b><br>
+<a href="https://x.com/teKa088/status/2131741919051137442"><img src="https://pbs.twimg.com/amplify_video_thumb/2131740989156929536/img/0JKbU8DydBYkcuZy.jpg" width="260" alt="Goku in Super Saiyan 3, drawn step by step"></a><br>
+<b><a href="https://x.com/teKa088/status/2131741919051137442">Goku in Super Saiyan 3, drawn step by step</a></b><br>
 <sub><b>How it was made</b>: author says: Made in 5 minutes</sub><br>
 <sub><a href="https://x.com/teKa088">@teKa088</a> · 1.04M views · 3.9K likes · Dec 12</sub><br>
 <sub><a href="https://x.com/teKa088/status/2131741919051137442">Post</a> · <a href="https://video.twimg.com/amplify_video/2131740989156929536/vid/avc1/1280x720/VRjNibK7jfF2599w.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/ydmdv/status/2131747260471922905"><img src="https://pbs.twimg.com/amplify_video_thumb/2131746980464357377/img/4woa5MNpbyK6iH0f.jpg" width="260" alt="Made this in Codex this morning to mark GPT-6.3’s release."></a><br>
-<b><a href="https://x.com/ydmdv/status/2131747260471922905">“Made this in Codex this morning to mark GPT-6.3’s release.”</a></b><br>
+<a href="https://x.com/ydmdv/status/2131747260471922905"><img src="https://pbs.twimg.com/amplify_video_thumb/2131746980464357377/img/4woa5MNpbyK6iH0f.jpg" width="260" alt="A short piece marking the GPT-6.3 release"></a><br>
+<b><a href="https://x.com/ydmdv/status/2131747260471922905">A short piece marking the GPT-6.3 release</a></b><br>
 <sub><b>How it was made</b>: Codex · author says: Made in Codex in one morning</sub><br>
 <sub><a href="https://x.com/ydmdv">@ydmdv</a> · 211K views · 5.3K likes · Dec 12</sub><br>
 <sub><a href="https://x.com/ydmdv/status/2131747260471922905">Post</a> · <a href="https://video.twimg.com/amplify_video/2131746980464357377/vid/avc1/3840x2160/iDlJit-VLKyrUgZh.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/rohit3a/status/2131487814206493130"><img src="https://pbs.twimg.com/amplify_video_thumb/2131487703510523904/img/PaRDKIz5_lOjjfhF.jpg" width="260" alt="GPT-6.3 Astra introduces itself."></a><br>
-<b><a href="https://x.com/rohit3a/status/2131487814206493130">“GPT-6.3 Astra introduces itself.”</a></b><br>
+<a href="https://x.com/rohit3a/status/2131487814206493130"><img src="https://pbs.twimg.com/amplify_video_thumb/2131487703510523904/img/PaRDKIz5_lOjjfhF.jpg" width="260" alt="The model introduces itself in a short video"></a><br>
+<b><a href="https://x.com/rohit3a/status/2131487814206493130">The model introduces itself in a short video</a></b><br>
 <sub><b>How it was made</b>: author says: One shot</sub><br>
 <sub><a href="https://x.com/rohit3a">@rohit3a</a> · 194K views · 4.5K likes · Dec 11</sub><br>
 <sub><a href="https://x.com/rohit3a/status/2131487814206493130">Post</a> · <a href="https://video.twimg.com/amplify_video/2131487703510523904/vid/avc1/1080x1080/Qv6Nq06EDXKxhW5H.mp4">▶ Watch (MP4)</a></sub>
@@ -268,43 +276,45 @@ What each step makes lands on the same canvas, ready for the next. Nothing to in
 <td width="33%" valign="top">
 <a href="https://x.com/davis7/status/2131482130106773628"><img src="https://pbs.twimg.com/amplify_video_thumb/2131474850430803968/img/xU4ScYseW2Dnz86M.jpg" width="260" alt="Sci-fi worlds, ships and a dungeon game, every asset made from scratch"></a><br>
 <b><a href="https://x.com/davis7/status/2131482130106773628">Sci-fi worlds, ships and a dungeon game, every asset made from scratch</a></b><br>
+<sub><code>📖 Recipe</code></sub><br>
 <sub><i>The author had access before launch; OpenAI's Tibo says this was 24 hours of work.</i></sub><br>
 <sub><b>How it was made</b>: author says: Every asset is custom, made from scratch</sub><br>
 <sub><a href="https://x.com/davis7">@davis7</a> · 1.6M views · 6.2K likes · Dec 11</sub><br>
 <sub><a href="https://x.com/davis7/status/2131482130106773628">Post</a> · <a href="https://video.twimg.com/amplify_video/2131474850430803968/vid/avc1/3840x2160/L6apaRaLcaEkwkj8.mp4">▶ Watch (MP4)</a> · <a href="https://github.com/flowith-ai/awesome-gpt-6.3-astra/blob/main/skills/gpt-6-3-astra-cases/recipes/sci-fi-worlds-thread-6-3.md">📖 Recipe</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/1Umairshaikh/status/2131804016153878874"><img src="https://pbs.twimg.com/amplify_video_thumb/2131803665774342144/img/G9-8zcawjIJ7TRdi.jpg" width="260" alt="holy fuck, gpt 6.3 astra can figure out EXACTLY WHAT YOU'RE TYPING simply from…"></a><br>
-<b><a href="https://x.com/1Umairshaikh/status/2131804016153878874">“holy fuck, gpt 6.3 astra can figure out EXACTLY WHAT YOU'RE TYPING simply from a normal…”</a></b><br>
+<a href="https://x.com/1Umairshaikh/status/2131804016153878874"><img src="https://pbs.twimg.com/amplify_video_thumb/2131803665774342144/img/G9-8zcawjIJ7TRdi.jpg" width="260" alt="Reading what someone types from a video of their hands"></a><br>
+<b><a href="https://x.com/1Umairshaikh/status/2131804016153878874">Reading what someone types from a video of their hands</a></b><br>
 <sub><b>How it was made</b>: author says: Input is a normal phone video of hands</sub><br>
 <sub><a href="https://x.com/1Umairshaikh">@1Umairshaikh</a> · 299K views · 4.4K likes · Dec 12</sub><br>
 <sub><a href="https://x.com/1Umairshaikh/status/2131804016153878874">Post</a> · <a href="https://video.twimg.com/amplify_video/2131803665774342144/vid/avc1/720x1280/DKSxr3hHdPoVPmIs.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/Grrted/status/2131796912684855561"><img src="https://pbs.twimg.com/amplify_video_thumb/2131796835220033536/img/IIVBT1t1j71ffS3L.jpg" width="260" alt="Game devs are completely cooked!!"></a><br>
-<b><a href="https://x.com/Grrted/status/2131796912684855561">“Game devs are completely cooked!!”</a></b><br>
+<a href="https://x.com/Grrted/status/2131796912684855561"><img src="https://pbs.twimg.com/amplify_video_thumb/2131796835220033536/img/IIVBT1t1j71ffS3L.jpg" width="260" alt="A realistic-looking build made from scratch"></a><br>
+<b><a href="https://x.com/Grrted/status/2131796912684855561">A realistic-looking build made from scratch</a></b><br>
 <sub><a href="https://x.com/Grrted">@Grrted</a> · 1.02M views · 2.9K likes · Dec 12</sub><br>
 <sub><a href="https://x.com/Grrted/status/2131796912684855561">Post</a> · <a href="https://video.twimg.com/amplify_video/2131796835220033536/vid/avc1/1920x1080/nGl4aWjiFUMRpqPN.mp4">▶ Watch (MP4)</a></sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://x.com/justalexoki/status/2131890338591588543"><img src="https://pbs.twimg.com/amplify_video_thumb/2131889659626033152/img/pMuUJEzgA0Moxmuh.jpg" width="260" alt="i asked gpt 6.3 astra to summarize the whole xqc ai thing and he found a bunch…"></a><br>
-<b><a href="https://x.com/justalexoki/status/2131890338591588543">“i asked gpt 6.3 astra to summarize the whole xqc ai thing and he found a bunch of clips…”</a></b><br>
+<a href="https://x.com/justalexoki/status/2131890338591588543"><img src="https://pbs.twimg.com/amplify_video_thumb/2131889659626033152/img/pMuUJEzgA0Moxmuh.jpg" width="260" alt="A video recap of the xQc AI episode"></a><br>
+<b><a href="https://x.com/justalexoki/status/2131890338591588543">A video recap of the xQc AI episode</a></b><br>
 <sub><b>How it was made</b>: author says: Astra found the clips itself</sub><br>
 <sub><a href="https://x.com/justalexoki">@justalexoki</a> · 195K views · 4.7K likes · Dec 12</sub><br>
 <sub><a href="https://x.com/justalexoki/status/2131890338591588543">Post</a> · <a href="https://video.twimg.com/amplify_video/2131889659626033152/vid/avc1/1080x1920/qGYLDlQkIJTj6WSx.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/filicroval/status/2131738485178486833"><img src="https://pbs.twimg.com/amplify_video_thumb/2131736495778054144/img/qB0ZETkdFlizVWKL.jpg" width="260" alt="holy shit, gpt-6.3 astra recreated one of the most insane scenes in witch hat…"></a><br>
-<b><a href="https://x.com/filicroval/status/2131738485178486833">“holy shit, gpt-6.3 astra recreated one of the most insane scenes in witch hat atelier…”</a></b><br>
+<a href="https://x.com/filicroval/status/2131738485178486833"><img src="https://pbs.twimg.com/amplify_video_thumb/2131736495778054144/img/qB0ZETkdFlizVWKL.jpg" width="260" alt="A Witch Hat Atelier scene rebuilt in code and Blender"></a><br>
+<b><a href="https://x.com/filicroval/status/2131738485178486833">A Witch Hat Atelier scene rebuilt in code and Blender</a></b><br>
 <sub><b>How it was made</b>: Blender · author says: About 4 iterations to reach this result</sub><br>
 <sub><a href="https://x.com/filicroval">@filicroval</a> · 959K views · 2.6K likes · Dec 12</sub><br>
 <sub><a href="https://x.com/filicroval/status/2131738485178486833">Post</a> · <a href="https://video.twimg.com/amplify_video/2131736495778054144/vid/avc1/1920x2160/TBw9h2zne5xJ6al8.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/_mnat_/status/2131961432640258138"><img src="https://pbs.twimg.com/amplify_video_thumb/2131960696363765760/img/L7ASGfRAW9g9BrVU.jpg" width="260" alt="I used GPT 6.3 Astra to physically simulate the guitar solo in &quot;Beat It&quot; by…"></a><br>
-<b><a href="https://x.com/_mnat_/status/2131961432640258138">“I used GPT 6.3 Astra to physically simulate the guitar solo in &quot;Beat It&quot; by Michael…”</a></b><br>
+<a href="https://x.com/_mnat_/status/2131961432640258138"><img src="https://pbs.twimg.com/amplify_video_thumb/2131960696363765760/img/L7ASGfRAW9g9BrVU.jpg" width="260" alt="The &quot;Beat It&quot; guitar solo, simulated in the browser"></a><br>
+<b><a href="https://x.com/_mnat_/status/2131961432640258138">The &quot;Beat It&quot; guitar solo, simulated in the browser</a></b><br>
+<sub><code>📖 Recipe</code></sub><br>
 <sub><b>How it was made</b>: author says: Astra reverse-engineered the tone from the studio recording</sub><br>
 <sub><a href="https://x.com/_mnat_">@_mnat_</a> · 317K views · 3.5K likes · Dec 13</sub><br>
 <sub><a href="https://x.com/_mnat_/status/2131961432640258138">Post</a> · <a href="https://video.twimg.com/amplify_video/2131960696363765760/vid/avc1/1216x1024/k3Oc2V_lvnGzYYkA.mp4">▶ Watch (MP4)</a> · <a href="https://github.com/flowith-ai/awesome-gpt-6.3-astra/blob/main/skills/gpt-6-3-astra-cases/recipes/mnat-258138.md">📖 Recipe</a> · <a href="https://flowith.io/community/x/mnat-258138?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=mnat-258138"><b>Make one like it on Flowith</b></a></sub>
@@ -312,22 +322,23 @@ What each step makes lands on the same canvas, ready for the next. Nothing to in
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://x.com/spacework3690/status/2131606249628369096"><img src="https://pbs.twimg.com/amplify_video_thumb/2131606238437969920/img/qi8_i6dfLaoxaK64.jpg" width="260" alt="새로 나온 GPT 6.3 아스트라 그림 실력이라며 커뮤에서 난리 난 그림 과정 영상 ᄃᄃ 이제 사람이 직접 그린 건지 AI가 그린 건지…"></a><br>
-<b><a href="https://x.com/spacework3690/status/2131606249628369096">“새로 나온 GPT 6.3 아스트라 그림 실력이라며 커뮤에서 난리 난 그림 과정 영상 ᄃᄃ 이제 사람이 직접 그린 건지 AI가 그린 건지 구별하기 힘들어지겠네요…”</a></b><br>
+<a href="https://x.com/spacework3690/status/2131606249628369096"><img src="https://pbs.twimg.com/amplify_video_thumb/2131606238437969920/img/qi8_i6dfLaoxaK64.jpg" width="260" alt="A drawing shown stroke by stroke"></a><br>
+<b><a href="https://x.com/spacework3690/status/2131606249628369096">A drawing shown stroke by stroke</a></b><br>
 <sub><i>Shared by @spacework3690; someone else made it.</i></sub><br>
 <sub><a href="https://x.com/spacework3690">@spacework3690</a> · 1.3M views · 1.5K likes · Dec 12</sub><br>
 <sub><a href="https://x.com/spacework3690/status/2131606249628369096">Post</a> · <a href="https://video.twimg.com/amplify_video/2131606238437969920/vid/avc1/400x400/jDbbDTR6oNyWAPw5.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/TimTsuiAI/status/2131591980715221248"><img src="https://pbs.twimg.com/amplify_video_thumb/2131591753501470720/img/6Q_XGxXQBRpfm9O2.jpg" width="260" alt="GPT 6.3 Astra is getting ridiculous."></a><br>
-<b><a href="https://x.com/TimTsuiAI/status/2131591980715221248">“GPT 6.3 Astra is getting ridiculous.”</a></b><br>
+<a href="https://x.com/TimTsuiAI/status/2131591980715221248"><img src="https://pbs.twimg.com/amplify_video_thumb/2131591753501470720/img/6Q_XGxXQBRpfm9O2.jpg" width="260" alt="A short clip recreated entirely in code"></a><br>
+<b><a href="https://x.com/TimTsuiAI/status/2131591980715221248">A short clip recreated entirely in code</a></b><br>
 <sub><b>How it was made</b>: author says: Recreated entirely with code</sub><br>
 <sub><a href="https://x.com/TimTsuiAI">@TimTsuiAI</a> · 345K views · 3.5K likes · Dec 12</sub><br>
 <sub><a href="https://x.com/TimTsuiAI/status/2131591980715221248">Post</a> · <a href="https://video.twimg.com/amplify_video/2131591753501470720/vid/avc1/960x720/4LAF2GWKKezJYA_3.mp4?tag=14">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/TacKn79/status/2131744659064172714"><img src="https://pbs.twimg.com/amplify_video_thumb/2131744611022630912/img/pZKK7-60CxAEfjEW.jpg" width="260" alt="GPT-6.3がヤバいと聞いて 試しにこの引用元の動画を投げて「TAB譜作ってみて」とだけお願いしたら、コレが出てきて戦慄してる。"></a><br>
-<b><a href="https://x.com/TacKn79/status/2131744659064172714">“GPT-6.3がヤバいと聞いて 試しにこの引用元の動画を投げて「TAB譜作ってみて」とだけお願いしたら、コレが出てきて戦慄してる。”</a></b><br>
+<a href="https://x.com/TacKn79/status/2131744659064172714"><img src="https://pbs.twimg.com/amplify_video_thumb/2131744611022630912/img/pZKK7-60CxAEfjEW.jpg" width="260" alt="Guitar tab written from a performance video"></a><br>
+<b><a href="https://x.com/TacKn79/status/2131744659064172714">Guitar tab written from a performance video</a></b><br>
+<sub><code>💬 Prompt</code></sub><br>
 <sub><b>How it was made</b>: author says: Sent the video with one short request · prompt: <i>“TAB譜作ってみて”</i></sub><br>
 <sub><a href="https://x.com/TacKn79">@TacKn79</a> · 364K views · 3.1K likes · Dec 12</sub><br>
 <sub><a href="https://x.com/TacKn79/status/2131744659064172714">Post</a> · <a href="https://video.twimg.com/amplify_video/2131744611022630912/vid/avc1/1280x720/13mpIs4YgSRxFLP2.mp4">▶ Watch (MP4)</a></sub>
@@ -335,21 +346,21 @@ What each step makes lands on the same canvas, ready for the next. Nothing to in
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://x.com/3DVR3/status/2131646734388642148"><img src="https://pbs.twimg.com/amplify_video_thumb/2131554519997882368/img/Z9gcub0DSqIqv0US.jpg" width="260" alt="GPT-6.3 Astraに好きに動画作らせたらとんでもないもの作ってきた"></a><br>
-<b><a href="https://x.com/3DVR3/status/2131646734388642148">“GPT-6.3 Astraに好きに動画作らせたらとんでもないもの作ってきた”</a></b><br>
+<a href="https://x.com/3DVR3/status/2131646734388642148"><img src="https://pbs.twimg.com/amplify_video_thumb/2131554519997882368/img/Z9gcub0DSqIqv0US.jpg" width="260" alt="A video left entirely to the model"></a><br>
+<b><a href="https://x.com/3DVR3/status/2131646734388642148">A video left entirely to the model</a></b><br>
 <sub><b>How it was made</b>: author says: Astra given free rein on the video</sub><br>
 <sub><a href="https://x.com/3DVR3">@3DVR3</a> · 738K views · 2.6K likes · Dec 12</sub><br>
 <sub><a href="https://x.com/3DVR3/status/2131646734388642148">Post</a> · <a href="https://video.twimg.com/amplify_video/2131554519997882368/vid/avc1/1080x1080/JTCWxaI4-JrguUqj.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/amjustadam/status/2131778137688023147"><img src="https://pbs.twimg.com/amplify_video_thumb/2131778084617453568/img/hXEAu0XcD_Gkr2fr.jpg" width="260" alt="I asked GPT 6.3 Astra to dub an entire Frieren scene from Japanese to English."></a><br>
-<b><a href="https://x.com/amjustadam/status/2131778137688023147">“I asked GPT 6.3 Astra to dub an entire Frieren scene from Japanese to English.”</a></b><br>
+<a href="https://x.com/amjustadam/status/2131778137688023147"><img src="https://pbs.twimg.com/amplify_video_thumb/2131778084617453568/img/hXEAu0XcD_Gkr2fr.jpg" width="260" alt="A Frieren scene dubbed from Japanese into English"></a><br>
+<b><a href="https://x.com/amjustadam/status/2131778137688023147">A Frieren scene dubbed from Japanese into English</a></b><br>
 <sub><a href="https://x.com/amjustadam">@amjustadam</a> · 332K views · 3.4K likes · Dec 12</sub><br>
 <sub><a href="https://x.com/amjustadam/status/2131778137688023147">Post</a> · <a href="https://video.twimg.com/amplify_video/2131778084617453568/vid/avc1/1920x1080/1_N0nRD7SMdnpnwe.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/soranoumihime/status/2132034422165942634"><img src="https://pbs.twimg.com/amplify_video_thumb/2132033642696478720/img/uT21t4AoHeV04-hM.jpg" width="260" alt="ABSOLUTELY INSANE!!"></a><br>
-<b><a href="https://x.com/soranoumihime/status/2132034422165942634">“ABSOLUTELY INSANE!!”</a></b><br>
+<a href="https://x.com/soranoumihime/status/2132034422165942634"><img src="https://pbs.twimg.com/amplify_video_thumb/2132033642696478720/img/uT21t4AoHeV04-hM.jpg" width="260" alt="A remake of a well-known Dialyn animation"></a><br>
+<b><a href="https://x.com/soranoumihime/status/2132034422165942634">A remake of a well-known Dialyn animation</a></b><br>
 <sub><b>How it was made</b>: author says: Recreated from scratch</sub><br>
 <sub><a href="https://x.com/soranoumihime">@soranoumihime</a> · 281K views · 3.7K likes · Dec 13</sub><br>
 <sub><a href="https://x.com/soranoumihime/status/2132034422165942634">Post</a> · <a href="https://video.twimg.com/amplify_video/2132033642696478720/vid/avc1/2560x1080/vv1jM_JqiNxmZOrU.mp4">▶ Watch (MP4)</a></sub>
@@ -357,8 +368,8 @@ What each step makes lands on the same canvas, ready for the next. Nothing to in
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://x.com/_wangbooth/status/2131750398017012027"><img src="https://pbs.twimg.com/amplify_video_thumb/2131747433516265472/img/0UWgsk-sBrDmq8ZR.jpg" width="260" alt="果然,我复现出来了!!! 复现的步骤也非常简单,GPT-6.3-Astra 真的牛,大家可以都试试,录一段视频,写几个字,不要把写的内容录制进去,把视频发给…"></a><br>
-<b><a href="https://x.com/_wangbooth/status/2131750398017012027">“果然,我复现出来了!!! 复现的步骤也非常简单,GPT-6.3-Astra 真的牛,大家可以都试试,录一段视频,写几个字,不要把写的内容录制进去,把视频发给…”</a></b><br>
+<a href="https://x.com/_wangbooth/status/2131750398017012027"><img src="https://pbs.twimg.com/amplify_video_thumb/2131747433516265472/img/0UWgsk-sBrDmq8ZR.jpg" width="260" alt="Guessing off-camera handwriting from pen sound and motion"></a><br>
+<b><a href="https://x.com/_wangbooth/status/2131750398017012027">Guessing off-camera handwriting from pen sound and motion</a></b><br>
 <sub><b>How it was made</b>: author says: Wrote words off-camera, sent it the video</sub><br>
 <sub><a href="https://x.com/_wangbooth">@_wangbooth</a> · 589K views · 2.6K likes · Dec 12</sub><br>
 <sub><a href="https://x.com/_wangbooth/status/2131750398017012027">Post</a> · <a href="https://video.twimg.com/amplify_video/2131747433516265472/vid/avc1/720x1280/Z267T61ZWx8Ly2sz.mp4">▶ Watch (MP4)</a></sub>
@@ -366,14 +377,16 @@ What each step makes lands on the same canvas, ready for the next. Nothing to in
 <td width="33%" valign="top">
 <a href="https://x.com/0x00B1/status/2131492760255369600"><img src="https://pbs.twimg.com/amplify_video_thumb/2131492364266934272/img/-S3Tl_9X2rtIkWKh.jpg" width="260" alt="A 64 KiB demo in ARM assembly"></a><br>
 <b><a href="https://x.com/0x00B1/status/2131492760255369600">A 64 KiB demo in ARM assembly</a></b><br>
+<sub><code>📖 Recipe</code></sub><br>
 <sub><i>The author's X bio: “research @openai”.</i></sub><br>
 <sub><b>How it was made</b>: ARM assembly · author says: “The first model that writes better assembly than me”</sub><br>
 <sub><a href="https://x.com/0x00B1">@0x00B1</a> · 563K views · 8.6K likes · Dec 11</sub><br>
 <sub><a href="https://x.com/0x00B1/status/2131492760255369600">Post</a> · <a href="https://video.twimg.com/amplify_video/2131492364266934272/vid/avc1/1280x720/tWWuEd9G7dle1fpm.mp4">▶ Watch (MP4)</a> · <a href="https://github.com/flowith-ai/awesome-gpt-6.3-astra/blob/main/skills/gpt-6-3-astra-cases/recipes/arm-assembly-64k-demo.md">📖 Recipe</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/finnardley/status/2131719018994139469"><img src="https://pbs.twimg.com/amplify_video_thumb/2131715365180723200/img/5pw7Gq8knyQ9bXct.jpg" width="260" alt="what the FUCK..."></a><br>
-<b><a href="https://x.com/finnardley/status/2131719018994139469">“what the FUCK...”</a></b><br>
+<a href="https://x.com/finnardley/status/2131719018994139469"><img src="https://pbs.twimg.com/amplify_video_thumb/2131715365180723200/img/5pw7Gq8knyQ9bXct.jpg" width="260" alt="A Kurzgesagt-style video made entirely in code"></a><br>
+<b><a href="https://x.com/finnardley/status/2131719018994139469">A Kurzgesagt-style video made entirely in code</a></b><br>
+<sub><code>▶ Live demo</code></sub><br>
 <sub><b>How it was made</b>: author says: One prompt, one shot</sub><br>
 <sub><a href="https://x.com/finnardley">@finnardley</a> · 296K views · 3K likes · Dec 12</sub><br>
 <sub><a href="https://x.com/finnardley/status/2131719018994139469">Post</a> · <a href="https://video.twimg.com/amplify_video/2131715365180723200/vid/avc1/1920x1080/HIBuCDaDUctHfT1b.mp4">▶ Watch (MP4)</a> · <a href="https://finnardley.com/plugin">Demo</a></sub>
@@ -381,22 +394,22 @@ What each step makes lands on the same canvas, ready for the next. Nothing to in
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://x.com/LexnLin/status/2131464827134759407"><img src="https://pbs.twimg.com/amplify_video_thumb/2131464699619250176/img/kVNrzhUTZp84EH5i.jpg" width="260" alt="what the FUCK, GPT 6.3 Astra made this"></a><br>
-<b><a href="https://x.com/LexnLin/status/2131464827134759407">“what the FUCK, GPT 6.3 Astra made this”</a></b><br>
+<a href="https://x.com/LexnLin/status/2131464827134759407"><img src="https://pbs.twimg.com/amplify_video_thumb/2131464699619250176/img/kVNrzhUTZp84EH5i.jpg" width="260" alt="A one-minute video, contents unstated"></a><br>
+<b><a href="https://x.com/LexnLin/status/2131464827134759407">A one-minute video, contents unstated</a></b><br>
 <sub><code>Early access, posted before launch</code></sub><br>
 <sub><a href="https://x.com/LexnLin">@LexnLin</a> · 317K views · 3.3K likes · Dec 11</sub><br>
 <sub><a href="https://x.com/LexnLin/status/2131464827134759407">Post</a> · <a href="https://video.twimg.com/amplify_video/2131464699619250176/vid/avc1/1920x1080/0u6Q3yeJCgDPxpnh.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/petergostev/status/2131487507871322476"><img src="https://pbs.twimg.com/amplify_video_thumb/2131487348881809411/img/M7SSjOCf_Bk0um6c.jpg" width="260" alt="GPT-6.3-Astra - another go with Craig Federighi, this time in C++, 100% in code"></a><br>
-<b><a href="https://x.com/petergostev/status/2131487507871322476">“GPT-6.3-Astra - another go with Craig Federighi, this time in C++, 100% in code”</a></b><br>
+<a href="https://x.com/petergostev/status/2131487507871322476"><img src="https://pbs.twimg.com/amplify_video_thumb/2131487348881809411/img/M7SSjOCf_Bk0um6c.jpg" width="260" alt="Craig Federighi rendered in C++"></a><br>
+<b><a href="https://x.com/petergostev/status/2131487507871322476">Craig Federighi rendered in C++</a></b><br>
 <sub><b>How it was made</b>: C++ · author says: Made in C++, 100% in code</sub><br>
 <sub><a href="https://x.com/petergostev">@petergostev</a> · 541K views · 4.9K likes · Dec 11</sub><br>
 <sub><a href="https://x.com/petergostev/status/2131487507871322476">Post</a> · <a href="https://video.twimg.com/amplify_video/2131487348881809411/vid/avc1/1920x2400/OR9oxrlgjmbt3ssF.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/realfrankwilder/status/2131905357698252957"><img src="https://pbs.twimg.com/amplify_video_thumb/2131899656699551744/img/jPM9W36_2AT6e9f7.jpg" width="260" alt="one shotted. 12 hrs."></a><br>
-<b><a href="https://x.com/realfrankwilder/status/2131905357698252957">“one shotted. 12 hrs.”</a></b><br>
+<a href="https://x.com/realfrankwilder/status/2131905357698252957"><img src="https://pbs.twimg.com/amplify_video_thumb/2131899656699551744/img/jPM9W36_2AT6e9f7.jpg" width="260" alt="A Wilder World scene in Unreal Engine 5.9"></a><br>
+<b><a href="https://x.com/realfrankwilder/status/2131905357698252957">A Wilder World scene in Unreal Engine 5.9</a></b><br>
 <sub><b>How it was made</b>: Unreal Engine · author says: One shot, 12 hours</sub><br>
 <sub><a href="https://x.com/realfrankwilder">@realfrankwilder</a> · 276K views · 2.3K likes · Dec 13</sub><br>
 <sub><a href="https://x.com/realfrankwilder/status/2131905357698252957">Post</a> · <a href="https://video.twimg.com/amplify_video/2131899656699551744/vid/avc1/3840x2160/ATadcnYnu08X_fb-.mp4">▶ Watch (MP4)</a></sub>
@@ -404,22 +417,25 @@ What each step makes lands on the same canvas, ready for the next. Nothing to in
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://x.com/akakuma0219/status/2131561938668945746"><img src="https://pbs.twimg.com/amplify_video_thumb/2131561086994497536/img/zKp-h-R_0_nFpOG4.jpg" width="260" alt="GPT 6.3 Astra これはあかんやろ。。。"></a><br>
-<b><a href="https://x.com/akakuma0219/status/2131561938668945746">“GPT 6.3 Astra これはあかんやろ。。。”</a></b><br>
-<sub><b>How it was made</b>: Three.js · author says: Built in 20 minutes · prompt: <i>“海賊船で大砲で撃ち合うゲーム作って”</i></sub><br>
+<a href="https://x.com/akakuma0219/status/2131561938668945746"><img src="https://pbs.twimg.com/amplify_video_thumb/2131561086994497536/img/zKp-h-R_0_nFpOG4.jpg" width="260" alt="A pirate-ship cannon battle game in Three.js"></a><br>
+<b><a href="https://x.com/akakuma0219/status/2131561938668945746">A pirate-ship cannon battle game in Three.js</a></b><br>
+<sub><code>📖 Recipe</code> <code>💬 Prompt</code></sub><br>
+<sub><b>How it was made</b>: Three.js, Blender · author says: Built in 20 minutes · prompt: <i>“海賊船で大砲で撃ち合うゲーム作って”</i></sub><br>
 <sub><a href="https://x.com/akakuma0219">@akakuma0219</a> · 927K views · 3.1K likes · Dec 12</sub><br>
 <sub><a href="https://x.com/akakuma0219/status/2131561938668945746">Post</a> · <a href="https://video.twimg.com/amplify_video/2131561086994497536/vid/avc1/1920x1080/PLa35cPTzqdT3lbd.mp4">▶ Watch (MP4)</a> · <a href="https://github.com/flowith-ai/awesome-gpt-6.3-astra/blob/main/skills/gpt-6-3-astra-cases/recipes/akakuma0219-945746.md">📖 Recipe</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/LanzhiAI/status/2131782281404506400"><img src="https://pbs.twimg.com/amplify_video_thumb/2131781736946077696/img/JxpjMruHuZ2RuxIO.jpg" width="260" alt="GPT-6.3 Astra 逐渐离谱了,我只甩了一句“给我生成一个周杰伦稻香的 MV”,它花 13 分 31 秒直接全自动端出了一支 3 分 43 秒的…"></a><br>
-<b><a href="https://x.com/LanzhiAI/status/2131782281404506400">“GPT-6.3 Astra 逐渐离谱了,我只甩了一句“给我生成一个周杰伦稻香的 MV”,它花 13 分 31 秒直接全自动端出了一支 3 分 43 秒的 1080p 完整版成片…”</a></b><br>
+<a href="https://x.com/LanzhiAI/status/2131782281404506400"><img src="https://pbs.twimg.com/amplify_video_thumb/2131781736946077696/img/JxpjMruHuZ2RuxIO.jpg" width="260" alt="A full music video for Jay Chou's Dao Xiang"></a><br>
+<b><a href="https://x.com/LanzhiAI/status/2131782281404506400">A full music video for Jay Chou's Dao Xiang</a></b><br>
+<sub><code>💬 Prompt</code></sub><br>
 <sub><b>How it was made</b>: author says: 13 min 31 s for a 3:43 1080p video · prompt: <i>“给我生成一个周杰伦稻香的 MV”</i></sub><br>
 <sub><a href="https://x.com/LanzhiAI">@LanzhiAI</a> · 411K views · 2K likes · Dec 12</sub><br>
 <sub><a href="https://x.com/LanzhiAI/status/2131782281404506400">Post</a> · <a href="https://video.twimg.com/amplify_video/2131781736946077696/vid/avc1/1920x1080/LDHeNUjkN1WEklM-.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/TokenGremlin/status/2132062028676112460"><img src="https://pbs.twimg.com/amplify_video_thumb/2132060914308296704/img/q8YVMCaWcyeIChzf.jpg" width="260" alt="I gave GPT-6.3 Astra two prompts."></a><br>
-<b><a href="https://x.com/TokenGremlin/status/2132062028676112460">“I gave GPT-6.3 Astra two prompts.”</a></b><br>
+<a href="https://x.com/TokenGremlin/status/2132062028676112460"><img src="https://pbs.twimg.com/amplify_video_thumb/2132060914308296704/img/q8YVMCaWcyeIChzf.jpg" width="260" alt="An open-world racing game turned cyberpunk city"></a><br>
+<b><a href="https://x.com/TokenGremlin/status/2132062028676112460">An open-world racing game turned cyberpunk city</a></b><br>
+<sub><code>📖 Recipe</code></sub><br>
 <sub><b>How it was made</b>: Python, Blender, Three.js, WebGPU · author says: Two prompts, 1 hour 2 minutes</sub><br>
 <sub><a href="https://x.com/TokenGremlin">@TokenGremlin</a> · 197K views · 2.8K likes · Dec 13</sub><br>
 <sub><a href="https://x.com/TokenGremlin/status/2132062028676112460">Post</a> · <a href="https://video.twimg.com/amplify_video/2132060914308296704/vid/avc1/2560x1440/c-qkoYNE-DKCtyOa.mp4">▶ Watch (MP4)</a> · <a href="https://github.com/flowith-ai/awesome-gpt-6.3-astra/blob/main/skills/gpt-6-3-astra-cases/recipes/tokengremlin-112460.md">📖 Recipe</a> · <a href="https://flowith.io/community/x/tokengremlin-112460?utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=awesome-gpt-6-3-astra&amp;utm_content=tokengremlin-112460"><b>Make one like it on Flowith</b></a></sub>
@@ -427,21 +443,21 @@ What each step makes lands on the same canvas, ready for the next. Nothing to in
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://x.com/khajochi/status/2131963981061669166"><img src="https://pbs.twimg.com/amplify_video_thumb/2131962438090407936/img/FrK-ebAQEG9eENv4.jpg" width="260" alt="ChatGPT 6.3 Astra ถอดบล็อกกิ้งท่าเต้น พร้อมทํา Visual ให้ซ้อมตามได้เลย !!"></a><br>
-<b><a href="https://x.com/khajochi/status/2131963981061669166">“ChatGPT 6.3 Astra ถอดบล็อกกิ้งท่าเต้น พร้อมทํา Visual ให้ซ้อมตามได้เลย !!”</a></b><br>
+<a href="https://x.com/khajochi/status/2131963981061669166"><img src="https://pbs.twimg.com/amplify_video_thumb/2131962438090407936/img/FrK-ebAQEG9eENv4.jpg" width="260" alt="Dance choreography blocked out with practice visuals"></a><br>
+<b><a href="https://x.com/khajochi/status/2131963981061669166">Dance choreography blocked out with practice visuals</a></b><br>
 <sub><a href="https://x.com/khajochi">@khajochi</a> · 101K views · 1.3K likes · Dec 13</sub><br>
 <sub><a href="https://x.com/khajochi/status/2131963981061669166">Post</a> · <a href="https://video.twimg.com/amplify_video/2131962438090407936/vid/avc1/1440x1440/0Hs_ZyNwLUvSU-iM.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/DarkWebInformer/status/2131894596271480944"><img src="https://pbs.twimg.com/amplify_video_thumb/2131894232801595392/img/PE0nesOb9ARfYYV3.jpg" width="260" alt="Apparently, OpenAI's new GPT-6.3 Astra can figure out what you're typing..."></a><br>
-<b><a href="https://x.com/DarkWebInformer/status/2131894596271480944">“Apparently, OpenAI's new GPT-6.3 Astra can figure out what you're typing...”</a></b><br>
+<a href="https://x.com/DarkWebInformer/status/2131894596271480944"><img src="https://pbs.twimg.com/amplify_video_thumb/2131894232801595392/img/PE0nesOb9ARfYYV3.jpg" width="260" alt="A claim that the model can infer what you type"></a><br>
+<b><a href="https://x.com/DarkWebInformer/status/2131894596271480944">A claim that the model can infer what you type</a></b><br>
 <sub><i>Shared by @DarkWebInformer; someone else made it.</i></sub><br>
 <sub><a href="https://x.com/DarkWebInformer">@DarkWebInformer</a> · 218K views · 2.4K likes · Dec 12</sub><br>
 <sub><a href="https://x.com/DarkWebInformer/status/2131894596271480944">Post</a> · <a href="https://video.twimg.com/amplify_video/2131894232801595392/vid/avc1/480x854/1WrIkKe-zeoC-Axt.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/venturetwins/status/2131605814012154240"><img src="https://pbs.twimg.com/amplify_video_thumb/2131605771993718784/img/gHEnhysn52Gsgl5X.jpg" width="260" alt="GPT-6.3 Astra lets you render things that you used to have to film."></a><br>
-<b><a href="https://x.com/venturetwins/status/2131605814012154240">“GPT-6.3 Astra lets you render things that you used to have to film.”</a></b><br>
+<a href="https://x.com/venturetwins/status/2131605814012154240"><img src="https://pbs.twimg.com/amplify_video_thumb/2131605771993718784/img/gHEnhysn52Gsgl5X.jpg" width="260" alt="A Zillow listing turned into a 3D walk-through with audio"></a><br>
+<b><a href="https://x.com/venturetwins/status/2131605814012154240">A Zillow listing turned into a 3D walk-through with audio</a></b><br>
 <sub><b>How it was made</b>: author says: Input was a Zillow link; asked for walk-through with audio</sub><br>
 <sub><a href="https://x.com/venturetwins">@venturetwins</a> · 212K views · 2.3K likes · Dec 12</sub><br>
 <sub><a href="https://x.com/venturetwins/status/2131605814012154240">Post</a> · <a href="https://video.twimg.com/amplify_video/2131605771993718784/vid/avc1/540x960/6uqmavrdQiMeJyVl.mp4">▶ Watch (MP4)</a></sub>
@@ -449,22 +465,22 @@ What each step makes lands on the same canvas, ready for the next. Nothing to in
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://x.com/Kellyv_ai/status/2131740127005483303"><img src="https://pbs.twimg.com/amplify_video_thumb/2131739181332512768/img/1fO1mldOON2hz9M4.jpg" width="260" alt="GPT-6.3 的 PCB 设计能力有点恐怖了 之前用 GPT-5.6 搞了整整一个月的复杂 PCB 现在用 GPT-6.3,几乎一天就快做完了 高密度…"></a><br>
-<b><a href="https://x.com/Kellyv_ai/status/2131740127005483303">“GPT-6.3 的 PCB 设计能力有点恐怖了 之前用 GPT-5.6 搞了整整一个月的复杂 PCB 现在用 GPT-6.3,几乎一天就快做完了 高密度…”</a></b><br>
+<a href="https://x.com/Kellyv_ai/status/2131740127005483303"><img src="https://pbs.twimg.com/amplify_video_thumb/2131739181332512768/img/1fO1mldOON2hz9M4.jpg" width="260" alt="A dense multilayer PCB with BGA, designed in about a day"></a><br>
+<b><a href="https://x.com/Kellyv_ai/status/2131740127005483303">A dense multilayer PCB with BGA, designed in about a day</a></b><br>
 <sub><b>How it was made</b>: author says: Took almost one day with GPT-6.3</sub><br>
 <sub><a href="https://x.com/Kellyv_ai">@Kellyv_ai</a> · 143K views · 2.3K likes · Dec 12</sub><br>
 <sub><a href="https://x.com/Kellyv_ai/status/2131740127005483303">Post</a> · <a href="https://video.twimg.com/amplify_video/2131739181332512768/vid/avc1/1920x1080/c_Ei5ydjWqLjEPi2.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/mindblown_ai/status/2131832153688113499"><img src="https://pbs.twimg.com/amplify_video_thumb/2131831967486197760/img/LQllqrAtOw6zusSn.jpg" width="260" alt="GPT 6.3 Astra x threejs one-shotted this mindblowing formula game."></a><br>
-<b><a href="https://x.com/mindblown_ai/status/2131832153688113499">“GPT 6.3 Astra x threejs one-shotted this mindblowing formula game.”</a></b><br>
-<sub><b>How it was made</b>: Three.js · author says: One-shot with Three.js</sub><br>
+<a href="https://x.com/mindblown_ai/status/2131832153688113499"><img src="https://pbs.twimg.com/amplify_video_thumb/2131831967486197760/img/LQllqrAtOw6zusSn.jpg" width="260" alt="A formula-driven game in Three.js"></a><br>
+<b><a href="https://x.com/mindblown_ai/status/2131832153688113499">A formula-driven game in Three.js</a></b><br>
+<sub><b>How it was made</b>: Three.js, Blender, Unreal Engine · author says: One-shot with Three.js</sub><br>
 <sub><a href="https://x.com/mindblown_ai">@mindblown_ai</a> · 398K views · 2.1K likes · Dec 12</sub><br>
 <sub><a href="https://x.com/mindblown_ai/status/2131832153688113499">Post</a> · <a href="https://video.twimg.com/amplify_video/2131831967486197760/vid/avc1/2560x1440/T2kosC2jvmQIf1Bi.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/AieAiillust/status/2131983240953229429"><img src="https://pbs.twimg.com/amplify_video_thumb/2131981948067467264/img/EZJOc0ssyEFXkc2H.jpg" width="260" alt="GPT-6.3 Astraを使ってロボットアクションゲームを無からここまで1日で作ることができました!"></a><br>
-<b><a href="https://x.com/AieAiillust/status/2131983240953229429">“GPT-6.3 Astraを使ってロボットアクションゲームを無からここまで1日で作ることができました!”</a></b><br>
+<a href="https://x.com/AieAiillust/status/2131983240953229429"><img src="https://pbs.twimg.com/amplify_video_thumb/2131981948067467264/img/EZJOc0ssyEFXkc2H.jpg" width="260" alt="A robot action game built from scratch in a day"></a><br>
+<b><a href="https://x.com/AieAiillust/status/2131983240953229429">A robot action game built from scratch in a day</a></b><br>
 <sub><b>How it was made</b>: author says: Built from scratch to this point in one day</sub><br>
 <sub><a href="https://x.com/AieAiillust">@AieAiillust</a> · 210K views · 2.1K likes · Dec 13</sub><br>
 <sub><a href="https://x.com/AieAiillust/status/2131983240953229429">Post</a> · <a href="https://video.twimg.com/amplify_video/2131981948067467264/vid/avc1/1920x1080/HB06Myqiop-gR6qm.mp4">▶ Watch (MP4)</a></sub>
@@ -472,22 +488,22 @@ What each step makes lands on the same canvas, ready for the next. Nothing to in
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://x.com/_MaxBlade/status/2131582084250567106"><img src="https://pbs.twimg.com/amplify_video_thumb/2131581756159451137/img/o82yxxRJcHvPzflt.jpg" width="260" alt="Gpt 6.3 astra is the best model I have ever used."></a><br>
-<b><a href="https://x.com/_MaxBlade/status/2131582084250567106">“Gpt 6.3 astra is the best model I have ever used.”</a></b><br>
+<a href="https://x.com/_MaxBlade/status/2131582084250567106"><img src="https://pbs.twimg.com/amplify_video_thumb/2131581756159451137/img/o82yxxRJcHvPzflt.jpg" width="260" alt="A game built live in Unreal Engine 5.9 beta"></a><br>
+<b><a href="https://x.com/_MaxBlade/status/2131582084250567106">A game built live in Unreal Engine 5.9 beta</a></b><br>
 <sub><b>How it was made</b>: Unreal Engine · author says: Built in Unreal Engine 5.9 beta</sub><br>
 <sub><a href="https://x.com/_MaxBlade">@_MaxBlade</a> · 160K views · 2.4K likes · Dec 12</sub><br>
 <sub><a href="https://x.com/_MaxBlade/status/2131582084250567106">Post</a> · <a href="https://video.twimg.com/amplify_video/2131581756159451137/vid/avc1/1920x1080/ZvB90tYF-5pL37SH.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/korodesign/status/2131615964735348974"><img src="https://pbs.twimg.com/amplify_video_thumb/2131602929002098688/img/bMKT_iaLcQB1WCnU.jpg" width="260" alt="はい来た神モデル!GPT-6.3 Astraヤバすぎです。"></a><br>
-<b><a href="https://x.com/korodesign/status/2131615964735348974">“はい来た神モデル!GPT-6.3 Astraヤバすぎです。”</a></b><br>
-<sub><b>How it was made</b>: Three.js · author says: Modeled in code, rendered with Three.js, no Blender</sub><br>
+<a href="https://x.com/korodesign/status/2131615964735348974"><img src="https://pbs.twimg.com/amplify_video_thumb/2131602929002098688/img/bMKT_iaLcQB1WCnU.jpg" width="260" alt="A hand recreated in Three.js from a video"></a><br>
+<b><a href="https://x.com/korodesign/status/2131615964735348974">A hand recreated in Three.js from a video</a></b><br>
+<sub><b>How it was made</b>: Three.js, Blender · author says: Modeled in code, rendered with Three.js, no Blender</sub><br>
 <sub><a href="https://x.com/korodesign">@korodesign</a> · 288K views · 2K likes · Dec 12</sub><br>
 <sub><a href="https://x.com/korodesign/status/2131615964735348974">Post</a> · <a href="https://video.twimg.com/amplify_video/2131602929002098688/vid/avc1/1080x1620/XpYj5d86aiqYWCBo.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/ChatGPT/status/2131516978896703535"><img src="https://pbs.twimg.com/amplify_video_thumb/2131516150018404352/img/0IaLb3jdemurvzGN.jpg" width="260" alt="We’re watching (and listening to!) all the incredible things you’re building…"></a><br>
-<b><a href="https://x.com/ChatGPT/status/2131516978896703535">“We’re watching (and listening to!) all the incredible things you’re building with…”</a></b><br>
+<a href="https://x.com/ChatGPT/status/2131516978896703535"><img src="https://pbs.twimg.com/amplify_video_thumb/2131516150018404352/img/0IaLb3jdemurvzGN.jpg" width="260" alt="ChatGPT account reel of community GPT-6.3 Astra builds"></a><br>
+<b><a href="https://x.com/ChatGPT/status/2131516978896703535">ChatGPT account reel of community GPT-6.3 Astra builds</a></b><br>
 <sub><a href="https://x.com/ChatGPT">@ChatGPT</a> · 461K views · 5.9K likes · Dec 11</sub><br>
 <sub><a href="https://x.com/ChatGPT/status/2131516978896703535">Post</a> · <a href="https://video.twimg.com/amplify_video/2131516150018404352/vid/avc1/1920x1080/ZOZwFBGMxgu9MPJa.mp4">▶ Watch (MP4)</a></sub>
 </td>
@@ -495,6 +511,45 @@ What each step makes lands on the same canvas, ready for the next. Nothing to in
 </table>
 
 Every project, sorted the same way, is on its category page below.
+
+<a id="rebuild"></a>
+## 🔧 Ready to rebuild
+
+**366 works** come with something to start from: the author's code, a live demo, their prompt, or our recipe. The most viewed:
+
+| Work | What you get | By | Views |
+|---|---|---|---:|
+| [The launch film 6.3 Astra made itself](https://x.com/OpenAI/status/2131466959531442389) | 📖 Recipe | [@OpenAI](https://x.com/OpenAI) | 18.7M |
+| [A 12-hour Unreal, fal and Blender preview](https://x.com/xikhar/status/2131710174582960467) | 📖 Recipe | [@xikhar](https://x.com/xikhar) | 9.86M |
+| [A dog that disappears when you pause](https://x.com/Elizaveta_ai/status/2131841074440118479) | 📖 Recipe | [@Elizaveta_ai](https://x.com/Elizaveta_ai) | 6.57M |
+| [A destruction game from one prompt](https://x.com/mattshumer_/status/2131474253505573013) | 📖 Recipe · ▶ Live demo | [@mattshumer_](https://x.com/mattshumer_) | 6.07M |
+| [Afterlight, a global illumination demo in the browser](https://x.com/Dimillian/status/2131676819099361417) | 📖 Recipe | [@Dimillian](https://x.com/Dimillian) | 1.28M |
+| [A Tokyo station platform in Three.js](https://x.com/norio/status/2131707015533871262) | 📖 Recipe | [@norio](https://x.com/norio) | 1.31M |
+| [6.3 Astra recreates the Sutro Baths in Blender](https://x.com/sharifshameem/status/2131470229683548483) | 📖 Recipe | [@sharifshameem](https://x.com/sharifshameem) | 2.39M |
+| [A glass dark mode toggle](https://x.com/matteodotsui/status/2131776178218561556) | 📖 Recipe | [@matteodotsui](https://x.com/matteodotsui) | 611K |
+| [“Make the most AI-slop video you possibly can”](https://x.com/MatthewBerman/status/2131483662709592168) | 📖 Recipe · 💬 Prompt | [@MatthewBerman](https://x.com/MatthewBerman) | 825K |
+| [Garden House, a floor plan that opens into a 3D house](https://x.com/adrianabelarde/status/2131606865507414464) | 📖 Recipe | [@adrianabelarde](https://x.com/adrianabelarde) | 995K |
+| [A racing game from one prompt, built over 24 hours](https://x.com/skirano/status/2131468244158726622) | 📖 Recipe | [@skirano](https://x.com/skirano) | 660K |
+| [6.3 Astra rebuilds the Crystal Palace in Blender](https://x.com/Dimillian/status/2131468152685121921) | 📖 Recipe | [@Dimillian](https://x.com/Dimillian) | 847K |
+
+[All 366 →](cases/rebuild.md)
+
+<a id="stacks"></a>
+## 🧱 By stack
+
+From the tools each post names. A work can be in more than one stack.
+
+🧊 [Three.js](cases/stack-threejs.md) (191) · 🟠 [Blender](cases/stack-blender.md) (300) · 🎛️ [WebGL, WebGPU and shaders](cases/stack-gpu.md) (59) · 🕹️ [Game engines (Unreal, Unity, Godot)](cases/stack-engines.md) (37) · ⚙️ [C++, Rust and other native code](cases/stack-native.md) (65) · 🐍 [Python](cases/stack-python.md) (55) · 🎞️ [Video made in code (FFmpeg, Remotion, Manim)](cases/stack-code-video.md) (22) · 🌐 [HTML, SVG and p5.js](cases/stack-web.md) (22) · 🎨 [With AI image, video, 3D or music models](cases/stack-media-ai.md) (210) · 💻 [Made in Codex](cases/stack-codex.md) (120)
+
+<a id="insights"></a>
+## 📊 What the works tell us
+
+- **351** authors say their work came from one prompt or one try; **598** gave a build time, with a median of **25 minutes**.
+- **1 in 5** of the works that name their tools also used an AI image, video or music model (Suno, Nano Banana, Seedance, Higgsfield, ElevenLabs…) besides the code.
+- The most named stacks: Blender (300), Three.js (191), C++, Rust and other native code (65).
+- Attention is concentrated: the top 1% of works drew **54%** of all views; the median work has 2.9K views.
+
+[All the numbers →](INSIGHTS.md)
 
 <a id="resources"></a>
 ## 📚 Resources: start here
@@ -518,18 +573,18 @@ Every project, sorted the same way, is on its category page below.
 
 | Category | Projects |
 |---|---:|
-| 🎬 [Audio, video &amp; multimodal](cases/av.md) | 813 |
-| ⚖️ [Model comparisons](cases/compare.md) | 262 |
-| 🧊 [3D &amp; physics](cases/3d.md) | 420 |
-| 🎮 [Games &amp; interactive](cases/games.md) | 357 |
-| 🖥️ [Front-end UI &amp; web design](cases/ui.md) | 90 |
-| 🤖 [Agents &amp; automation](cases/agents.md) | 97 |
-| 🎨 [Creative visuals, SVG &amp; shaders](cases/visuals.md) | 60 |
+| 🎬 [Audio, video &amp; multimodal](cases/av.md) | 910 |
+| ⚖️ [Model comparisons](cases/compare.md) | 382 |
+| 🧊 [3D &amp; physics](cases/3d.md) | 560 |
+| 🎮 [Games &amp; interactive](cases/games.md) | 344 |
+| 🖥️ [Front-end UI &amp; web design](cases/ui.md) | 84 |
+| 🤖 [Agents &amp; automation](cases/agents.md) | 98 |
+| 🎨 [Creative visuals, SVG &amp; shaders](cases/visuals.md) | 114 |
 | 🚀 [Official launch &amp; benchmark demos](cases/official.md) | 11 |
-| ⚙️ [Code engineering &amp; algorithms](cases/engineering.md) | 15 |
-| 📊 [Data visualization &amp; animation](cases/dataviz.md) | 8 |
-| 🧪 [Education &amp; science simulations](cases/education.md) | 34 |
-| ✨ [More standouts](cases/more.md) | 741 |
+| ⚙️ [Code engineering &amp; algorithms](cases/engineering.md) | 18 |
+| 📊 [Data visualization &amp; animation](cases/dataviz.md) | 11 |
+| 🧪 [Education &amp; science simulations](cases/education.md) | 44 |
+| ✨ [More standouts](cases/more.md) | 330 |
 
 > **About the model.** OpenAI released GPT‑6.3 Astra on Dec 11, 19:11 UTC ([announcement](https://x.com/OpenAI/status/2131466959531442389)); its API name is `gpt-6.3-astra`. Posts from the testing days before that are marked “Early access”. On Flowith it is a text model since Dec 12, 03:09 UTC. Flowith's Codex runs it too (checked Dec 14, 04:51 UTC).
 
@@ -551,11 +606,6 @@ Give Claude Code, Codex or any agent the whole list as data, so it can find idea
 - **Recipes for the hot cases:** the works that have been on Flowith's Trending on X board have a 📖 Recipe: how the author made it, from their own post, and how to make one like it on Flowith. They come with the skill ([index](skills/gpt-6-3-astra-cases/recipes/INDEX.md)).
 - Every line names the author and links the original post; covers and videos stay on X.
 
-<a id="remakes"></a>
-## 🛠 Our remakes
-
-We remake the best of these on Flowith and publish each one in full: the prompt, the code and the finished film. None is finished yet.
-
 <a id="rules"></a>
 ## ✅ How a project gets in
 
@@ -574,11 +624,18 @@ These rules are checked in `scripts/lint.mjs`.
 Suggest a project with the **Suggest a project** issue form, or edit `data/projects.json` and open a pull request; `node scripts/build.mjs` rebuilds every page. Are you an author who wants your post out of this list? Use the **Take my post down** form, or email support@flowith.cc. See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 <a id="make"></a>
+
 ## 🧰 Make your own, all on Flowith
 
-Code with Codex or Claude Code, 3D in Blender on a cloud Mac, and pictures, video, voice and music from the top models, all on one canvas. Nothing to install.
+1 in 5 of the works here that name their tools also used a separate AI tool for pictures, clips, voice or music (Suno, Nano Banana, Seedance, Higgsfield, ElevenLabs…), on top of a coding agent and often Blender. [Flowith](https://flowith.io/?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=studio) puts all of it on one canvas:
 
-**[▶ Start a project on Flowith](https://flowith.io/blank?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=footer-start)** · **[💻 Codex and Claude Code on Flowith](https://flowith.io/canvas/claude-code?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=footer-codex)** · **[🤖 Using Codex or Claude Code already? Add Flowith to it](https://flowith.io/agent?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=footer-agent)**
+| 💻 Code | 🧊 3D and rendering | 🎬 Pictures, video, voice and music |
+|:---|:---|:---|
+| Codex with GPT‑6.3 Astra, and Claude Code | A Mac in the cloud for every run, with Blender, a terminal and a browser | The top models in one place: GPT Image, Nano Banana, Seedream, Seedance, Kling, Veo |
+
+What each step makes lands on the same canvas, ready for the next. Nothing to install.
+
+**[▶ Start a project on Flowith](https://flowith.io/blank?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=studio-start)** · **[💻 Codex and Claude Code on Flowith](https://flowith.io/canvas/claude-code?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=studio-codex)** · **[🤖 Using Codex or Claude Code already? Add Flowith to it](https://flowith.io/agent?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=studio-agent)**
 
 ## More from Flowith
 

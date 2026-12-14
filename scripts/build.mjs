@@ -7,15 +7,18 @@
 //       (or the ids given), newest post first, in the same shape the "Trending on X" board takes.
 import fs from 'node:fs';
 import path from 'node:path';
-import { ROOT, BAR, RBAR, loadData, categoryOf, flowithLinks, flowithUrl, resourceUse, excerpt } from './lib.mjs';
+import { ROOT, BAR, RBAR, loadData, categoryOf, flowithLinks, flowithUrl, resourceUse, excerpt, ours, sharesOf, stacksOf, STACKS } from './lib.mjs';
 
 const args = process.argv.slice(2);
 const opt = (k) => { const i = args.indexOf(k); return i >= 0 ? args[i + 1] : undefined; };
 const data = loadData();
 const TOP = 60;
 // A project flagged needs-review (for example, the video may show another model's work) stays in the data
-// until someone decides, but is not shown.
-const shown = data.projects.filter((p) => !(p.flags || []).includes('needs-review'));
+// until someone decides, but is not shown. Nor is one whose post X no longer shows (post-unavailable, set by
+// refresh.mjs): there is nothing left to see or link, and the author may have taken it down. It comes back on its
+// own if the post does.
+const HIDDEN = new Set(['needs-review', 'post-unavailable']);
+const shown = data.projects.filter((p) => !(p.flags || []).some((f) => HIDDEN.has(f)));
 // Recipes: a hand-checked "how it was made, and how to make one like it on Flowith" for the hot cases (the works that
 // have been on Flowith's Trending on X board), written from the author's own post. They live inside the skill, so an
 // agent that has the skill (in Codex, Claude Code, or a Flowith Skills library) has them too. INDEX.md is generated.
@@ -67,10 +70,21 @@ const L = {
     day(iso) { const d = new Date(iso); return `${MON[d.getUTCMonth()]} ${d.getUTCDate()}`; },
     unit: (n, w) => `${n} ${w}`,
     title: 'Awesome GPT‑6.3 Astra',
-    tagline: (n, r) => `${n} things people made with GPT‑6.3 Astra and posted on X, and ${r} resources to make your own.`,
+    tagline: (n, r, k) => `${n} things people made with GPT‑6.3 Astra and posted on X, ${k} of them with code, a demo, a prompt or a recipe to start from, and ${r} resources to make your own.`,
     promise: 'Every card shows the post\'s own cover and links the original post, the MP4, and the code or demo when there is one.',
     makeOne: 'Flowith Community', add: 'Add a project', resources: 'Resources', agents: 'For agents',
-    updated: '**Updated as new works appear on X.** ⭐ Star or 👀 Watch the repo to see new ones first.',
+    updated: '**New works are added as they appear on X, and the numbers are re-read every day.** ⭐ Star or 👀 Watch the repo to see new ones first.',
+    flowithLine: (home, start) => `Want to make one? [Flowith](${home}) runs Codex with GPT‑6.3 Astra, Blender on a cloud Mac, and the top image, video and music models, on one canvas. **[▶ Start on Flowith](${start})**`,
+    badge: { recipe: '📖 Recipe', code: '💻 Code', demo: '▶ Live demo', prompt: '💬 Prompt' },
+    rebuild: 'Ready to rebuild', stacks: 'By stack', insights: 'What the works tell us',
+    rebuildIntro: (k) => `**${k} works** come with something to start from: the author's code, a live demo, their prompt, or our recipe. The most viewed:`,
+    rebuildCols: ['Work', 'What you get', 'By', 'Views'], rebuildAll: (k) => `All ${k} →`,
+    rebuildPageIntro: (k) => `**${k} works** that come with the author's code, a live demo, their prompt, or our recipe (how the author made it, from their own post, and how to make one like it), sorted by engagement.`,
+    stacksIntro: 'From the tools each post names. A work can be in more than one stack.',
+    stackPageIntro: (n) => `**${n} works** whose posts name these tools. The ones with code, a demo, a prompt or a recipe come first, then the rest; each part is sorted by engagement.`,
+    stackCols: ['Work', 'What you get', 'By', 'Views', 'Category'],
+    insightsIntro: (n) => `What ${n} works and their authors' own words say about making things with GPT‑6.3 Astra. Every number is computed from the list each time it is built.`,
+    insightsMore: 'All the numbers →',
     studioTitle: '🧰 Make your own, all on Flowith',
     studioLead: (r, names, url) => `1 in ${r} of the works here that name their tools also used a separate AI tool for pictures, clips, voice or music (${names}…), on top of a coding agent and often Blender. [Flowith](${url}) puts all of it on one canvas:`,
     studioCols: ['💻 Code', '🧊 3D and rendering', '🎬 Pictures, video, voice and music'],
@@ -128,10 +142,21 @@ const L = {
     day(iso) { const d = bj(iso); return `${d.getUTCMonth() + 1}-${pad(d.getUTCDate())}`; },
     unit: (n, w) => (/[万亿]$/.test(n) ? n + w : `${n} ${w}`),
     title: 'Awesome GPT‑6.3 Astra',
-    tagline: (n, r) => `大家用 GPT‑6.3 Astra 做出来、发在 X 上的 ${n} 个作品，加上 ${r} 份自己动手用得上的资源。`,
+    tagline: (n, r, k) => `大家用 GPT‑6.3 Astra 做出来、发在 X 上的 ${n} 个作品，其中 ${k} 个附了代码、演示、提示词或做法，可以照着做；另有 ${r} 份自己动手用得上的资源。`,
     promise: '每张卡片都用原帖自己的封面，附原帖、MP4、代码或演示链接（有的话）。',
     makeOne: 'Flowith 社区', add: '投稿', resources: '资源', agents: '给 Agent 用',
-    updated: '**X 上有新作品就持续更新。** 点 ⭐ Star 或 👀 Watch，新案例第一时间看到。',
+    updated: '**X 上有新作品就收进来，数据每天重新读一遍。** 点 ⭐ Star 或 👀 Watch，新案例第一时间看到。',
+    flowithLine: (home, start) => `想自己做一个？[Flowith](${home}) 上有能用 GPT‑6.3 Astra 的 Codex、带 Blender 的云端 Mac，以及主流的生图、视频和音乐模型，都在一张画布上。**[▶ 在 Flowith 开始做](${start})**`,
+    badge: { recipe: '📖 做法', code: '💻 代码', demo: '▶ 在线演示', prompt: '💬 提示词' },
+    rebuild: '可以照着做的', stacks: '按技术栈', insights: '从作品里看出的规律',
+    rebuildIntro: (k) => `**${k} 个作品**附了能上手的东西：作者的代码、在线演示、提示词，或我们写的做法。播放最多的几个：`,
+    rebuildCols: ['作品', '附了什么', '作者', '播放'], rebuildAll: (k) => `全部 ${k} 个 →`,
+    rebuildPageIntro: (k) => `**${k} 个作品**附了作者的代码、在线演示、提示词，或我们写的做法（依据作者自己的帖子写怎么做的，以及怎么做一个类似的），按互动热度排序。`,
+    stacksIntro: '按每条帖子自己写到的工具归类，一个作品可能属于好几类。',
+    stackPageIntro: (n) => `**${n} 个作品**的帖子写到了这些工具。附了代码、演示、提示词或做法的排在前面，其余在后面，各自按互动热度排序。`,
+    stackCols: ['作品', '附了什么', '作者', '播放', '分类'],
+    insightsIntro: (n) => `从 ${n} 个作品和作者自己的话里，看用 GPT‑6.3 Astra 做东西是什么样子。每个数字都是每次生成页面时从清单里现算的。`,
+    insightsMore: '全部数字 →',
     studioTitle: '🧰 自己做一个，全在 Flowith 上',
     studioLead: (r, names, url) => `这里写明了工具的作品里，每 ${r} 个就有 1 个除了写代码的 Agent（常常还有 Blender），还另开了 AI 工具做画面、视频、配音或配乐（${names}…）。[Flowith](${url}) 把这些都放在同一张画布上：`,
     studioCols: ['💻 写代码', '🧊 3D 和渲染', '🎬 图片、视频、配音和音乐'],
@@ -187,19 +212,27 @@ const MORE = [
 ];
 
 const pick = (o, lang) => (o && (o[lang] || o.en)) || '';
-const curated = (p) => p.source === 'curated';
 const quoted = (s, lang) => (lang === 'zh' ? `「${s}」` : `“${s}”`);
+// What someone who wants to make one like it gets (lib.mjs sharesOf), and the works that give more than notes.
+const sharesFor = (p) => sharesOf(p, recipes.has(p.id));
+const BUILDABLE = new Set(['recipe', 'code', 'demo', 'prompt']);
+const buildable = (p) => sharesFor(p).some((x) => BUILDABLE.has(x));
+const badges = (p, lang) => sharesFor(p).filter((x) => BUILDABLE.has(x)).map((x) => L[lang].badge[x]);
 
 function card(p, lang, { full }) {
   const t = L[lang];
   const f = flowithLinks(p, data);
-  const title = curated(p) ? pick(p.title, lang) : quoted(p.title.en, lang);
-  const alt = excerpt(curated(p) ? pick(p.title, lang) : p.title.en, 80);
+  // Our own title (curated or rewritten), or until then a short quote of the post.
+  const title = ours(p) ? pick(p.title, lang) : quoted(p.title.en, lang);
+  const alt = excerpt(ours(p) ? pick(p.title, lang) : p.title.en, 80);
   const out = [];
   if (p.media?.cover) out.push(`<a href="${esc(p.x.url)}"><img src="${esc(p.media.cover)}" width="260" alt="${esc(alt)}"></a><br>`);
-  if (full && !curated(p)) out.push(`<sub>${esc(quoted(excerpt(pick(p.what, lang), 160), lang))}</sub><br>`);
+  if (full && !ours(p)) out.push(`<sub>${esc(quoted(excerpt(pick(p.what, lang), 160), lang))}</sub><br>`);
   else out.push(`<b><a href="${esc(p.x.url)}">${esc(title)}</a></b><br>`);
-  if (full && curated(p)) {
+  // What you can start from, at a glance: the author's code, a live demo, the prompt, our recipe.
+  const b = badges(p, lang);
+  if (b.length) out.push(`<sub>${b.map((x) => `<code>${x}</code>`).join(' ')}</sub><br>`);
+  if (full && ours(p)) {
     out.push(`<sub>${esc(pick(p.what, lang))}</sub><br>`);
   }
   // Context that changes how to read the work (the author works at OpenAI, or shared someone else's work): on every card.
@@ -264,10 +297,11 @@ function mediaShare() {
   return { r: media.length ? Math.round(named.length / media.length) : 0, names: [...count].sort((a, b) => b[1] - a[1]).slice(0, 5).map(([x]) => x) };
 }
 const studioUrls = (where) => ({ start: flowithUrl('/blank', `${where}-start`), cc: flowithUrl('/canvas/claude-code', `${where}-codex`), agent: flowithUrl('/agent', `${where}-agent`) });
-// The README's top: what Flowith adds to these works, said plainly, with the three ways in (Break Du, 12-14).
+// What Flowith adds to these works, said plainly, with the three ways in (Break Du, 12-14). It sits at the README's
+// bottom (#make); the top has one line and one button, so the works come first (Koho, 12-14).
 function studio(lang) {
   const t = L[lang], m = mediaShare();
-  const out = [`### ${t.studioTitle}\n`];
+  const out = [`## ${t.studioTitle}\n`];
   if (m.r) out.push(t.studioLead(m.r, m.names.join(lang === 'en' ? ', ' : '、'), flowithUrl('/', 'studio')) + '\n');
   out.push(`| ${t.studioCols.join(' | ')} |\n|:---|:---|:---|\n| ${t.studioCells(data.flowithCodex).join(' | ')} |\n`);
   out.push(t.studioLine + '\n');
@@ -279,14 +313,17 @@ function readme(lang) {
   const t = L[lang];
   const file = lang === 'en' ? 'README.md' : 'README.zh-CN.md';
   const n = shown.length.toLocaleString('en-US');
+  const k = rebuildList.length.toLocaleString('en-US');
+  const sfx = t.suffix;
   const out = [];
   out.push('<!-- Generated by scripts/build.mjs from data/projects.json. Do not edit by hand. -->');
   out.push('<div align="center">\n');
   out.push(`# ${t.title}\n`);
-  out.push(`**${t.tagline(n, resources.length)}**<br>\n${t.promise}\n`);
+  out.push(`**${t.tagline(n, resources.length, k)}**<br>\n${t.promise}\n`);
   out.push(`${t.updated}\n`);
-  out.push(studio(lang));
-  out.push(`${t.other(file)} · [📚 ${t.resources}](${resFile(lang)}) · [🤖 ${t.agents}](#agents) · [${t.makeOne}](${flowithUrl('/community', 'header')}) · [${t.changelog}](CHANGELOG.md) · [${t.add}](CONTRIBUTING.md)\n`);
+  // Flowith in one line at the top; what it adds, in full, is at the bottom (#make).
+  out.push(`${t.flowithLine(flowithUrl('/', 'header'), flowithUrl('/blank', 'header-start'))}\n`);
+  out.push(`${t.other(file)} · [🔧 ${t.rebuild}](#rebuild) · [🧱 ${t.stacks}](#stacks) · [📊 ${t.insights}](INSIGHTS${sfx}.md) · [📚 ${t.resources}](${resFile(lang)}) · [🤖 ${t.agents}](#agents) · [${t.changelog}](CHANGELOG.md) · [${t.add}](CONTRIBUTING.md)\n`);
   out.push(`<sub>${t.stamp(n, asOf(lang, shown))}</sub>\n`);
   // One line of categories up top, so the covers start on the first screen; the full table comes after them.
   out.push(`<sub>${usedCats().map((c) => `${c.icon} [${esc(c[lang])}](${catFile(c, lang)})`).join(' · ')}</sub>\n`);
@@ -297,6 +334,20 @@ function readme(lang) {
   out.push(`<a id="top"></a>\n## 🔥 ${t.top(top.length)}\n`);
   out.push(grid(top, lang, { full: false }) + '\n');
   out.push(t.topMore + '\n');
+
+  out.push(`<a id="rebuild"></a>\n## 🔧 ${t.rebuild}\n`);
+  out.push(t.rebuildIntro(k) + '\n');
+  out.push(workTable(rebuildList.slice(0, 12), lang, { category: false }) + '\n');
+  out.push(`[${t.rebuildAll(k)}](cases/rebuild${sfx}.md)\n`);
+
+  out.push(`<a id="stacks"></a>\n## 🧱 ${t.stacks}\n`);
+  out.push(t.stacksIntro + '\n');
+  out.push(usedStacks().map((st) => `${st.icon} [${esc(st[lang])}](${stackFile(st, lang)}) (${stackList(st).length.toLocaleString('en-US')})`).join(' · ') + '\n');
+
+  out.push(`<a id="insights"></a>\n## 📊 ${t.insights}\n`);
+  out.push(insightBullets(lang).map((x) => `- ${x}`).join('\n') + '\n');
+  out.push(`[${t.insightsMore}](INSIGHTS${sfx}.md)\n`);
+
   out.push(startHere(lang));
 
   out.push(`<a id="categories"></a>\n## ${t.categories}\n`);
@@ -307,19 +358,200 @@ function readme(lang) {
   out.push(`<a id="agents"></a>\n## 🤖 ${t.agentsTitle}\n`);
   out.push(t.agentsText(REPO).replaceAll('SKILLS_URL', flowithUrl('/skills', 'agents-skills')) + '\n');
 
-  out.push(`<a id="remakes"></a>\n## 🛠 ${t.remakes}\n`);
-  out.push(t.remakesText + '\n');
+  // Shown once there is a finished remake to show; until then the README promises nothing.
+  if (data.projects.some((p) => p.flowith?.remake?.status === 'done')) {
+    out.push(`<a id="remakes"></a>\n## 🛠 ${t.remakes}\n`);
+    out.push(t.remakesText + '\n');
+  }
   out.push(`<a id="rules"></a>\n## ✅ ${t.rules}\n`);
   out.push(t.rulesList(data.release).map((r, i) => `${i + 1}. ${r}`).join('\n') + '\n');
   out.push(t.rulesCode + '\n');
   out.push(`<a id="contribute"></a>\n## 🙌 ${t.contribute}\n`);
   out.push(t.contributeText + '\n');
-  out.push(`<a id="make"></a>\n## ${t.studioTitle}\n`);
-  out.push(t.studioShortLine + '\n');
-  out.push(t.studioLinks(studioUrls('footer')) + '\n');
+  out.push(`<a id="make"></a>\n`);
+  out.push(studio(lang));
   out.push(`## ${t.more}\n`);
   out.push(MORE.map((m) => `- [${m.repo}](https://github.com/flowith-ai/${m.repo}): ${m[lang]}`).join('\n') + '\n');
   out.push(`---\n\n${t.footer.replace('FLOWITH', flowithUrl('/', 'footer'))}\n`);
+  return out.join('\n');
+}
+
+// ---------- works with something to start from, and works by stack: compact tables, no covers ----------
+const rebuildList = byRank.filter(buildable);
+const titleOf = (p, lang) => (ours(p) ? pick(p.title, lang) : quoted(excerpt(p.title.en, 80), lang));
+function workTable(list, lang, { category = true } = {}) {
+  const t = L[lang];
+  const cols = category ? t.stackCols : t.rebuildCols;
+  const rows = [`| ${cols.join(' | ')} |`, `|---|---|---|---:|${category ? '---|' : ''}`];
+  const cell = (s) => esc(s).replace(/\|/g, '\\|');
+  for (const p of list) {
+    const r = [`[${cell(titleOf(p, lang))}](${p.x.url})`, badges(p, lang).join(' · ') || '—', `[${cell(p.x.handle)}](https://x.com/${p.x.handle.slice(1)})`, t.num(p.stats.views)];
+    if (category) { const c = categoryOf(data, p.category); r.push(`${c.icon} ${cell(c[lang])}`); }
+    rows.push(`| ${r.join(' | ')} |`);
+  }
+  return rows.join('\n');
+}
+function rebuildPage(lang) {
+  const t = L[lang], sfx = t.suffix;
+  const out = ['<!-- Generated by scripts/build.mjs from data/projects.json. Do not edit by hand. -->'];
+  out.push(`[${t.back2}](../${lang === 'en' ? 'README.md' : 'README.zh-CN.md'}#rebuild) · ${t.other(`rebuild${sfx}.md`)}\n`);
+  out.push(`# 🔧 ${t.rebuild}\n`);
+  out.push(`${t.rebuildPageIntro(rebuildList.length.toLocaleString('en-US'))} ${t.studioShort(flowithUrl('/blank', 'rebuild'))}\n`);
+  out.push(`<sub>${t.readAt(asOf(lang, rebuildList))}</sub>\n`);
+  out.push(workTable(rebuildList, lang) + '\n');
+  return out.join('\n');
+}
+const MIN_STACK = 10;
+const stackLists = new Map();
+const stackList = (st) => {
+  if (!stackLists.has(st.id)) {
+    const all = byRank.filter((p) => stacksOf(p).includes(st.id));
+    stackLists.set(st.id, [...all.filter(buildable), ...all.filter((p) => !buildable(p))]);
+  }
+  return stackLists.get(st.id);
+};
+const usedStacks = () => STACKS.filter((st) => stackList(st).length >= MIN_STACK);
+const stackFile = (st, lang) => `cases/stack-${st.id}${L[lang].suffix}.md`;
+function stackPage(st, lang) {
+  const t = L[lang], list = stackList(st);
+  const out = ['<!-- Generated by scripts/build.mjs from data/projects.json. Do not edit by hand. -->'];
+  out.push(`[${t.back2}](../${lang === 'en' ? 'README.md' : 'README.zh-CN.md'}#stacks) · ${t.other(path.basename(stackFile(st, lang)))}\n`);
+  out.push(`# ${st.icon} ${esc(st[lang])}\n`);
+  out.push(`${t.stackPageIntro(list.length.toLocaleString('en-US'))} ${t.stacksIntro}\n`);
+  out.push(`<sub>${usedStacks().map((x) => (x.id === st.id ? `**${esc(x[lang])}**` : `[${esc(x[lang])}](${path.basename(stackFile(x, lang))})`)).join(' · ')}</sub>\n`);
+  out.push(workTable(list, lang) + '\n');
+  return out.join('\n');
+}
+
+// ---------- what the works tell us: computed from the list, so every number stays true as it grows ----------
+// Rounded: these are counts of views and minutes.
+const median = (xs) => { const a = [...xs].sort((x, y) => x - y); if (!a.length) return 0; const m = a.length >> 1; return Math.round(a.length % 2 ? a[m] : (a[m - 1] + a[m]) / 2); };
+const pct = (a, b) => (b ? Math.round((100 * a) / b) : 0);
+const share = (a, b) => (a && !pct(a, b) ? '<1%' : `${pct(a, b)}%`);
+const claimsOf = (p) => (p.authorSays || []).map((c) => c.en || '');
+// What authors say, read from their own claims (authorSays). Nobody re-ran these; the page says so.
+const ONE_SHOT = /one[- ]?(shot|go|prompt|pass|try)|single prompt|first (try|attempt)|no second tries|no (follow[- ]?ups|edits|retries)|without (any )?(edits|changes|follow[- ]?ups)/i;
+const PURE_CODE = /pure code|only code|all (in )?code|code only|100% code|no (video|image)[- ]generat|no external assets|no assets/i;
+// The first time span in a claim ("1 hour 7 minutes", "26 min"), in minutes; null for none, or when the span is the
+// length of the video ("a 3 minute film", "2 hours long"). In a comparison only the first model's time counts.
+const SPAN = /(\d+(?:\.\d+)?)\s*(days?|hours?|hrs?|h|minutes?|mins?|m)\b(?:,?\s*(?:and\s*)?(\d+(?:\.\d+)?)\s*(minutes?|mins?|m)\b)?/i;
+function minutesOf(claim) {
+  const m = claim.match(SPAN);
+  if (!m || /^\s*(long|video|film|clip|song|track|animation|movie|short|of (footage|video|animation))\b/i.test(claim.slice(m.index + m[0].length))) return null;
+  const unit = (n, u) => (/^d/i.test(u) ? +n * 1440 : /^h/i.test(u) ? +n * 60 : +n);
+  const v = unit(m[1], m[2]) + (m[3] ? unit(m[3], m[4]) : 0);
+  return v > 0 ? v : null;
+}
+const EFFORTS = [['max', /\bmax(imum)?\b/i], ['xhigh', /\bx-?high\b|extra[- ]high/i], ['high', /\bhigh\b/i], ['medium', /\bmedium\b/i], ['low', /\blow\b/i]];
+const effortOf = (claim) => (/(effort|setting|mode|reasoning|thinking)/i.test(claim) ? (EFFORTS.find(([, re]) => re.test(claim)) || [])[0] : undefined);
+const TIME_BUCKETS = [[0, 30], [30, 120], [120, 720], [720, Infinity]];
+let insightCache = null;
+function insightData() {
+  if (insightCache) return insightCache;
+  const S = shown;
+  const said = S.filter((p) => (p.authorSays || []).length);
+  const times = S.map((p) => claimsOf(p).map(minutesOf).filter((x) => x != null)).filter((a) => a.length).map((a) => Math.max(...a));
+  const efforts = Object.fromEntries(EFFORTS.map(([k]) => [k, 0]));
+  for (const p of S) { const e = claimsOf(p).map(effortOf).find(Boolean); if (e) efforts[e]++; }
+  const views = S.map((p) => p.stats.views || 0).sort((a, b) => b - a);
+  const total = views.reduce((a, b) => a + b, 0);
+  const topShare = (f) => pct(views.slice(0, Math.max(1, Math.round(S.length * f))).reduce((a, b) => a + b, 0), total);
+  const has = (k) => S.filter((p) => sharesFor(p).includes(k)).length;
+  const posted = S.map((p) => p.x.posted).sort();
+  insightCache = {
+    n: S.length, authors: new Set(S.map((p) => p.x.handle.toLowerCase())).size, first: posted[0], last: posted[posted.length - 1],
+    early: S.filter((p) => Date.parse(p.x.posted) < Date.parse(data.release.at)).length,
+    top1: topShare(0.01), top10: topShare(0.1), medianViews: median(views),
+    buildable: rebuildList.length, recipe: has('recipe'), code: has('code'), demo: has('demo'), prompt: has('prompt'),
+    notesOnly: S.filter((p) => !buildable(p) && sharesFor(p).includes('notes')).length, postOnly: S.filter((p) => !sharesFor(p).length).length,
+    said: said.length, oneShot: S.filter((p) => claimsOf(p).some((c) => ONE_SHOT.test(c))).length,
+    pure: S.filter((p) => claimsOf(p).some((c) => PURE_CODE.test(c))).length,
+    times, medianTime: median(times), buckets: TIME_BUCKETS.map(([a, b]) => times.filter((m) => m >= a && m < b).length), efforts,
+    media: mediaShare(),
+    cats: usedCats().map((c) => ({ c, n: catList(c).length, v: median(catList(c).map((p) => p.stats.views || 0)), b: catList(c).filter(buildable).length })),
+    stacks: usedStacks().map((st) => ({ st, n: stackList(st).length, v: median(stackList(st).map((p) => p.stats.views || 0)), b: stackList(st).filter(buildable).length })).sort((a, b) => b.n - a.n),
+  };
+  return insightCache;
+}
+const dur = (m, lang) => (m < 60 ? (lang === 'en' ? `${Math.round(m)} minutes` : `${Math.round(m)} 分钟`) : (lang === 'en' ? `${+(m / 60).toFixed(1)} hours` : `${+(m / 60).toFixed(1)} 小时`));
+const N = (x) => x.toLocaleString('en-US');
+function insightBullets(lang) {
+  // Tech stacks only: "with AI media models" and "made in Codex" are how, not what with.
+  const d = insightData(), top = d.stacks.filter((x) => !['media-ai', 'codex'].includes(x.st.id)).slice(0, 3);
+  const names = d.media.names.join(lang === 'en' ? ', ' : '、');
+  return lang === 'en' ? [
+    `**${N(d.oneShot)}** authors say their work came from one prompt or one try; **${N(d.times.length)}** gave a build time, with a median of **${dur(d.medianTime, 'en')}**.`,
+    `**1 in ${d.media.r}** of the works that name their tools also used an AI image, video or music model (${names}…) besides the code.`,
+    `The most named stacks: ${top.map((x) => `${x.st.en} (${N(x.n)})`).join(', ')}.`,
+    `Attention is concentrated: the top 1% of works drew **${d.top1}%** of all views; the median work has ${L.en.num(d.medianViews)} views.`,
+  ] : [
+    `**${N(d.oneShot)}** 位作者说作品是一句提示词或一次做成的；**${N(d.times.length)}** 位说了花多久，中位数 **${dur(d.medianTime, 'zh')}**。`,
+    `写明了工具的作品里，**每 ${d.media.r} 个就有 1 个**除了写代码，还用了 AI 生图、视频或音乐模型（${names}…）。`,
+    `写到最多的技术栈：${top.map((x) => `${x.st.zh}（${N(x.n)}）`).join('、')}。`,
+    `关注度很集中：最热的 1% 作品拿走了全部播放的 **${d.top1}%**；作品播放的中位数是 ${L.zh.num(d.medianViews)}。`,
+  ];
+}
+function insightsPage(lang) {
+  const t = L[lang], d = insightData(), en = lang === 'en';
+  const out = ['<!-- Generated by scripts/build.mjs from data/projects.json. Do not edit by hand. -->'];
+  out.push(`[${t.back2}](${en ? 'README.md' : 'README.zh-CN.md'}#insights) · ${en ? '[简体中文](INSIGHTS.zh-CN.md)' : '[English](INSIGHTS.md)'}\n`);
+  out.push(`# 📊 ${t.insights}\n`);
+  out.push(`${t.insightsIntro(N(d.n))}\n`);
+  out.push(`<sub>${t.readAt(asOf(lang, shown))}</sub>\n`);
+  const eff = EFFORTS.map(([k]) => `${k} ${N(d.efforts[k])}`).join(' · ');
+  const bucketNames = en ? ['under 30 minutes', '30 minutes to 2 hours', '2 to 12 hours', '12 hours or more'] : ['30 分钟以内', '30 分钟到 2 小时', '2 到 12 小时', '12 小时以上'];
+  if (en) {
+    out.push('## At a glance\n');
+    out.push([
+      `- **${N(d.n)} works** by **${N(d.authors)} authors**, posted between ${L.en.time(d.first)} and ${L.en.time(d.last)}; ${N(d.early)} of them are early-access posts from before the release.`,
+      `- The top 1% of works drew **${d.top1}%** of all views, the top 10% drew **${d.top10}%**. The median work has ${L.en.num(d.medianViews)} views.`,
+      `- **${N(d.buildable)} works (${pct(d.buildable, d.n)}%)** come with something to start from: the author's code (${N(d.code)}), a live demo (${N(d.demo)}), the prompt (${N(d.prompt)}) or our recipe (${N(d.recipe)}). Another ${N(d.notesOnly)} have the author's notes on how; ${N(d.postOnly)} are the post alone.`,
+    ].join('\n') + '\n');
+    out.push('## How the authors say they made it\n');
+    out.push(`On ${N(d.said)} works the author says something about how it was made. These are their own words; nobody here re-ran them.\n`);
+    out.push([
+      `- **One prompt or one try:** ${N(d.oneShot)} works.`,
+      `- **A build time:** ${N(d.times.length)} works, median **${dur(d.medianTime, 'en')}**: ${d.buckets.map((x, i) => `${bucketNames[i]} ${N(x)}`).join(' · ')}.`,
+      `- **The effort setting they used:** ${eff}.`,
+      `- **Code only, no generated pictures or video:** ${N(d.pure)} works.`,
+      `- **AI media tools besides the code:** 1 in ${d.media.r} of the works that name their tools (${d.media.names.join(', ')}…).`,
+    ].join('\n') + '\n');
+  } else {
+    out.push('## 一眼看全\n');
+    out.push([
+      `- **${N(d.n)} 个作品**，来自 **${N(d.authors)} 位作者**，发于${L.zh.time(d.first)} 至 ${L.zh.time(d.last).replace('北京时间 ', '')}；其中 ${N(d.early)} 个是正式发布前的测试帖。`,
+      `- 最热的 1% 作品拿走了全部播放的 **${d.top1}%**，最热的 10% 拿走 **${d.top10}%**。作品播放的中位数是 ${L.zh.num(d.medianViews)}。`,
+      `- **${N(d.buildable)} 个作品（${pct(d.buildable, d.n)}%）**附了能上手的东西：作者的代码（${N(d.code)}）、在线演示（${N(d.demo)}）、提示词（${N(d.prompt)}）或我们写的做法（${N(d.recipe)}）。另有 ${N(d.notesOnly)} 个只有作者说的做法；${N(d.postOnly)} 个只有原帖。`,
+    ].join('\n') + '\n');
+    out.push('## 作者说自己是怎么做的\n');
+    out.push(`${N(d.said)} 个作品的作者说了是怎么做的。下面都是作者自己的说法，我们没有重跑验证。\n`);
+    out.push([
+      `- **一句提示词或一次做成：** ${N(d.oneShot)} 个。`,
+      `- **说了花多久：** ${N(d.times.length)} 个，中位数 **${dur(d.medianTime, 'zh')}**：${d.buckets.map((x, i) => `${bucketNames[i]} ${N(x)}`).join(' · ')}。`,
+      `- **用的推理档位：** ${eff}。`,
+      `- **纯代码，没用 AI 生成画面或视频：** ${N(d.pure)} 个。`,
+      `- **写代码之外还用了 AI 媒体工具：** 写明工具的作品里每 ${d.media.r} 个有 1 个（${d.media.names.join('、')}…）。`,
+    ].join('\n') + '\n');
+  }
+  out.push(`## ${en ? 'What people made' : '大家做了什么'}\n`);
+  out.push(`| ${(en ? ['Category', 'Works', 'Share', 'Median views', 'With something to start from'] : ['分类', '作品', '占比', '播放中位数', '附了能上手的东西']).join(' | ')} |\n|---|---:|---:|---:|---:|`);
+  for (const x of d.cats) out.push(`| ${x.c.icon} [${esc(x.c[lang])}](${catFile(x.c, lang)}) | ${N(x.n)} | ${share(x.n, d.n)} | ${t.num(x.v)} | ${N(x.b)} |`);
+  out.push('');
+  out.push(`## ${en ? 'What they made it with' : '用什么做的'}\n`);
+  out.push(`${t.stacksIntro}\n`);
+  out.push(`| ${(en ? ['Stack', 'Works', 'Median views', 'With something to start from'] : ['技术栈', '作品', '播放中位数', '附了能上手的东西']).join(' | ')} |\n|---|---:|---:|---:|`);
+  for (const x of d.stacks) out.push(`| ${x.st.icon} [${esc(x.st[lang])}](${stackFile(x.st, lang)}) | ${N(x.n)} | ${t.num(x.v)} | ${N(x.b)} |`);
+  out.push('');
+  out.push(`## ${en ? 'How to read these numbers' : '怎么看这些数字'}\n`);
+  out.push((en ? [
+    '- Views and likes are X\'s, read at the times above. A post from a large account gets far more views than the same work from a small one.',
+    '- Build times, settings and "one shot" are what the authors wrote. They describe the works whose authors said so, not every work.',
+    '- Categories and stacks come from each post\'s own text and the tools it names, so a work whose post names no tool is in no stack.',
+  ] : [
+    '- 播放和点赞是 X 上的数，查的时间见上。大号发的作品，播放会比小号发的同样作品多得多。',
+    '- 花多久、开什么档位、是不是一次做成，都是作者自己写的，只代表说了这些的作品，不代表全部。',
+    '- 分类和技术栈依据每条帖子自己的文字和写到的工具；帖子没写工具的作品不在任何技术栈里。',
+  ]).join('\n') + '\n');
   return out.join('\n');
 }
 
@@ -432,7 +664,8 @@ function agentCase(p, i) {
   const handle = p.x.handle.replace(/^@/, '');
   return {
     id: p.id, rank: i + 1, category: p.category,
-    title: both2(p.title), what: curated(p) ? both2(p.what) : both2(p.what, (x) => excerpt(x, 160)),
+    title: both2(p.title), what: ours(p) ? both2(p.what) : both2(p.what, (x) => excerpt(x, 160)),
+    wording: ours(p) ? 'ours' : 'post', stack: stacksOf(p), shares: sharesFor(p),
     author: { name: p.x.name, handle: p.x.handle, url: `https://x.com/${handle}` },
     post: p.x.url, posted: p.x.posted, earlyAccess: Date.parse(p.x.posted) < Date.parse(data.release.at),
     views: p.stats.views ?? null, likes: p.stats.likes ?? null, statsAt: p.stats.at ?? null,
@@ -462,13 +695,17 @@ function llmsTxt() {
     `> ${shown.length.toLocaleString('en-US')} things people made with GPT‑6.3 Astra and posted on X (films, games, 3D, UI, code), each with the author, the original post, X's numbers and, when the author said, how it was made; plus ${resources.length} resources. Updated as new works appear on X. Maintained by Flowith.\n`,
     'Use it to find ideas and reference cases. Name the author and link the original post when you use one. Covers and videos are served by X: link them, don\'t copy them. `authorSays` and `prompt` are what the author said, quoted briefly.\n',
     '## Data\n',
-    `- [data/cases.jsonl](${RAW}/data/cases.jsonl): one work per line, most viewed and liked first. Fields: id, rank, category, title, what, author, post, posted, earlyAccess, views, likes, statsAt, cover, mp4, links, tools, vs, authorSays, prompt, makeOnFlowith, page`,
+    `- [data/cases.jsonl](${RAW}/data/cases.jsonl): one work per line, most viewed and liked first. Fields: id, rank, category, title, what, wording, stack, shares, author, post, posted, earlyAccess, views, likes, statsAt, cover, mp4, links, tools, vs, authorSays, prompt, recipe, note, makeOnFlowith, page`,
     `- [data/resources.jsonl](${RAW}/data/resources.jsonl): one resource per line: OpenAI's docs, style and prompt libraries, code, tools, guides, benchmarks and reading`,
     `- [Agent skill](${RAW}/skills/gpt-6-3-astra-cases/SKILL.md): how to search the cases and present them; install with \`npx skills add ${REPO}\`\n`,
     ...(recipes.size ? [`- [Recipes](${RAW}/skills/gpt-6-3-astra-cases/recipes/INDEX.md): how ${recipes.size} hot cases were made and how to make one like each on Flowith, one file per case\n`] : []),
     '## Categories\n',
     ...usedCats().map((c) => `- [${c.en}](${RAW}/cases/${c.id}.md): ${catList(c).length} work${catList(c).length === 1 ? '' : 's'}, category id \`${c.id}\``),
+    '', '## Stacks\n',
+    ...usedStacks().map((st) => `- [${st.en}](${RAW}/${stackFile(st, 'en')}): ${stackList(st).length} works, stack id \`${st.id}\``),
     '', '## Optional\n',
+    `- [Ready to rebuild](${RAW}/cases/rebuild.md): every work with code, a demo, a prompt or a recipe`,
+    `- [What the works tell us](${RAW}/INSIGHTS.md): one-prompt works, build times, effort settings, stacks and where the views go, computed from the data`,
     `- [README](${RAW}/README.md): the 60 hottest, with covers`,
     `- [Resources](${RAW}/RESOURCES.md): every resource, described`,
     `- [How the list is kept](${RAW}/CONTRIBUTING.md): what gets in, quotes, credit and takedowns`,
@@ -478,6 +715,11 @@ function llmsTxt() {
 
 const outputs = { 'README.md': readme('en'), 'README.zh-CN.md': readme('zh'), 'RESOURCES.md': resourcesPage('en'), 'RESOURCES.zh-CN.md': resourcesPage('zh'), 'CHANGELOG.md': changelogPage() };
 for (const c of usedCats()) for (const lang of ['en', 'zh']) for (let i = 1; i <= pageCount(c); i++) outputs[catFile(c, lang, i)] = categoryPage(c, lang, i);
+for (const lang of ['en', 'zh']) {
+  outputs[`cases/rebuild${L[lang].suffix}.md`] = rebuildPage(lang);
+  for (const st of usedStacks()) outputs[stackFile(st, lang)] = stackPage(st, lang);
+  outputs[`INSIGHTS${L[lang].suffix}.md`] = insightsPage(lang);
+}
 outputs['data/cases.jsonl'] = jsonl(byRank.map(agentCase));
 outputs['data/resources.jsonl'] = jsonl(resources.map(agentResource));
 outputs['llms.txt'] = llmsTxt();
@@ -506,4 +748,4 @@ for (const [file, body] of Object.entries(outputs)) {
   } else fs.writeFileSync(p, body);
 }
 if (stale) process.exit(1);
-console.log(`${CHECK ? 'checked' : 'built'}: ${shown.length} projects shown (${data.projects.length - shown.length} under review), ${resources.length} resources, ${Object.keys(outputs).length} pages`);
+console.log(`${CHECK ? 'checked' : 'built'}: ${shown.length} projects shown (${data.projects.length - shown.length} under review or gone from X), ${resources.length} resources, ${Object.keys(outputs).length} pages`);

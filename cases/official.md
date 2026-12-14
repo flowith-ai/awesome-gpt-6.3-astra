@@ -5,26 +5,29 @@
 
 **11 projects**, sorted by engagement. [Make your own on Flowith →](https://flowith.io/blank?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=category-official) Code, Blender and every media model on one canvas.
 
-<sub>Numbers read from X between Dec 13, 16:49 UTC and Dec 13, 16:56 UTC · “Early access” marks posts from before the release (Dec 11, 19:11 UTC).</sub>
+<sub>Numbers read from X between Dec 13, 16:49 UTC and Dec 13, 16:54 UTC</sub>
 
 <table>
 <tr>
 <td width="33%" valign="top">
 <a href="https://x.com/OpenAI/status/2131466959531442389"><img src="https://pbs.twimg.com/media/HZSqUCta8AA8gsE.jpg" width="260" alt="The launch film 6.3 Astra made itself"></a><br>
 <b><a href="https://x.com/OpenAI/status/2131466959531442389">The launch film 6.3 Astra made itself</a></b><br>
+<sub><code>📖 Recipe</code></sub><br>
 <sub>OpenAI's launch film for the model. OpenAI says the model made it end to end. We have not found a public account of how it was made, or how much people steered it.</sub><br>
 <sub><a href="https://x.com/OpenAI">@OpenAI</a> · 18.7M views · 90.3K likes · Dec 11</sub><br>
 <sub><a href="https://x.com/OpenAI/status/2131466959531442389">Post</a> · <a href="https://video.twimg.com/amplify_video/2131461993253273600/vid/avc1/1920x1080/1-DO9Bta6hp_8Dem.mp4">▶ Watch (MP4)</a> · <a href="https://openai.com/index/introducing-gpt-6-3-astra/">Demo</a> · <a href="https://github.com/flowith-ai/awesome-gpt-6.3-astra/blob/main/skills/gpt-6-3-astra-cases/recipes/gpt-6-3-astra-launch-film.md">📖 Recipe</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/OpenAIDevs/status/2131467777986945381"><img src="https://pbs.twimg.com/media/HZR-9F9bcAADf1_.jpg" width="260" alt="GPT-6.3 Astra is our new flagship model for coding, professional work, and…"></a><br>
-<sub>“GPT-6.3 Astra is our new flagship model for coding, professional work, and design. It’s better at understanding what you want, following your instructions…”</sub><br>
+<a href="https://x.com/OpenAIDevs/status/2131467777986945381"><img src="https://pbs.twimg.com/media/HZR-9F9bcAADf1_.jpg" width="260" alt="OpenAI Devs launch video for GPT-6.3 Astra"></a><br>
+<b><a href="https://x.com/OpenAIDevs/status/2131467777986945381">OpenAI Devs launch video for GPT-6.3 Astra</a></b><br>
+<sub>A 76-second launch video from @OpenAIDevs presenting GPT-6.3 Astra as its top model for coding, design and professional work.</sub><br>
 <sub><a href="https://x.com/OpenAIDevs">@OpenAIDevs</a> · 2.31M views · 11.9K likes · Dec 11</sub><br>
 <sub><a href="https://x.com/OpenAIDevs/status/2131467777986945381">Post</a> · <a href="https://video.twimg.com/amplify_video/2131467717488328704/vid/avc1/1920x1080/hf4NLyiDB2HTZCLM.mp4?tag=16">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/ChatGPT/status/2131482018211140040"><img src="https://pbs.twimg.com/amplify_video_thumb/2131481596868100097/img/26dhyxruuT2GZR5m.jpg" width="260" alt="GPT-6.3 Astra is all you need."></a><br>
-<sub>“GPT-6.3 Astra is all you need. Rolling out today. With GPT-6.3 Astra, ChatGPT Plus, Pro and Business users get 3× more usage than GPT-6.2 Astra on the same…”</sub><br>
+<a href="https://x.com/ChatGPT/status/2131482018211140040"><img src="https://pbs.twimg.com/amplify_video_thumb/2131481596868100097/img/26dhyxruuT2GZR5m.jpg" width="260" alt="ChatGPT's comparison of GPT-6.3 Astra and GPT-6.2"></a><br>
+<b><a href="https://x.com/ChatGPT/status/2131482018211140040">ChatGPT's comparison of GPT-6.3 Astra and GPT-6.2</a></b><br>
+<sub>A 49-second video from the ChatGPT account setting GPT-6.3 Astra against GPT-6.2, with a demo link; the post doesn't say what task they were given.</sub><br>
 <sub><b>How it was made</b>: vs GPT-6.2</sub><br>
 <sub><a href="https://x.com/ChatGPT">@ChatGPT</a> · 842K views · 10.5K likes · Dec 11</sub><br>
 <sub><a href="https://x.com/ChatGPT/status/2131482018211140040">Post</a> · <a href="https://video.twimg.com/amplify_video/2131481596868100097/vid/avc1/1920x1080/NVwDE_RBUPKx-x_w.mp4">▶ Watch (MP4)</a> · <a href="https://openai.com/index/introducing-gpt-6-3-astra/">Demo</a></sub>
@@ -32,61 +35,67 @@
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://x.com/ChatGPT/status/2131516978896703535"><img src="https://pbs.twimg.com/amplify_video_thumb/2131516150018404352/img/0IaLb3jdemurvzGN.jpg" width="260" alt="We’re watching (and listening to!) all the incredible things you’re building…"></a><br>
-<sub>“We’re watching (and listening to!) all the incredible things you’re building with GPT-6.3 Astra. Plus, Pro and Business users get 3x the rate limits vs 6.2…”</sub><br>
+<a href="https://x.com/OpenAI/status/2131478217202823298"><img src="https://pbs.twimg.com/media/HZSqgcpa8AAqene.jpg" width="260" alt="OpenAI demo of Astra perceiving motion and sound"></a><br>
+<b><a href="https://x.com/OpenAI/status/2131478217202823298">OpenAI demo of Astra perceiving motion and sound</a></b><br>
+<sub>A 75-second video from OpenAI showing GPT-6.3 Astra taking in motion and sound directly, which OpenAI says its models could not do before.</sub><br>
+<sub><a href="https://x.com/OpenAI">@OpenAI</a> · 1.09M views · 7K likes · Dec 11</sub><br>
+<sub><a href="https://x.com/OpenAI/status/2131478217202823298">Post</a> · <a href="https://video.twimg.com/amplify_video/2131477596219289600/vid/avc1/1920x1080/Gi2SmQnTA5S66VSE.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/ChatGPT/status/2131516978896703535"><img src="https://pbs.twimg.com/amplify_video_thumb/2131516150018404352/img/0IaLb3jdemurvzGN.jpg" width="260" alt="ChatGPT account reel of community GPT-6.3 Astra builds"></a><br>
+<b><a href="https://x.com/ChatGPT/status/2131516978896703535">ChatGPT account reel of community GPT-6.3 Astra builds</a></b><br>
+<sub>A 60-second reel from the ChatGPT account of things people built with the model, with sound; the post names GPT-6.2 for comparison.</sub><br>
 <sub><b>How it was made</b>: vs GPT-6.2</sub><br>
 <sub><a href="https://x.com/ChatGPT">@ChatGPT</a> · 461K views · 5.9K likes · Dec 11</sub><br>
 <sub><a href="https://x.com/ChatGPT/status/2131516978896703535">Post</a> · <a href="https://video.twimg.com/amplify_video/2131516150018404352/vid/avc1/1920x1080/ZOZwFBGMxgu9MPJa.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/arena/status/2131471547592557003"><img src="https://pbs.twimg.com/amplify_video_thumb/2131468442800963585/img/jK6dsFYF4l1OO4jg.jpg" width="260" alt="GPT-6.3 Astra by @OpenAI is here."></a><br>
-<sub>“GPT-6.3 Astra by @OpenAI is here. Our global community of users is testing it live across coding, long-horizon agentic tasks and more. Arena scores incoming!…”</sub><br>
-<sub><a href="https://x.com/arena">@arena</a> · 22.8K views · 220 likes · Dec 11</sub><br>
-<sub><a href="https://x.com/arena/status/2131471547592557003">Post</a> · <a href="https://video.twimg.com/amplify_video/2131468442800963585/vid/avc1/1920x1080/6ET9shFY303-2OJP.mp4">▶ Watch (MP4)</a> · <a href="https://github.com/petergpt/3d-prompt-collection">Code</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/nexta_tv/status/2131487097337070062"><img src="https://pbs.twimg.com/amplify_video_thumb/2131487063723646977/img/gBSrbv48RF12piyK.jpg" width="260" alt="OpenAI unveils its new flagship AI model — GPT-6.3 Astra."></a><br>
-<sub>“OpenAI unveils its new flagship AI model — GPT-6.3 Astra. It can recognise intonation, background sounds and movements that are difficult to detect from…”</sub><br>
-<sub><a href="https://x.com/nexta_tv">@nexta_tv</a> · 41.9K views · 130 likes · Dec 11</sub><br>
-<sub><a href="https://x.com/nexta_tv/status/2131487097337070062">Post</a> · <a href="https://video.twimg.com/amplify_video/2131487063723646977/vid/avc1/1204x1080/3goDqRROssJPkRx0.mp4">▶ Watch (MP4)</a></sub>
+<a href="https://x.com/OpenAIDevs/status/2131497013447729453"><img src="https://pbs.twimg.com/media/HZSZUR3WoAALTJA.jpg" width="260" alt="Audio and video understanding in Codex and the APIs"></a><br>
+<b><a href="https://x.com/OpenAIDevs/status/2131497013447729453">Audio and video understanding in Codex and the APIs</a></b><br>
+<sub>A 151-second OpenAI Devs video with demos of the model taking in audio and video, in Codex and in two of the company's APIs.</sub><br>
+<sub><b>How it was made</b>: Codex</sub><br>
+<sub><a href="https://x.com/OpenAIDevs">@OpenAIDevs</a> · 230K views · 2.1K likes · Dec 11</sub><br>
+<sub><a href="https://x.com/OpenAIDevs/status/2131497013447729453">Post</a> · <a href="https://video.twimg.com/amplify_video/2131494607926202368/vid/avc1/1920x1080/H2nY4nKvcMeq1ylg.mp4">▶ Watch (MP4)</a> · <a href="https://developers.openai.com/api/docs/guides/audio-understanding?utm_source">Demo</a> · <a href="https://developers.openai.com/api/docs/guides/tools-video-understanding">Demo</a></sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://x.com/Mr_nexp/status/2131104363183481048"><img src="https://pbs.twimg.com/media/HZMyx1ZasAATbxs.jpg" width="260" alt="Meet GPT-6.3 astra"></a><br>
-<sub>“Meet GPT-6.3 astra”</sub><br>
-<sub><code>Early access, posted before launch</code></sub><br>
-<sub><a href="https://x.com/Mr_nexp">@Mr_nexp</a> · 6.2K views · 55 likes · Dec 10</sub><br>
-<sub><a href="https://x.com/Mr_nexp/status/2131104363183481048">Post</a> · <a href="https://video.twimg.com/amplify_video/2131093655712944129/vid/avc1/1920x1080/tjW-3NwbQ3b7rafv.mp4">▶ Watch (MP4)</a></sub>
+<a href="https://x.com/OpenAIDevs/status/2131467829304320247"><img src="https://pbs.twimg.com/media/HZR_MAia4AAVZ_z.jpg" width="260" alt="Persistent mode in Codex and the API"></a><br>
+<b><a href="https://x.com/OpenAIDevs/status/2131467829304320247">Persistent mode in Codex and the API</a></b><br>
+<sub>A 17-second OpenAI Devs demo of persistent mode, letting the model work to a deadline or without interruption until done; demo linked.</sub><br>
+<sub><b>How it was made</b>: Codex</sub><br>
+<sub><a href="https://x.com/OpenAIDevs">@OpenAIDevs</a> · 90.7K views · 736 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/OpenAIDevs/status/2131467829304320247">Post</a> · <a href="https://video.twimg.com/amplify_video/2131467809473667072/vid/avc1/1920x1080/iHIb-APBUmnszUno.mp4?tag=16">▶ Watch (MP4)</a> · <a href="https://openai.com/index/introducing-gpt-6-3-astra">Demo</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/DylanAbruscato/status/2131490848307380497"><img src="https://pbs.twimg.com/amplify_video_thumb/2131490771333517312/img/21PQGHzbjQuoCd1g.jpg" width="260" alt="Fun little Easter egg on the 6.3 Astra launch page."></a><br>
-<sub>“Fun little Easter egg on the 6.3 Astra launch page. You can play @ModRetro Chromatic games built with the model directly in your browser”</sub><br>
+<a href="https://x.com/ChatGPT/status/2131482222347882591"><img src="https://pbs.twimg.com/amplify_video_thumb/2131482020492824576/img/LCmw60J_XFByaVSi.jpg" width="260" alt="ChatGPT's video on GPT-6.3 Astra as a collaborator"></a><br>
+<b><a href="https://x.com/ChatGPT/status/2131482222347882591">ChatGPT's video on GPT-6.3 Astra as a collaborator</a></b><br>
+<sub>A 28-second ChatGPT video presenting the model as faster and a better collaborator that communicates clearly and uses your context.</sub><br>
+<sub><a href="https://x.com/ChatGPT">@ChatGPT</a> · 92.7K views · 622 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/ChatGPT/status/2131482222347882591">Post</a> · <a href="https://video.twimg.com/amplify_video/2131482020492824576/vid/avc1/1440x1080/Yb1VWbTxztNUEblz.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/OpenAIDevs/status/2131467944186233146"><img src="https://pbs.twimg.com/media/HZR_ejSaEAEOpl9.jpg" width="260" alt="Audio processed directly as tokens"></a><br>
+<b><a href="https://x.com/OpenAIDevs/status/2131467944186233146">Audio processed directly as tokens</a></b><br>
+<sub>A 75-second OpenAI Devs demo of the model handling audio directly as tokens, as it does text and images. Demo linked.</sub><br>
+<sub><a href="https://x.com/OpenAIDevs">@OpenAIDevs</a> · 49.5K views · 518 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/OpenAIDevs/status/2131467944186233146">Post</a> · <a href="https://video.twimg.com/amplify_video/2131467842944196608/vid/avc1/1920x1080/2zOLarqaGsBLBO1k.mp4?tag=16">▶ Watch (MP4)</a> · <a href="https://openai.com/index/introducing-gpt-6-3-astra">Demo</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/victornunez/status/2131467269821886877"><img src="https://pbs.twimg.com/amplify_video_thumb/2131467202612076544/img/5CK92bhFJkiFAO9k.jpg" width="260" alt="A launch teaser for GPT-6.3 Astra"></a><br>
+<b><a href="https://x.com/victornunez/status/2131467269821886877">A launch teaser for GPT-6.3 Astra</a></b><br>
+<sub>An 18-second launch clip from OpenAI staff introducing GPT-6.3 Astra as the new flagship model.</sub><br>
+<sub><a href="https://x.com/victornunez">@victornunez</a> · 18.3K views · 332 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/victornunez/status/2131467269821886877">Post</a> · <a href="https://video.twimg.com/amplify_video/2131467202612076544/vid/avc1/2622x1206/gr6eKvPNwOdsDH3i.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/DylanAbruscato/status/2131490848307380497"><img src="https://pbs.twimg.com/amplify_video_thumb/2131490771333517312/img/21PQGHzbjQuoCd1g.jpg" width="260" alt="An Easter egg on the launch page"></a><br>
+<b><a href="https://x.com/DylanAbruscato/status/2131490848307380497">An Easter egg on the launch page</a></b><br>
+<sub>A 21-second clip of a hidden Easter egg on the GPT-6.3 Astra launch page; the post doesn't explain how it was made.</sub><br>
 <sub><a href="https://x.com/DylanAbruscato">@DylanAbruscato</a> · 9.6K views · 81 likes · Dec 11</sub><br>
 <sub><a href="https://x.com/DylanAbruscato/status/2131490848307380497">Post</a> · <a href="https://video.twimg.com/amplify_video/2131490771333517312/vid/avc1/1320x2268/U92xP2v2JDRzkISR.mp4">▶ Watch (MP4)</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/HarshithLucky3/status/2131464672671056178"><img src="https://pbs.twimg.com/amplify_video_thumb/2131464556270784512/img/rTdaWuzxCFi752PX.jpg" width="260" alt="GPT 6.3 Astra official launch video on YouTube"></a><br>
-<sub>“GPT 6.3 Astra official launch video on YouTube”</sub><br>
-<sub><code>Early access, posted before launch</code></sub><br>
-<sub><a href="https://x.com/HarshithLucky3">@HarshithLucky3</a> · 3K views · 63 likes · Dec 11</sub><br>
-<sub><a href="https://x.com/HarshithLucky3/status/2131464672671056178">Post</a> · <a href="https://video.twimg.com/amplify_video/2131464556270784512/vid/avc1/1920x1080/oWwcc4w9OslWR7tE.mp4">▶ Watch (MP4)</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://x.com/exitcode0dev/status/2131085247911711019"><img src="https://pbs.twimg.com/amplify_video_thumb/2131085077195210753/img/YPnhmRCytEz-NrG1.jpg" width="260" alt="GPT-6.3 Astra Launch Vid."></a><br>
-<sub>“GPT-6.3 Astra Launch Vid. Watch till the end. THIS TOOK JUST 20 MINUTES IN PHOENIX!!!!”</sub><br>
-<sub><b>How it was made</b>: Phoenix · author says: Took 20 minutes in Phoenix</sub><br>
-<sub><code>Early access, posted before launch</code></sub><br>
-<sub><a href="https://x.com/exitcode0dev">@exitcode0dev</a> · 4.5K views · 32 likes · Dec 10</sub><br>
-<sub><a href="https://x.com/exitcode0dev/status/2131085247911711019">Post</a> · <a href="https://video.twimg.com/amplify_video/2131085077195210753/vid/avc1/1920x1080/5fjIzZVghY78KQay.mp4">▶ Watch (MP4)</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/JustinGorya/status/2131521052287410565"><img src="https://pbs.twimg.com/amplify_video_thumb/2131520713219551232/img/WFF-Gzaxm4m_8Awi.jpg" width="260" alt="INTRODUCING a new video generation model from OpenAI GPT 6.3 Astra"></a><br>
-<sub>“INTRODUCING a new video generation model from OpenAI GPT 6.3 Astra”</sub><br>
-<sub><a href="https://x.com/JustinGorya">@JustinGorya</a> · 1.8K views · 37 likes · Dec 11</sub><br>
-<sub><a href="https://x.com/JustinGorya/status/2131521052287410565">Post</a> · <a href="https://video.twimg.com/amplify_video/2131520713219551232/vid/avc1/1920x1080/xetR4zDFZlseW5rL.mp4">▶ Watch (MP4)</a></sub>
 </td>
 </tr>
 </table>

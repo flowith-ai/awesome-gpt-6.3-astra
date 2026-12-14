@@ -3,7 +3,7 @@
 
 # 🎮 游戏与交互娱乐 · 2/2
 
-**共 357 条**，按互动热度排序。
+**共 344 条**，按互动热度排序。
 
 <sub>X 数据查于北京时间 12 月 14 日 00:49 至 12 月 14 日 01:02 · 标「发布前的测试帖」的发在正式发布（北京时间 12 月 12 日 03:11）之前。</sub>
 
@@ -12,159 +12,132 @@
 <table>
 <tr>
 <td width="33%" valign="top">
-<a href="https://x.com/Cralliy/status/2132053766144737550"><img src="https://pbs.twimg.com/amplify_video_thumb/2132053676592177152/img/4hNQE0RseRtGv6m_.jpg" width="260" alt="GPT-6.3 Astra solved game development."></a><br>
-<sub>「GPT-6.3 Astra solved game development. I built this in just 1 hour and 11 minutes. An entire 3D world, running straight in the browser, inside a single HTML…」</sub><br>
-<sub><b>怎么做的</b>: 作者自述：用时 1 小时 11 分钟；单个 HTML 文件，不到 15 MB；无外部素材</sub><br>
-<sub><a href="https://x.com/Cralliy">@Cralliy</a> · 269 播放 · 10 赞 · 12-13</sub><br>
-<sub><a href="https://x.com/Cralliy/status/2132053766144737550">原帖</a> · <a href="https://video.twimg.com/amplify_video/2132053676592177152/vid/avc1/2560x1440/3ycC_XI4TUPmJt-f.mp4">▶ 看视频 (MP4)</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/leo114119/status/2131720734309277794"><img src="https://pbs.twimg.com/amplify_video_thumb/2131713699127926784/img/0vc0wG-KWGAD72lL.jpg" width="260" alt="GPT-6.3 Astra 的审美和色彩控制真把我惊到了!!Oneshot直接生成 2D/3D 实时切换的赛车游戏《墨界飞驰》!!"></a><br>
-<sub>「GPT-6.3 Astra 的审美和色彩控制真把我惊到了!!Oneshot直接生成 2D/3D 实时切换的赛车游戏《墨界飞驰》!! 开局黑白漫画线稿,一路吃光球把整座城染成全彩赛博雨夜;跑着跑着一键把 3D 高速折成 2D 俯视漫画,再丝滑展开回 3D。 GPT 6.3 Astra的前端能力真的是天花板了。。」</sub><br>
-<sub><b>怎么做的</b>: 作者自述：一次生成</sub><br>
-<sub><a href="https://x.com/leo114119">@leo114119</a> · 998 播放 · 9 赞 · 12-12</sub><br>
-<sub><a href="https://x.com/leo114119/status/2131720734309277794">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131713699127926784/vid/avc1/1280x570/vy5wogRZip9qudKI.mp4">▶ 看视频 (MP4)</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/BeyondTheBoxCN/status/2131909467910644115"><img src="https://pbs.twimg.com/amplify_video_thumb/2131562435266150400/img/r_NWh0X0g5lL17nb.jpg" width="260" alt="既不用现成游戏引擎,也不挂 PhysX 物理库,直接让 AI 写纯 Rust 手搓整套城市破坏物理丢进浏览器跑..."></a><br>
-<sub>「既不用现成游戏引擎,也不挂 PhysX 物理库,直接让 AI 写纯 Rust 手搓整套城市破坏物理丢进浏览器跑... 这到底是网页游戏轻量化的新风口,还是只能拍 13 秒爽片的极客自嗨? 日本老哥 @notf 让 GPT-6.3 Astra 从零撸出来的 Iron Harbor City…」</sub><br>
+<a href="https://x.com/BeyondTheBoxCN/status/2131909467910644115"><img src="https://pbs.twimg.com/amplify_video_thumb/2131562435266150400/img/r_NWh0X0g5lL17nb.jpg" width="260" alt="Iron Harbor City：砸城市的破坏游戏"></a><br>
+<b><a href="https://x.com/BeyondTheBoxCN/status/2131909467910644115">Iron Harbor City：砸城市的破坏游戏</a></b><br>
+<sub><code>▶ 在线演示</code></sub><br>
+<sub>一个绿色巨人砸裂马路、扔出租车、让楼房坍塌的游戏；作者说破坏物理用纯 Rust 写成，没用引擎或 PhysX。作品由他人制作。</sub><br>
 <sub><i>@BeyondTheBoxCN 转发分享的，作品是别人做的。</i></sub><br>
-<sub><b>怎么做的</b>: 作者自述：AI 用纯 Rust 手写破坏物理；未用游戏引擎和 PhysX</sub><br>
+<sub><b>怎么做的</b>: 用 Rust · 作者自述：AI 用纯 Rust 手写破坏物理；未用游戏引擎和 PhysX</sub><br>
 <sub><a href="https://x.com/BeyondTheBoxCN">@BeyondTheBoxCN</a> · 959 播放 · 9 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/BeyondTheBoxCN/status/2131909467910644115">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131562435266150400/vid/avc1/1280x720/YV9W7KdTvROuFK34.mp4">▶ 看视频 (MP4)</a> · <a href="https://iron-harbor-city.notf0208.chatgpt.site/">演示</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
-<a href="https://x.com/PokeBenchTV/status/2131880235645964698"><img src="https://pbs.twimg.com/amplify_video_thumb/2131878502626390016/img/FwRwMuE13PZJRE-M.jpg" width="260" alt="GPT 6.3 Astra took only 40 minutes to build this incremental game that plays…"></a><br>
-<sub>「GPT 6.3 Astra took only 40 minutes to build this incremental game that plays in the browser. The launch video only took 11 minutes to complete. Astra's…」</sub><br>
+<a href="https://x.com/PokeBenchTV/status/2131880235645964698"><img src="https://pbs.twimg.com/amplify_video_thumb/2131878502626390016/img/FwRwMuE13PZJRE-M.jpg" width="260" alt="40 分钟做成的浏览器放置游戏"></a><br>
+<b><a href="https://x.com/PokeBenchTV/status/2131880235645964698">40 分钟做成的浏览器放置游戏</a></b><br>
+<sub>一款在浏览器里运行的放置游戏；作者说 Astra 用 40 分钟做成，宣传视频花了 11 分钟。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：游戏 40 分钟做完；宣传片用了 11 分钟</sub><br>
 <sub><a href="https://x.com/PokeBenchTV">@PokeBenchTV</a> · 436 播放 · 12 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/PokeBenchTV/status/2131880235645964698">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131878502626390016/vid/avc1/1920x1080/O7-1TCpl7ICG4b4q.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/vossindex/status/2131918792309534860"><img src="https://pbs.twimg.com/amplify_video_thumb/2131918626521333760/img/YIy8q5ja5E5DtuvJ.jpg" width="260" alt="The gaming industry is not ready for what's coming."></a><br>
-<sub>「The gaming industry is not ready for what's coming. This entire 3D cycling game was built with GPT-6.3 Astra in just 1 hour and 11 minutes. • Under 15 MB •…」</sub><br>
+<a href="https://x.com/Ibrahim68824060/status/2131731397744214426"><img src="https://pbs.twimg.com/amplify_video_thumb/2131731364810567680/img/PxHB-lJpcaym5PHf.jpg" width="260" alt="在 Remix 里做的 Drift Park Pro-1"></a><br>
+<b><a href="https://x.com/Ibrahim68824060/status/2131731397744214426">在 Remix 里做的 Drift Park Pro-1</a></b><br>
+<sub>作者用 GPT-6.3 Astra 在 Remix 里做的 Drift Park Pro-1，演示 13 秒。</sub><br>
+<sub><b>怎么做的</b>: 用 Remix</sub><br>
+<sub><a href="https://x.com/Ibrahim68824060">@Ibrahim68824060</a> · 423 播放 · 15 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/Ibrahim68824060/status/2131731397744214426">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131731364810567680/vid/avc1/1278x590/_Kq5wSWSSAcY3a1M.mp4">▶ 看视频 (MP4)</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/vossindex/status/2131918792309534860"><img src="https://pbs.twimg.com/amplify_video_thumb/2131918626521333760/img/YIy8q5ja5E5DtuvJ.jpg" width="260" alt="1 小时 11 分钟做成的 3D 骑行游戏"></a><br>
+<b><a href="https://x.com/vossindex/status/2131918792309534860">1 小时 11 分钟做成的 3D 骑行游戏</a></b><br>
+<sub>一款 3D 骑行游戏，作者说 Astra 用 1 小时 11 分钟做成，是单个 HTML 文件，无外部素材。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：用时 1 小时 11 分钟；单个 HTML 文件；没有外部素材</sub><br>
 <sub><a href="https://x.com/vossindex">@vossindex</a> · 1,396 播放 · 13 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/vossindex/status/2131918792309534860">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131918626521333760/vid/avc1/1280x720/jSX8qiSLnhmwEqaB.mp4?tag=14">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/xujennyc/status/2131568117210104017"><img src="https://pbs.twimg.com/amplify_video_thumb/2131568085656342528/img/h40ApWAq9pLNyYBR.jpg" width="260" alt="Here’s what I learned from one shotting the same otter Hades roguelike game…"></a><br>
-<sub>「Here’s what I learned from one shotting the same otter Hades roguelike game with 6.3 Astra, 6.2 Sol, and Fable 5.2! With Devin bots + game studio template +…」</sub><br>
-<sub><b>怎么做的</b>: 用 Devin、Blender、Three.js · 对比 GPT-6.2 Sol、Claude Fable 5.2 · 作者自述：三个模型各一次生成同一游戏；Devin+模板+Blender+3js；三者中最便宜</sub><br>
-<sub><a href="https://x.com/xujennyc">@xujennyc</a> · 3,923 播放 · 47 赞 · 12-12</sub><br>
-<sub><a href="https://x.com/xujennyc/status/2131568117210104017">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131568085656342528/vid/avc1/1920x1080/PnOVkOf83JTqOPky.mp4">▶ 看视频 (MP4)</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://x.com/ShiMengKitchen/status/2131971131989196984"><img src="https://pbs.twimg.com/amplify_video_thumb/2131971043418161152/img/f8MIo9VGQkoisDaf.jpg" width="260" alt="我也拿GPT-6.3 Astra做了个小游戏,油泼小馆,给小猫炒番茄炒蛋,颠锅收汁上菜一条龙。AI菜鸟的游戏,你们觉得能打几分?"></a><br>
-<sub>「我也拿GPT-6.3 Astra做了个小游戏,油泼小馆,给小猫炒番茄炒蛋,颠锅收汁上菜一条龙。AI菜鸟的游戏,你们觉得能打几分?」</sub><br>
+<a href="https://x.com/ShiMengKitchen/status/2131971131989196984"><img src="https://pbs.twimg.com/amplify_video_thumb/2131971043418161152/img/f8MIo9VGQkoisDaf.jpg" width="260" alt="给小猫炒番茄炒蛋的小游戏"></a><br>
+<b><a href="https://x.com/ShiMengKitchen/status/2131971131989196984">给小猫炒番茄炒蛋的小游戏</a></b><br>
+<sub>小游戏《油泼小馆》，给小猫炒番茄炒蛋、颠锅收汁、上菜；作者自称是 AI 新手。</sub><br>
 <sub><a href="https://x.com/ShiMengKitchen">@ShiMengKitchen</a> · 334 播放 · 9 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/ShiMengKitchen/status/2131971131989196984">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131971043418161152/vid/avc1/2868x1320/ujC5n8lJvN9k7TR_.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/robko_rl/status/2131850390023151961"><img src="https://pbs.twimg.com/amplify_video_thumb/2131849060986355712/img/QG4dGa8-9hfL-xf2.jpg" width="260" alt="I asked GPT 6.3 Astra to add more rain to my Rocket League inspired game (made…"></a><br>
-<sub>「I asked GPT 6.3 Astra to add more rain to my Rocket League inspired game (made with @threejs and runs in the browser). Now you can get a flip reset off a…」</sub><br>
+<a href="https://x.com/robko_rl/status/2131850390023151961"><img src="https://pbs.twimg.com/amplify_video_thumb/2131849060986355712/img/QG4dGa8-9hfL-xf2.jpg" width="260" alt="给火箭联盟式小游戏加雨"></a><br>
+<b><a href="https://x.com/robko_rl/status/2131850390023151961">给火箭联盟式小游戏加雨</a></b><br>
+<sub>作者让 Astra 给自己用 Three.js 做的、受火箭联盟启发的浏览器游戏加上更多雨。</sub><br>
 <sub><b>怎么做的</b>: 用 Three.js · 作者自述：给 Three.js 游戏加雨</sub><br>
 <sub><a href="https://x.com/robko_rl">@robko_rl</a> · 1,776 播放 · 13 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/robko_rl/status/2131850390023151961">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131849060986355712/vid/avc1/1920x1080/AtbVoRGJjkvg9d-s.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://x.com/hisayuki/status/2131601640600035519"><img src="https://pbs.twimg.com/amplify_video_thumb/2131601575189835776/img/NuASwZuMbkroJdDI.jpg" width="260" alt="GPT-6.3 Astra にデモ映像を作ってもらいました 指示をしてからAIがC++で自作した独自のレンダリングエンジンを使用しています…"></a><br>
-<sub>「GPT-6.3 Astra にデモ映像を作ってもらいました 指示をしてからAIがC++で自作した独自のレンダリングエンジンを使用しています これでざっくりモデリングしてからアセットに落とし込む手法でゲーム制作もいけそうです スマホで作業が完結するのもやばば」</sub><br>
-<sub><b>怎么做的</b>: 作者自述：用 Astra 自写的 C++ 渲染引擎；全程在手机上完成</sub><br>
-<sub><a href="https://x.com/hisayuki">@hisayuki</a> · 714 播放 · 15 赞 · 12-12</sub><br>
-<sub><a href="https://x.com/hisayuki/status/2131601640600035519">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131601575189835776/vid/avc1/1280x720/TV84i_jqyciOGTmY.mp4">▶ 看视频 (MP4)</a></sub>
-</td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://x.com/25THPRMR/status/2131526072986460421"><img src="https://pbs.twimg.com/amplify_video_thumb/2131521280830480385/img/TDcnvMIGxTKuCOt8.jpg" width="260" alt="GPT-6.3 Astra one-shotted this jaw-dropping zombie arena game."></a><br>
-<sub>「GPT-6.3 Astra one-shotted this jaw-dropping zombie arena game. It's fucking unreal. Watch this video. You have to try it:」</sub><br>
+<a href="https://x.com/25THPRMR/status/2131526072986460421"><img src="https://pbs.twimg.com/amplify_video_thumb/2131521280830480385/img/TDcnvMIGxTKuCOt8.jpg" width="260" alt="一次生成的僵尸竞技场游戏"></a><br>
+<b><a href="https://x.com/25THPRMR/status/2131526072986460421">一次生成的僵尸竞技场游戏</a></b><br>
+<sub><code>▶ 在线演示</code></sub><br>
+<sub>一款僵尸竞技场游戏，作者说 Astra 一次生成；附有演示链接。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：一次生成</sub><br>
 <sub><a href="https://x.com/25THPRMR">@25THPRMR</a> · 1,402 播放 · 30 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/25THPRMR/status/2131526072986460421">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131521280830480385/vid/avc1/1920x1080/HFW1vJQRsGgCuDgN.mp4">▶ 看视频 (MP4)</a> · <a href="https://www.spawn.co/@25th/back-door/play">演示</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/jan_volad/status/2131823650101686348"><img src="https://pbs.twimg.com/amplify_video_thumb/2131808725987889152/img/4pwM2WH2f7vPUKKh.jpg" width="260" alt="GPT-6.3 Astra made a trailer for the new Minecraft drop I gave it very little…"></a><br>
-<sub>「GPT-6.3 Astra made a trailer for the new Minecraft drop I gave it very little direction and let it figure out most of the creative choices on its own It's…」</sub><br>
-<sub><b>怎么做的</b>: 作者自述：几乎没给指导</sub><br>
-<sub><a href="https://x.com/jan_volad">@jan_volad</a> · 665 播放 · 15 赞 · 12-13</sub><br>
-<sub><a href="https://x.com/jan_volad/status/2131823650101686348">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131808725987889152/vid/avc1/1920x1080/idrT7LQBbQhbCkxS.mp4">▶ 看视频 (MP4)</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/konmari_tweet/status/2131948388178653276"><img src="https://pbs.twimg.com/amplify_video_thumb/2131946736025505792/img/_H8nfRw9TWUR9lfi.jpg" width="260" alt="大学生の時にカフェのバイトをしていたのですが、ソフトクリームを巻くのがとても苦手で・・・。練習アプリ作ってみました!"></a><br>
-<sub>「大学生の時にカフェのバイトをしていたのですが、ソフトクリームを巻くのがとても苦手で・・・。練習アプリ作ってみました! GPT-6.3 Astraに「ソフトクリームを巻く練習ができるアプリ作って」「巻き方で失敗したり、上手くできたり、コーンを下げる上下の動きとレバーをいつ止めるかも入れて」と言っただけで、デザインもUI…」</sub><br>
+<a href="https://x.com/konmari_tweet/status/2131948388178653276"><img src="https://pbs.twimg.com/amplify_video_thumb/2131946736025505792/img/_H8nfRw9TWUR9lfi.jpg" width="260" alt="练习卷软冰淇淋的小应用"></a><br>
+<b><a href="https://x.com/konmari_tweet/status/2131948388178653276">练习卷软冰淇淋的小应用</a></b><br>
+<sub><code>💬 提示词</code></sub><br>
+<sub>练习卷软冰淇淋的小应用，有成功和失败的卷法、上下移动的蛋筒和要把握时机的拉杆；作者没给设计或 UI 指示。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：没给任何设计或 UI 指示；没给参考图 · 提示词: <i>「ソフトクリームを巻く練習ができるアプリ作って」</i></sub><br>
 <sub><a href="https://x.com/konmari_tweet">@konmari_tweet</a> · 633 播放 · 14 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/konmari_tweet/status/2131948388178653276">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131946736025505792/vid/avc1/1322x1738/7ZGp18M26caA0Mcs.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
-<a href="https://x.com/duoyun_77/status/2131990864281166082"><img src="https://pbs.twimg.com/amplify_video_thumb/2131664708734431232/img/9i0lLL6x93LBKcqH.jpg" width="260" alt="让 GPT-6.3 Astra 玩了一遍游戏。"></a><br>
-<sub>「让 GPT-6.3 Astra 玩了一遍游戏。 结果它不光玩明白了,还直接把游戏给做出来了?!😱 这波是真的有点离谱。」</sub><br>
+<a href="https://x.com/duoyun_77/status/2131990864281166082"><img src="https://pbs.twimg.com/amplify_video_thumb/2131664708734431232/img/9i0lLL6x93LBKcqH.jpg" width="260" alt="Astra 先玩游戏，再重做它"></a><br>
+<b><a href="https://x.com/duoyun_77/status/2131990864281166082">Astra 先玩游戏，再重做它</a></b><br>
+<sub>作者让 Astra 先把一款游戏玩一遍，再重新做出来；视频约 90 秒。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：模型先玩游戏再复刻</sub><br>
 <sub><a href="https://x.com/duoyun_77">@duoyun_77</a> · 543 播放 · 8 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/duoyun_77/status/2131990864281166082">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131664708734431232/vid/avc1/2560x1440/5lXvoB1zPYsaX7Tv.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://x.com/ceddc/status/2131723434392707348"><img src="https://pbs.twimg.com/amplify_video_thumb/2131723090543431680/img/8X4V7shwqa6WGk2Z.jpg" width="260" alt="I guess with GPT-6.3 Astra out, it was time to update my portfolio website."></a><br>
-<sub>「I guess with GPT-6.3 Astra out, it was time to update my portfolio website. I wanted to include something cool with WebGL for the header, so here's le Léman…」</sub><br>
-<sub><b>怎么做的</b>: 用 WebGL</sub><br>
-<sub><a href="https://x.com/ceddc">@ceddc</a> · 475 播放 · 8 赞 · 12-12</sub><br>
-<sub><a href="https://x.com/ceddc/status/2131723434392707348">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131723090543431680/vid/avc1/1440x720/U7m_sSAiEx3dgEj3.mp4">▶ 看视频 (MP4)</a> · <a href="https://ceddc.ch/">演示</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/IntimacyLabX/status/2131766119123812371"><img src="https://pbs.twimg.com/amplify_video_thumb/2131765881214803970/img/EOAy59Y1cgTZsXBh.jpg" width="260" alt="🚨 Wait... UNLIMITED GPT-6.3 Astra through ChatGPT Dots?!"></a><br>
-<sub>「🚨 Wait... UNLIMITED GPT-6.3 Astra through ChatGPT Dots?! Codex users, you need to see this. There's a reported workaround that uses Dots to invoke Astra…」</sub><br>
-<sub><b>怎么做的</b>: 用 ChatGPT Dots · 作者自述：6 个 Astra 智能体并行；一个提示词，不到 5 分钟；27 秒 1080p 动画</sub><br>
-<sub><a href="https://x.com/IntimacyLabX">@IntimacyLabX</a> · 878 播放 · 10 赞 · 12-12</sub><br>
-<sub><a href="https://x.com/IntimacyLabX/status/2131766119123812371">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131765881214803970/vid/avc1/1920x1080/HC-8KSGKGfaTebPl.mp4">▶ 看视频 (MP4)</a></sub>
-</td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://x.com/KCTecraft/status/2131592820951789857"><img src="https://pbs.twimg.com/amplify_video_thumb/2131591048027893760/img/rUtW9fU6FFdFpnr_.jpg" width="260" alt="たった10分、数行のプロンプトでここまでできてしまった・・・ Pro 200プランだと使用量は1%も減らない 6.3 Astraかなりいい感じ…"></a><br>
-<sub>「たった10分、数行のプロンプトでここまでできてしまった・・・ Pro 200プランだと使用量は1%も減らない 6.3 Astraかなりいい感じ 頼んでもいないBGMと効果音までつけてくれた😄 ゲーム性もまだないし見た目も理想にはまだ遠いけど、思ったより早く完成できるかもしれない #ゲーム開発」</sub><br>
+<a href="https://x.com/tori_kizi/status/2132035966336684110"><img src="https://pbs.twimg.com/amplify_video_thumb/2132035801819299840/img/HB9b-1TB7rlmrqEe.jpg" width="260" alt="一次输出的小游戏"></a><br>
+<b><a href="https://x.com/tori_kizi/status/2132035966336684110">一次输出的小游戏</a></b><br>
+<sub>作者试着一次输出做出的游戏，演示 20 秒。</sub><br>
+<sub><b>怎么做的</b>: 作者自述：一次直出</sub><br>
+<sub><a href="https://x.com/tori_kizi">@tori_kizi</a> · 1,598 播放 · 16 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/tori_kizi/status/2132035966336684110">原帖</a> · <a href="https://video.twimg.com/amplify_video/2132035801819299840/vid/avc1/1258x1072/N6Vw5_sQx7S1v7M4.mp4">▶ 看视频 (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/qwjcool/status/2131621248228614248"><img src="https://pbs.twimg.com/amplify_video_thumb/2131619213454233600/img/0P-gBpOsFq5k7aIx.jpg" width="260" alt="《Token Skate》新增竹林赛道"></a><br>
+<b><a href="https://x.com/qwjcool/status/2131621248228614248">《Token Skate》新增竹林赛道</a></b><br>
+<sub>《Token Skate》新增赛道《竹影狂飙》；作者说卡通版用了 19 分 59 秒，Codex 写实版 17 分 41 秒，周额度用了不到 5%。</sub><br>
+<sub><b>怎么做的</b>: 用 Codex · 作者自述：卡通版一次完成，用时 19 分 59 秒；写实版用 Codex，17 分 41 秒；消耗周额度不到 5%</sub><br>
+<sub><a href="https://x.com/qwjcool">@qwjcool</a> · 417 播放 · 9 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/qwjcool/status/2131621248228614248">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131619213454233600/vid/avc1/2560x1080/9Z4RnBX0zCcKZkz9.mp4">▶ 看视频 (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/KCTecraft/status/2131592820951789857"><img src="https://pbs.twimg.com/amplify_video_thumb/2131591048027893760/img/rUtW9fU6FFdFpnr_.jpg" width="260" alt="十分钟做出的游戏原型"></a><br>
+<b><a href="https://x.com/KCTecraft/status/2131592820951789857">十分钟做出的游戏原型</a></b><br>
+<sub>作者说几行提示词、10 分钟做出的游戏原型，Pro 200 用量不到 1%；Astra 还自己加了音乐和音效。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：10 分钟，几行提示词；Pro 200 套餐用量不到 1%；没要求也加了配乐音效</sub><br>
 <sub><a href="https://x.com/KCTecraft">@KCTecraft</a> · 343 播放 · 12 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/KCTecraft/status/2131592820951789857">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131591048027893760/vid/avc1/1080x1920/LVaNRmbakva-08mw.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
-<a href="https://x.com/FEIlXIE/status/2131706593469509779"><img src="https://pbs.twimg.com/amplify_video_thumb/2131704211381596160/img/GnVerdlWtzWr-5Ks.jpg" width="260" alt="我又很快做了个3D的有点有点搞怪一款射击游戏,玩家手里拿的不是枪,而是端着各种载具直接射 也是很快出来了demo ,请看VCR…"></a><br>
-<sub>「我又很快做了个3D的有点有点搞怪一款射击游戏,玩家手里拿的不是枪,而是端着各种载具直接射 也是很快出来了demo ,请看VCR 试玩入口我也弄好了,直接放在我的AI也许新闻上,感兴趣的可以试试 只能说这波GPT-6.3 Astra…」</sub><br>
+<a href="https://x.com/FEIlXIE/status/2131706593469509779"><img src="https://pbs.twimg.com/amplify_video_thumb/2131704211381596160/img/GnVerdlWtzWr-5Ks.jpg" width="260" alt="发射载具的 3D 射击游戏"></a><br>
+<b><a href="https://x.com/FEIlXIE/status/2131706593469509779">发射载具的 3D 射击游戏</a></b><br>
+<sub>一款搞怪的 3D 射击游戏，玩家发射的是载具而不是子弹；作者快速做成 demo，试玩入口放在其资讯站上。</sub><br>
 <sub><a href="https://x.com/FEIlXIE">@FEIlXIE</a> · 3,379 播放 · 6 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/FEIlXIE/status/2131706593469509779">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131704211381596160/vid/avc1/3538x2160/H05eGSJ-tzcCwKXT.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/FerdyFennec/status/2132057692382367876"><img src="https://pbs.twimg.com/amplify_video_thumb/2131880421885632514/img/lHRyY4-PlEBPpuI5.jpg" width="260" alt="GPT-6.3 Astra 🦀カニベンチに続いて、ネズミベンチです🐭 今回はxHighとMaxでそれぞれ単体・サブエージェント1〜3体の計8パターンで歯車…"></a><br>
-<sub>「GPT-6.3 Astra 🦀カニベンチに続いて、ネズミベンチです🐭 今回はxHighとMaxでそれぞれ単体・サブエージェント1〜3体の計8パターンで歯車ネズミを作ってもらいました サブエージェント3体がすごいです ゲームにもすぐ使えますねこれはァ! #ゲーム開発 #ネズミベンチ」</sub><br>
-<sub><b>怎么做的</b>: 作者自述：两档×0–3子代理共8组</sub><br>
-<sub><a href="https://x.com/FerdyFennec">@FerdyFennec</a> · 261 播放 · 14 赞 · 12-13</sub><br>
-<sub><a href="https://x.com/FerdyFennec/status/2132057692382367876">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131880421885632514/vid/avc1/1920x1080/Uea6lyKGxEL5Ua74.mp4">▶ 看视频 (MP4)</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://x.com/shenghouxuyao/status/2131676496238719338"><img src="https://pbs.twimg.com/amplify_video_thumb/2131676418639835136/img/wxeTc1CPqklk9-Ko.jpg" width="260" alt="GPT-6.3 Astra 真的有点强得离谱了!🤯 一句提示词,直接给我制作了一款完整的横版像素闯关游戏。"></a><br>
-<sub>「GPT-6.3 Astra 真的有点强得离谱了!🤯 一句提示词,直接给我制作了一款完整的横版像素闯关游戏。 🎮 两大关卡、三种武器 🐱 猫猫大招、趣味弹幕攻击 👾 独立 Boss、隐藏彩蛋 🎵 原创像素美术与背景音乐 甚至连游戏宣传视频都是它自己制作的。 这对于独立游戏开发者来说,绝对是一个巨大的利好。」</sub><br>
+<a href="https://x.com/shenghouxuyao/status/2131676496238719338"><img src="https://pbs.twimg.com/amplify_video_thumb/2131676418639835136/img/wxeTc1CPqklk9-Ko.jpg" width="260" alt="一句话做出的横版像素闯关游戏"></a><br>
+<b><a href="https://x.com/shenghouxuyao/status/2131676496238719338">一句话做出的横版像素闯关游戏</a></b><br>
+<sub>一款完整的横版像素闯关游戏，作者说一条提示词做成，宣传视频也由 Astra 做。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：一句提示词做出完整游戏；宣传视频也是它做的</sub><br>
 <sub><a href="https://x.com/shenghouxuyao">@shenghouxuyao</a> · 666 播放 · 6 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/shenghouxuyao/status/2131676496238719338">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131676418639835136/vid/avc1/1920x1080/mZ5rDzOi0fgTudqG.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/lumenxbt/status/2131887841374355551"><img src="https://pbs.twimg.com/amplify_video_thumb/2131887754539638784/img/4hdmAVSP5geB24Wx.jpg" width="260" alt="No f*cking way, OpenAI and Epic Games just let anyone build cinematic winter…"></a><br>
-<sub>「No f*cking way, OpenAI and Epic Games just let anyone build cinematic winter scenes in Unreal Engine by talking to Astra 6.3 Astra made this entire…」</sub><br>
-<sub><b>怎么做的</b>: 用 Unreal Engine</sub><br>
-<sub><a href="https://x.com/lumenxbt">@lumenxbt</a> · 1,136 播放 · 10 赞 · 12-13</sub><br>
-<sub><a href="https://x.com/lumenxbt/status/2131887841374355551">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131887754539638784/vid/avc1/1920x1080/mrQ-yuMQZ-bWqxrF.mp4">▶ 看视频 (MP4)</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/dami16z/status/2131810044618657871"><img src="https://pbs.twimg.com/amplify_video_thumb/2131809714883411968/img/kK0wB503gr0xXHLx.jpg" width="260" alt="测试了下 gpt 6.3 Astra ,开的是 persisent 模式,只用一句话,就实现了下面的细节视频游戏,可玩度的细节感真的是拉满了。。"></a><br>
-<sub>「测试了下 gpt 6.3 Astra ,开的是 persisent 模式,只用一句话,就实现了下面的细节视频游戏,可玩度的细节感真的是拉满了。。 然而,只用了 1 个多小时完成的场景。 prompt: 请你使用 Three JS」</sub><br>
+<a href="https://x.com/dami16z/status/2131810044618657871"><img src="https://pbs.twimg.com/amplify_video_thumb/2131809714883411968/img/kK0wB503gr0xXHLx.jpg" width="260" alt="Three.js 做的《凡人修仙传》游戏"></a><br>
+<b><a href="https://x.com/dami16z/status/2131810044618657871">Three.js 做的《凡人修仙传》游戏</a></b><br>
+<sub><code>💬 提示词</code></sub><br>
+<sub>基于《凡人修仙传》的 Three.js 游戏，作者说在持久模式下一句提示词做成，场景用了一个多小时。</sub><br>
 <sub><b>怎么做的</b>: 用 Three.js · 作者自述：Persistent 模式，一句话；场景用时一个多小时 · 提示词: <i>「请你使用 Three JS 帮我做一个《凡人修仙传》的游戏。我不要求你的速度」</i></sub><br>
 <sub><a href="https://x.com/dami16z">@dami16z</a> · 1,685 播放 · 9 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/dami16z/status/2131810044618657871">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131809714883411968/vid/avc1/1920x1080/z7--tGiRrI84BFym.mp4">▶ 看视频 (MP4)</a></sub>
@@ -172,135 +145,102 @@
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://x.com/msdkim/status/2131612764804427854"><img src="https://pbs.twimg.com/amplify_video_thumb/2131612322741514240/img/d9wQmLCH6q5Ja9Ea.jpg" width="260" alt="Sneak peak A one shot result from 6.3 Astra."></a><br>
-<sub>「Sneak peak A one shot result from 6.3 Astra. What Fable couldn't get done with FPS games was the arms and the hands hold the gun. Perfect execution from Astra…」</sub><br>
+<a href="https://x.com/msdkim/status/2131612764804427854"><img src="https://pbs.twimg.com/amplify_video_thumb/2131612322741514240/img/d9wQmLCH6q5Ja9Ea.jpg" width="260" alt="一次生成游戏的抢先预览"></a><br>
+<b><a href="https://x.com/msdkim/status/2131612764804427854">一次生成游戏的抢先预览</a></b><br>
+<sub>一段 16 秒的抢先预览，作者说是 Astra 一次生成的结果；帖子没多说。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：一次生成</sub><br>
 <sub><a href="https://x.com/msdkim">@msdkim</a> · 518 播放 · 13 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/msdkim/status/2131612764804427854">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131612322741514240/vid/avc1/3104x2160/YyXzkXInLiS7Vam2.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/ksudo/status/2131669307650343017"><img src="https://pbs.twimg.com/amplify_video_thumb/2131669016397914112/img/6W8r7Wq_eylZBItu.jpg" width="260" alt="開発中のゲームの紹介動画をGPT-6.3 Astraさんに作ってもらった。15秒CMを作ってとお願いしただけ。"></a><br>
-<sub>「開発中のゲームの紹介動画をGPT-6.3 Astraさんに作ってもらった。15秒CMを作ってとお願いしただけ。 #ぶっとびドライブ #DIZZYDRIVE #個人開発 #ゲーム開発 #indiedev #gamedev」</sub><br>
-<sub><b>怎么做的</b>: 作者自述：只要求做 15 秒广告</sub><br>
-<sub><a href="https://x.com/ksudo">@ksudo</a> · 510 播放 · 15 赞 · 12-12</sub><br>
-<sub><a href="https://x.com/ksudo/status/2131669307650343017">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131669016397914112/vid/avc1/1080x1920/ozLDrPl_NuopbLGe.mp4">▶ 看视频 (MP4)</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/blueskylh1/status/2131648594050765156"><img src="https://pbs.twimg.com/amplify_video_thumb/2131640908055793664/img/B7C-RGVLxfAQ02Z8.jpg" width="260" alt="我怀疑 OpenAI 把一整家游戏工作室压缩成了 GPT-6.3 Astra。🤯 使用GPT 6.3 Astra制作了一个会自动演化微缩城市 雾冠镇 ·…"></a><br>
-<sub>「我怀疑 OpenAI 把一整家游戏工作室压缩成了 GPT-6.3 Astra。🤯 使用GPT 6.3 Astra制作了一个会自动演化微缩城市 雾冠镇 · Mistcrown 微缩景观 — 程序生成的城堡、建筑、森林、石桥、河流与遗迹,支持自由旋转和微距观察。 鲜活生态 —…」</sub><br>
-<sub><b>怎么做的</b>: 作者自述：参考了 @emollick 的提示词</sub><br>
-<sub><a href="https://x.com/blueskylh1">@blueskylh1</a> · 2,426 播放 · 4 赞 · 12-12</sub><br>
-<sub><a href="https://x.com/blueskylh1/status/2131648594050765156">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131640908055793664/vid/avc1/1920x1080/d1Vd6iM7oUrfWvp_.mp4">▶ 看视频 (MP4)</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://x.com/soyukke_game/status/2131538274745467304"><img src="https://pbs.twimg.com/amplify_video_thumb/2131537537567203328/img/d9WJn9CdQ4ELj5Zp.jpg" width="260" alt="GPT-6.3 Astraの表現力が異次元すぎて自作ゲームエンジンの方が追いつかなくなったので、エンジンを拡張してもらいデモを作りました!"></a><br>
-<sub>「GPT-6.3 Astraの表現力が異次元すぎて自作ゲームエンジンの方が追いつかなくなったので、エンジンを拡張してもらいデモを作りました!」</sub><br>
+<a href="https://x.com/soyukke_game/status/2131538274745467304"><img src="https://pbs.twimg.com/amplify_video_thumb/2131537537567203328/img/d9WJn9CdQ4ELj5Zp.jpg" width="260" alt="Astra 扩展作者自研引擎后的演示"></a><br>
+<b><a href="https://x.com/soyukke_game/status/2131538274745467304">Astra 扩展作者自研引擎后的演示</a></b><br>
+<sub>一段 30 秒游戏演示；作者说 Astra 的表现力超出了自研引擎，于是先让它扩展引擎。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：让 Astra 扩展自制引擎</sub><br>
 <sub><a href="https://x.com/soyukke_game">@soyukke_game</a> · 1,942 播放 · 20 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/soyukke_game/status/2131538274745467304">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131537537567203328/vid/avc1/1920x1080/ejgJdxg3NIRjim0i.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/p_rabtsevich/status/2131502822831305092"><img src="https://pbs.twimg.com/amplify_video_thumb/2131488666606268416/img/p9lXHAZnXyvmvyZF.jpg" width="260" alt="i think GPT-6.3 Astra is the best model for long tasks and working with…"></a><br>
-<sub>「i think GPT-6.3 Astra is the best model for long tasks and working with visuals on the market right now i can even give it two gameplay clips in Codex, ask it…」</sub><br>
-<sub><b>怎么做的</b>: 用 Codex · 作者自述：给它两段实机录像比对后修改</sub><br>
-<sub><a href="https://x.com/p_rabtsevich">@p_rabtsevich</a> · 709 播放 · 14 赞 · 12-12</sub><br>
-<sub><a href="https://x.com/p_rabtsevich/status/2131502822831305092">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131488666606268416/vid/avc1/1920x1080/Fz1Nmao3MvGCwDbk.mp4">▶ 看视频 (MP4)</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/Rufuszone/status/2131527035206123545"><img src="https://pbs.twimg.com/amplify_video_thumb/2131526735145385984/img/V_32WR02YE7nWq4r.jpg" width="260" alt="I ran a little test with GPT-6.3 Astra Medium, and I must say, the model is as…"></a><br>
-<sub>「I ran a little test with GPT-6.3 Astra Medium, and I must say, the model is as fast as a cheetah. This is by far the fastest model in the world. It generated…」</sub><br>
-<sub><b>怎么做的</b>: 作者自述：用 Medium 推理档；纯代码生成</sub><br>
-<sub><a href="https://x.com/Rufuszone">@Rufuszone</a> · 7,132 播放 · 2 赞 · 12-12</sub><br>
-<sub><a href="https://x.com/Rufuszone/status/2131527035206123545">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131526735145385984/vid/avc1/1280x720/iH6vHuFv9QX6PB8S.mp4">▶ 看视频 (MP4)</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://x.com/RapidataAI/status/2131527388177522903"><img src="https://pbs.twimg.com/amplify_video_thumb/2131527125521817600/img/ZdUc42iAI8Ig3KOa.jpg" width="260" alt="🔥⛏️ GPT-6.3 Astra is the new #1 of 32 in our LLM to Minecraft benchmark."></a><br>
-<sub>「🔥⛏️ GPT-6.3 Astra is the new #1 of 32 in our LLM to Minecraft benchmark. Every model gets the same building description and writes the code for the build. We…」</sub><br>
-<sub><b>怎么做的</b>: 用 Minecraft · 作者自述：模型写代码完成建造</sub><br>
-<sub><a href="https://x.com/RapidataAI">@RapidataAI</a> · 524 播放 · 18 赞 · 12-12</sub><br>
-<sub><a href="https://x.com/RapidataAI/status/2131527388177522903">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131527125521817600/vid/avc1/1080x1080/l7zdznf7zgJKfXmi.mp4">▶ 看视频 (MP4)</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/Densitylucky/status/2131486682025177120"><img src="https://pbs.twimg.com/amplify_video_thumb/2131484307504119808/img/Ok7TwcSctKcuFbzW.jpg" width="260" alt="GPT-6.3 Astra 一次直出(One-shot)的像素风“鹈鹕骑自行车”,连 8-bit 芯片音乐和跳跃音效都同步配齐了 🤯…"></a><br>
-<sub>「GPT-6.3 Astra 一次直出(One-shot)的像素风“鹈鹕骑自行车”,连 8-bit 芯片音乐和跳跃音效都同步配齐了 🤯 这哪是画图,直接搓出了一整套海滨长廊横版像素小游戏。 从晴空、落日一路骑到星空灯塔和流星雨,跳路障、踩水洼、头顶冒音符的细节全在线,完整跑完一整轮昼夜循环。」</sub><br>
+<a href="https://x.com/Densitylucky/status/2131486682025177120"><img src="https://pbs.twimg.com/amplify_video_thumb/2131484307504119808/img/Ok7TwcSctKcuFbzW.jpg" width="260" alt="带 8-bit 音乐的像素鹈鹕横版游戏"></a><br>
+<b><a href="https://x.com/Densitylucky/status/2131486682025177120">带 8-bit 音乐的像素鹈鹕横版游戏</a></b><br>
+<sub>像素风骑车鹈鹕，扩成了一款海滨横版小游戏，有 8-bit 芯片音乐和跳跃音效；作者说一次生成。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：一次直出，音乐音效齐全</sub><br>
 <sub><a href="https://x.com/Densitylucky">@Densitylucky</a> · 953 播放 · 7 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/Densitylucky/status/2131486682025177120">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131484307504119808/vid/avc1/1920x1080/tC15XZvQ_zrlrbLW.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
-<a href="https://x.com/IndependentEco/status/2131569783653191790"><img src="https://pbs.twimg.com/amplify_video_thumb/2131569141551153152/img/kD5R97TImTJofyMH.jpg" width="260" alt="GPT-6.3 Astra thrives in game development."></a><br>
-<sub>「GPT-6.3 Astra thrives in game development. I'm going to leave Astra on a loop tonight and see how it compares to Fable 5.2 on cost and output. Do you think…」</sub><br>
+<a href="https://x.com/IndependentEco/status/2131569783653191790"><img src="https://pbs.twimg.com/amplify_video_thumb/2131569141551153152/img/kD5R97TImTJofyMH.jpg" width="260" alt="30 分钟冲刺做成的游戏"></a><br>
+<b><a href="https://x.com/IndependentEco/status/2131569783653191790">30 分钟冲刺做成的游戏</a></b><br>
+<sub>一段 80 秒的游戏演示，作者说是 30 分钟冲刺做成的。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：30 分钟冲刺</sub><br>
 <sub><a href="https://x.com/IndependentEco">@IndependentEco</a> · 1,635 播放 · 42 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/IndependentEco/status/2131569783653191790">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131569141551153152/vid/avc1/1920x1080/yAVYuIrAI26CRn-5.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
-<a href="https://x.com/Web3Kyami/status/2131500320014434322"><img src="https://pbs.twimg.com/amplify_video_thumb/2131500190381019136/img/Im-4UHhrEIJHjjuE.jpg" width="260" alt="GPT-6.3 Astra is a coding model and it's already coming for Seedance, Kling…"></a><br>
-<sub>「GPT-6.3 Astra is a coding model and it's already coming for Seedance, Kling, and Midjourney👀 People are using it for full 3D scenes, games, and video outputs…」</sub><br>
-<sub><i>@Web3Kyami 转发分享的，作品是别人做的。</i></sub><br>
-<sub><a href="https://x.com/Web3Kyami">@Web3Kyami</a> · 241 播放 · 5 赞 · 12-12</sub><br>
-<sub><a href="https://x.com/Web3Kyami/status/2131500320014434322">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131500190381019136/vid/avc1/1280x720/X4Col5OwfTBZ0ryV.mp4?tag=14">▶ 看视频 (MP4)</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/leo114119/status/2131558403281711128"><img src="https://pbs.twimg.com/amplify_video_thumb/2131524743077810176/img/nAz27wNYufYf7lZl.jpg" width="260" alt="我彻底看傻了!!这是 GPT-6.3 Astra 只花了半小时,直接写出来的 3D 网页开放世界游戏!!"></a><br>
-<sub>「我彻底看傻了!!这是 GPT-6.3 Astra 只花了半小时,直接写出来的 3D 网页开放世界游戏!! 真不是贴图演示——跑跳、滑翔翼、下水游泳、点亮传送点、砍怪、开宝箱,连小地图和 BGM 全能直接玩,硬生生搓出了个“网页版原神”。 半小时就能干出这种完成度的 3D」</sub><br>
+<a href="https://x.com/leo114119/status/2131558403281711128"><img src="https://pbs.twimg.com/amplify_video_thumb/2131524743077810176/img/nAz27wNYufYf7lZl.jpg" width="260" alt="3D 网页开放世界游戏"></a><br>
+<b><a href="https://x.com/leo114119/status/2131558403281711128">3D 网页开放世界游戏</a></b><br>
+<sub>一款在网页里运行的 3D 开放世界游戏，65 秒视频展示；作者说模型半小时就写了出来。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：用时半小时</sub><br>
 <sub><a href="https://x.com/leo114119">@leo114119</a> · 4,258 播放 · 26 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/leo114119/status/2131558403281711128">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131524743077810176/vid/avc1/1280x582/cSn35v1FhPctk8VG.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/ianneo_ai/status/2131538239626637633"><img src="https://pbs.twimg.com/amplify_video_thumb/2131538043693867008/img/LIfgEcS81ZfhXsH7.jpg" width="260" alt="第一眼以为是游戏引擎实录,结果是 GPT-6.3 Astra 跑出来的"></a><br>
-<sub>「第一眼以为是游戏引擎实录,结果是 GPT-6.3 Astra 跑出来的」</sub><br>
+<a href="https://x.com/ianneo_ai/status/2131538239626637633"><img src="https://pbs.twimg.com/amplify_video_thumb/2131538043693867008/img/LIfgEcS81ZfhXsH7.jpg" width="260" alt="乍看像游戏引擎实录的画面"></a><br>
+<b><a href="https://x.com/ianneo_ai/status/2131538239626637633">乍看像游戏引擎实录的画面</a></b><br>
+<sub>一段 60 秒的视频，作者第一眼以为是游戏引擎实录，其实出自 GPT-6.3 Astra；帖子没说具体场景。</sub><br>
 <sub><a href="https://x.com/ianneo_ai">@ianneo_ai</a> · 1,414 播放 · 8 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/ianneo_ai/status/2131538239626637633">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131538043693867008/vid/avc1/1920x1080/S3yjX9Tf4be415MU.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://x.com/nanajiang8888/status/2131520787329020036"><img src="https://pbs.twimg.com/amplify_video_thumb/2131520324365881344/img/5N8vj9N34eljgGek.jpg" width="260" alt="用GPT-6.3-Astra 做的3D鹈鹕游戏,之前以为只有Claude能做到,眩晕瘫坐😳"></a><br>
-<sub>「用GPT-6.3-Astra 做的3D鹈鹕游戏,之前以为只有Claude能做到,眩晕瘫坐😳」</sub><br>
+<a href="https://x.com/nanajiang8888/status/2131520787329020036"><img src="https://pbs.twimg.com/amplify_video_thumb/2131520324365881344/img/5N8vj9N34eljgGek.jpg" width="260" alt="3D 鹈鹕游戏"></a><br>
+<b><a href="https://x.com/nanajiang8888/status/2131520787329020036">3D 鹈鹕游戏</a></b><br>
+<sub>一款以鹈鹕为主角的 3D 游戏，49 秒视频展示；作者原以为只有 Claude 能做出这种东西。</sub><br>
 <sub><a href="https://x.com/nanajiang8888">@nanajiang8888</a> · 910 播放 · 9 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/nanajiang8888/status/2131520787329020036">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131520324365881344/vid/avc1/1920x1080/f7fFUObwrd8o74tu.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/FEIlXIE/status/2131552111104237958"><img src="https://pbs.twimg.com/amplify_video_thumb/2131551018894942208/img/pNa5vqQdds3HRQVa.jpg" width="260" alt="别再说GPT不行了,原来GPT也能做出这么牛逼的效果 大佬 @mattshumer_ 使用 GPT-6.3…"></a><br>
-<sub>「别再说GPT不行了,原来GPT也能做出这么牛逼的效果 大佬 @mattshumer_ 使用 GPT-6.3 Astra制作的这款Aftershock就非常惊人,只体验了单人模式 通过各种各样新奇的武器做出了非常惊人的物理破坏效果,强烈推荐试一试,网页打开即玩。 #AIGame #AIgamenews #GPT」</sub><br>
+<a href="https://x.com/FEIlXIE/status/2131552111104237958"><img src="https://pbs.twimg.com/amplify_video_thumb/2131551018894942208/img/pNa5vqQdds3HRQVa.jpg" width="260" alt="Aftershock：网页物理破坏游戏"></a><br>
+<b><a href="https://x.com/FEIlXIE/status/2131552111104237958">Aftershock：网页物理破坏游戏</a></b><br>
+<sub>Matt Shumer 做的网页游戏 Aftershock，用各种新奇武器造成大规模物理破坏，网页打开即玩，视频展示的是单人模式。</sub><br>
 <sub><i>@FEIlXIE 转发分享的，作品是别人做的。</i></sub><br>
 <sub><a href="https://x.com/FEIlXIE">@FEIlXIE</a> · 2,757 播放 · 7 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/FEIlXIE/status/2131552111104237958">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131551018894942208/vid/avc1/3022x1586/Bu-N66cc-gOtrpVe.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/cosmintrica/status/2131556341030486157"><img src="https://pbs.twimg.com/amplify_video_thumb/2131556238018166784/img/CDRz8UYUPjQVEWam.jpg" width="260" alt="I asked GPT-6.3 Astra to film my game."></a><br>
-<sub>「I asked GPT-6.3 Astra to film my game. It wrote a camera rig in C++, flew it over a lake and moved the sun while the shot was running. The part that blew my…」</sub><br>
-<sub><b>怎么做的</b>: 用 Unreal Engine、Tripo Studio · 作者自述：它用 C++ 写了摄像机；一条过，14秒，420帧；角色用Tripo Studio单图生成</sub><br>
+<a href="https://x.com/cosmintrica/status/2131556341030486157"><img src="https://pbs.twimg.com/amplify_video_thumb/2131556238018166784/img/CDRz8UYUPjQVEWam.jpg" width="260" alt="为作者的 Unreal 游戏拍一段镜头"></a><br>
+<b><a href="https://x.com/cosmintrica/status/2131556341030486157">为作者的 Unreal 游戏拍一段镜头</a></b><br>
+<sub>模型为作者的 Unreal Engine 游戏拍片：用 C++ 写了摄像机控制，一镜拍出 14 秒、420 帧；角色由 Tripo Studio 从一张图绑定。</sub><br>
+<sub><b>怎么做的</b>: 用 Unreal Engine、Tripo Studio、C++ · 作者自述：它用 C++ 写了摄像机；一条过，14秒，420帧；角色用Tripo Studio单图生成</sub><br>
 <sub><a href="https://x.com/cosmintrica">@cosmintrica</a> · 972 播放 · 8 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/cosmintrica/status/2131556341030486157">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131556238018166784/vid/avc1/1920x1080/R9v0l7YWStikNO9A.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://x.com/kirisando/status/2131486328944529508"><img src="https://pbs.twimg.com/amplify_video_thumb/2131486068302077953/img/rcpzlk_9v5Vz0lzV.jpg" width="260" alt="🚨🚨GPT 6.3 Astra just dropped, dude."></a><br>
-<sub>「🚨🚨GPT 6.3 Astra just dropped, dude. 🏆 Try this game vibe-coded on GPT 6.3 Astra. It is all vibes 🎮💀」</sub><br>
+<a href="https://x.com/kirisando/status/2131486328944529508"><img src="https://pbs.twimg.com/amplify_video_thumb/2131486068302077953/img/rcpzlk_9v5Vz0lzV.jpg" width="260" alt="发布当天转发的短片，无说明"></a><br>
+<b><a href="https://x.com/kirisando/status/2131486328944529508">发布当天转发的短片，无说明</a></b><br>
+<sub>一段别人做的 57 秒视频，在发布当天转发，帖子没说内容。</sub><br>
 <sub><i>@kirisando 转发分享的，作品是别人做的。</i></sub><br>
 <sub><a href="https://x.com/kirisando">@kirisando</a> · 631 播放 · 8 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/kirisando/status/2131486328944529508">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131486068302077953/vid/avc1/3022x1586/aJDR5hwe8REV6_FX.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/Yuanxing_999/status/2131527260586795111"><img src="https://pbs.twimg.com/amplify_video_thumb/2131527041107320832/img/orAJf12P6AjcZBAG.jpg" width="260" alt="Everyone is testing GPT-6.3 Astra with FPS shooters and neon demos."></a><br>
-<sub>「Everyone is testing GPT-6.3 Astra with FPS shooters and neon demos. I wanted to see if it could build something with genuine Eastern restraint—so I asked for…」</sub><br>
+<a href="https://x.com/Yuanxing_999/status/2131527260586795111"><img src="https://pbs.twimg.com/amplify_video_thumb/2131527041107320832/img/orAJf12P6AjcZBAG.jpg" width="260" alt="一句话做出的 WebGL 游戏"></a><br>
+<b><a href="https://x.com/Yuanxing_999/status/2131527260586795111">一句话做出的 WebGL 游戏</a></b><br>
+<sub>一段 30 秒的 WebGL 游戏视频；作者说只用了一句提示词、自己没写代码，并说别人多在试射击游戏和霓虹演示。</sub><br>
 <sub><b>怎么做的</b>: 用 WebGL · 作者自述：一句提示词，作者不写代码</sub><br>
 <sub><a href="https://x.com/Yuanxing_999">@Yuanxing_999</a> · 566 播放 · 6 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/Yuanxing_999/status/2131527260586795111">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131527041107320832/vid/avc1/1920x1080/QmON6lGNv_9HwU8c.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/meow2149/status/2131490628240625900"><img src="https://pbs.twimg.com/amplify_video_thumb/2131487276123533312/img/YrvacSGHbRSncXig.jpg" width="260" alt="用 GPT-6.3 Astra 做了一款 3D 滑板游戏 Sunbreak Skate 这次最直观的感受是,它对复杂需求的理解、长任务的执行以及视觉设计能力都…"></a><br>
-<sub>「用 GPT-6.3 Astra 做了一款 3D 滑板游戏 Sunbreak Skate 这次最直观的感受是,它对复杂需求的理解、长任务的执行以及视觉设计能力都有了明显提升,尤其是对细节的处理,比上一代更加出色 已部署至 ChatGPT Sites,感兴趣的朋友可以直接在线体验」</sub><br>
+<a href="https://x.com/meow2149/status/2131490628240625900"><img src="https://pbs.twimg.com/amplify_video_thumb/2131487276123533312/img/YrvacSGHbRSncXig.jpg" width="260" alt="3D 滑板游戏 Sunbreak Skate"></a><br>
+<b><a href="https://x.com/meow2149/status/2131490628240625900">3D 滑板游戏 Sunbreak Skate</a></b><br>
+<sub><code>▶ 在线演示</code></sub><br>
+<sub>部署在 ChatGPT Sites 上的 3D 滑板游戏，可在线试玩；作者说模型对复杂需求和细节的处理比上一代更好。</sub><br>
 <sub><b>怎么做的</b>: 用 ChatGPT Sites · 作者自述：部署在 ChatGPT Sites</sub><br>
 <sub><a href="https://x.com/meow2149">@meow2149</a> · 1,359 播放 · 7 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/meow2149/status/2131490628240625900">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131487276123533312/vid/avc1/2940x1734/V1DskU-ipqO7n_q9.mp4">▶ 看视频 (MP4)</a> · <a href="https://sunbreak-skate-bay.toastydish.chatgpt.site">演示</a></sub>
@@ -308,90 +248,103 @@
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://x.com/alina_aalx/status/2131531872941355413"><img src="https://pbs.twimg.com/amplify_video_thumb/2131531826418143232/img/vyFcdRmfKzF2GPad.jpg" width="260" alt="I asked GPT-6.3 Astra to turn my little fictional universe into a playable…"></a><br>
-<sub>「I asked GPT-6.3 Astra to turn my little fictional universe into a playable pixel art RPG. a little wolf, a tiny robot named Chatty and the northern lights. no…」</sub><br>
+<a href="https://x.com/alina_aalx/status/2131531872941355413"><img src="https://pbs.twimg.com/amplify_video_thumb/2131531826418143232/img/vyFcdRmfKzF2GPad.jpg" width="260" alt="由虚构世界观生成的像素 RPG"></a><br>
+<b><a href="https://x.com/alina_aalx/status/2131531872941355413">由虚构世界观生成的像素 RPG</a></b><br>
+<sub>一段 10 秒的视频，展示根据作者原创世界观做的可玩像素 RPG，画面纯代码绘制，没有用图像生成。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：未用生图，全部纯代码绘制</sub><br>
 <sub><a href="https://x.com/alina_aalx">@alina_aalx</a> · 7,576 播放 · 2 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/alina_aalx/status/2131531872941355413">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131531826418143232/vid/avc1/1440x900/9jSERO1G6Y4Buchw.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/cosmintrica/status/2131552730711728204"><img src="https://pbs.twimg.com/amplify_video_thumb/2131550677016915968/img/oFtu-TVuCr2aEBt3.jpg" width="260" alt="I tested GPT-6.3 Astra on my Epic AI MegaJam game because I wanted to know…"></a><br>
-<sub>「I tested GPT-6.3 Astra on my Epic AI MegaJam game because I wanted to know what was behind the painted hills. In STILL, the boy carries a toy projector across…」</sub><br>
+<a href="https://x.com/cosmintrica/status/2131552730711728204"><img src="https://pbs.twimg.com/amplify_video_thumb/2131550677016915968/img/oFtu-TVuCr2aEBt3.jpg" width="260" alt="探索游戏马拉松作品的彩绘山丘之后"></a><br>
+<b><a href="https://x.com/cosmintrica/status/2131552730711728204">探索游戏马拉松作品的彩绘山丘之后</a></b><br>
+<sub><code>▶ 在线演示</code></sub><br>
+<sub>作者把参赛游戏另存为虚幻引擎 5.9 版本，男孩在 Tripo Studio 建模绑定，逐帧录制场景，有演示。</sub><br>
 <sub><b>怎么做的</b>: 用 Unreal Engine、Tripo Studio、GameLens、Forja · 作者自述：在 Unreal 5.9 副本上做；男孩模型用 Tripo Studio 做；逐帧录制 Unreal 场景</sub><br>
 <sub><a href="https://x.com/cosmintrica">@cosmintrica</a> · 771 播放 · 7 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/cosmintrica/status/2131552730711728204">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131550677016915968/vid/avc1/1920x1080/MvWyzPnzV28BIawG.mp4">▶ 看视频 (MP4)</a> · <a href="https://cosmintrica.itch.io/still">演示</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/brandontroberts/status/2131530332562149711"><img src="https://pbs.twimg.com/amplify_video_thumb/2131530182750064640/img/nroKNHwtA0uyjRa0.jpg" width="260" alt="Got GPT 6.3 Astra."></a><br>
-<sub>「Got GPT 6.3 Astra. Built my 3d basketball game. Leg movement and back needs some work but pretty good 1v1 3 point contest Free play」</sub><br>
+<a href="https://x.com/brandontroberts/status/2131530332562149711"><img src="https://pbs.twimg.com/amplify_video_thumb/2131530182750064640/img/nroKNHwtA0uyjRa0.jpg" width="260" alt="一段没有说明的 22 秒视频"></a><br>
+<b><a href="https://x.com/brandontroberts/status/2131530332562149711">一段没有说明的 22 秒视频</a></b><br>
+<sub>一段 22 秒的视频，作者刚用上 GPT-6.3 Astra；帖子没说内容。</sub><br>
 <sub><a href="https://x.com/brandontroberts">@brandontroberts</a> · 1,188 播放 · 12 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/brandontroberts/status/2131530332562149711">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131530182750064640/vid/avc1/2076x2152/BXvx79jvcRI_odW7.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://x.com/themianoo/status/2131498843045011954"><img src="https://pbs.twimg.com/amplify_video_thumb/2131498806353285120/img/v6fV91YB8M12VS4T.jpg" width="260" alt="GPT-6.3 Astra这次 确实离谱 不用堆提示词 不用建模写代码 单条需求 完整场景、物理破坏、交互逻辑一步到位 但我说句实话…"></a><br>
-<sub>「GPT-6.3 Astra这次 确实离谱 不用堆提示词 不用建模写代码 单条需求 完整场景、物理破坏、交互逻辑一步到位 但我说句实话 和Claude比,还是差一截 个人认为目前还是噱头,这个枪战游戏的质感明显不如fable 5.2。评分比不过,性能也比不过,又拉完了」</sub><br>
+<a href="https://x.com/themianoo/status/2131498843045011954"><img src="https://pbs.twimg.com/amplify_video_thumb/2131498806353285120/img/v6fV91YB8M12VS4T.jpg" width="260" alt="一条需求做出的 3D 枪战游戏"></a><br>
+<b><a href="https://x.com/themianoo/status/2131498843045011954">一条需求做出的 3D 枪战游戏</a></b><br>
+<sub>一段 10 秒的枪战游戏视频，来自一条需求；作者说场景、物理破坏和交互都有，但质感不如 Fable 5.2。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：单条需求完成；不用堆提示词</sub><br>
 <sub><a href="https://x.com/themianoo">@themianoo</a> · 595 播放 · 5 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/themianoo/status/2131498843045011954">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131498806353285120/vid/avc1/1080x2376/kn3iRih0qGJvruTW.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/quimedesu/status/2131505280319914358"><img src="https://pbs.twimg.com/amplify_video_thumb/2131504803381469184/img/AuuZTzGxjeU1lEhJ.jpg" width="260" alt="GPT-6.3 Astra High created a 4k 60 fps cinematic scene of a dragon flying over…"></a><br>
-<sub>「GPT-6.3 Astra High created a 4k 60 fps cinematic scene of a dragon flying over a cliffside city using Three.js in under 10 minutes.」</sub><br>
-<sub><b>怎么做的</b>: 用 Three.js · 作者自述：Three.js，不到 10 分钟；用 High 档；4K 60 帧</sub><br>
-<sub><a href="https://x.com/quimedesu">@quimedesu</a> · 366 播放 · 8 赞 · 12-12</sub><br>
-<sub><a href="https://x.com/quimedesu/status/2131505280319914358">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131504803381469184/vid/avc1/3840x2160/xaGGqg7ZG-NT_frc.mp4">▶ 看视频 (MP4)</a></sub>
+<a href="https://x.com/sankakuten91256/status/2131546032807072181"><img src="https://pbs.twimg.com/amplify_video_thumb/2131544802877751296/img/Qr3ddLunxdYr9-I3.jpg" width="260" alt="由一张图做成的可操作角色演示"></a><br>
+<b><a href="https://x.com/sankakuten91256/status/2131546032807072181">由一张图做成的可操作角色演示</a></b><br>
+<sub>一段 52 秒的演示：用方向键移动、切换角色；由一张图经 GPT Images、Tripo、Blender 和 Godot 4 做成。</sub><br>
+<sub><b>怎么做的</b>: 用 GPT Images、Tripo、Blender、Godot · 作者自述：从一张图出发</sub><br>
+<sub><a href="https://x.com/sankakuten91256">@sankakuten91256</a> · 463 播放 · 5 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/sankakuten91256/status/2131546032807072181">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131544802877751296/vid/avc1/1280x720/dU7HZhBS9JCVjCJE.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/every/status/2131498531668320674"><img src="https://pbs.twimg.com/amplify_video_thumb/2131498509568483328/img/pxojLqxmTTBev1zT.jpg" width="260" alt="Which makes the more fun game: GPT-6.3 Astra or Opus 5.5?"></a><br>
-<sub>「Which makes the more fun game: GPT-6.3 Astra or Opus 5.5? The test: @jackcheng gave both models a photo of his toddler's playroom and asked for a racing game…」</sub><br>
-<sub><b>怎么做的</b>: 对比 Claude Opus 5.5 · 作者自述：输入一张幼儿游戏室照片</sub><br>
-<sub><a href="https://x.com/every">@every</a> · 1,890 播放 · 5 赞 · 12-12</sub><br>
-<sub><a href="https://x.com/every/status/2131498531668320674">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131498509568483328/vid/avc1/1080x1080/NW1k-9OISvBPYlJG.mp4?tag=16">▶ 看视频 (MP4)</a> · <a href="https://every.to/vibe-check/vibe-check-gpt-6-3-astra-is-good-that-s-still-not-enough?utm_source=x&amp;utm_campaign=vibecheck-gpt-6-3-astra&amp;utm_content=every-261211">演示</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://x.com/AYUSHKUMAR82274/status/2131521691935498669"><img src="https://pbs.twimg.com/amplify_video_thumb/2131480612301312000/img/xJTWVH_eYn5Vz9DS.jpg" width="260" alt="GPT-6.3 Astra is letting people ship playable stuff crazy fast."></a><br>
-<sub>「GPT-6.3 Astra is letting people ship playable stuff crazy fast.」</sub><br>
+<a href="https://x.com/AYUSHKUMAR82274/status/2131521691935498669"><img src="https://pbs.twimg.com/amplify_video_thumb/2131480612301312000/img/xJTWVH_eYn5Vz9DS.jpg" width="260" alt="被分享的可玩小游戏"></a><br>
+<b><a href="https://x.com/AYUSHKUMAR82274/status/2131521691935498669">被分享的可玩小游戏</a></b><br>
+<sub>一段 30 秒的可玩游戏视频，由他人制作；分享者说模型能让人很快做出可玩的东西。</sub><br>
 <sub><i>@AYUSHKUMAR82274 转发分享的，作品是别人做的。</i></sub><br>
 <sub><a href="https://x.com/AYUSHKUMAR82274">@AYUSHKUMAR82274</a> · 632 播放 · 5 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/AYUSHKUMAR82274/status/2131521691935498669">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131480612301312000/vid/avc1/1920x1080/luTt8vk0DRHG-lau.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
-<a href="https://x.com/emptiset/status/2131491096069087309"><img src="https://pbs.twimg.com/amplify_video_thumb/2131490232365367296/img/ZIPRROoznpx-VPjW.jpg" width="260" alt="真的震惊瘫坐了,让 GPT 6.3 Astra 为我的一个剪辑工具做一个宣传视频,居然能做到这样的效果 里面的演示视频、音乐都是 GPT…"></a><br>
-<sub>「真的震惊瘫坐了,让 GPT 6.3 Astra 为我的一个剪辑工具做一个宣传视频,居然能做到这样的效果 里面的演示视频、音乐都是 GPT 自行生成的,包括在不同音轨间切换时的展示效果,真的太惊讶了 就随口一句简单的,帮我做一个 GameCutPro 宣传视频」</sub><br>
-<sub><b>怎么做的</b>: 作者自述：演示视频和音乐都由模型生成；只随口说了一句 · 提示词: <i>「帮我做一个 GameCutPro 宣传视频」</i></sub><br>
-<sub><a href="https://x.com/emptiset">@emptiset</a> · 788 播放 · 3 赞 · 12-12</sub><br>
-<sub><a href="https://x.com/emptiset/status/2131491096069087309">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131490232365367296/vid/avc1/1920x1080/JMafprjHa8s8kx95.mp4">▶ 看视频 (MP4)</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/SattyEth/status/2131535221472338093"><img src="https://pbs.twimg.com/amplify_video_thumb/2131535169752322048/img/hdSvGRyvdVnB2SsM.jpg" width="260" alt="GPT-6.3 Astra is fucking insane."></a><br>
-<sub>「GPT-6.3 Astra is fucking insane. I asked for a 10-second FPS trailer in one prompt. It coded the scene, rendered it at 60 fps and even made the sound. Watch…」</sub><br>
+<a href="https://x.com/SattyEth/status/2131535221472338093"><img src="https://pbs.twimg.com/amplify_video_thumb/2131535169752322048/img/hdSvGRyvdVnB2SsM.jpg" width="260" alt="一句话做出的 10 秒游戏片段"></a><br>
+<b><a href="https://x.com/SattyEth/status/2131535221472338093">一句话做出的 10 秒游戏片段</a></b><br>
+<sub>一段 10 秒的视频，作者用一个提示词要来；作者说模型自己写代码、以 60 帧渲染并制作了声音。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：一句提示词要来的；写代码、60 帧渲染、做声音</sub><br>
 <sub><a href="https://x.com/SattyEth">@SattyEth</a> · 880 播放 · 10 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/SattyEth/status/2131535221472338093">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131535169752322048/vid/avc1/1600x900/4tbm-DKwrf_dsoK9.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
-<a href="https://x.com/cosmintrica/status/2131550492912128251"><img src="https://pbs.twimg.com/amplify_video_thumb/2131546248788197377/img/L1VxcPwuuoP0pegG.jpg" width="260" alt="I asked GPT-6.3 Astra to improve STILL, my Epic AI #MegaJam game."></a><br>
-<sub>「I asked GPT-6.3 Astra to improve STILL, my Epic AI #MegaJam game. I expected better graphics. Then I saw the well, the church and that football, and I was…」</sub><br>
+<a href="https://x.com/cosmintrica/status/2131550492912128251"><img src="https://pbs.twimg.com/amplify_video_thumb/2131546248788197377/img/L1VxcPwuuoP0pegG.jpg" width="260" alt="改进后的游戏 STILL"></a><br>
+<b><a href="https://x.com/cosmintrica/status/2131550492912128251">改进后的游戏 STILL</a></b><br>
+<sub>作者的 AI MegaJam 参赛游戏 STILL 经模型改进后的 30 秒录屏，用虚幻引擎 5.9 捕获；男孩模型来自 Tripo，GameLens 通过 MCP 发送错误报告。</sub><br>
 <sub><b>怎么做的</b>: 用 Unreal Engine、Tripo、GameLens · 作者自述：Unreal 5.9 里录制；男孩模型来自 Tripo；GameLens 经 MCP 报 bug</sub><br>
 <sub><a href="https://x.com/cosmintrica">@cosmintrica</a> · 364 播放 · 5 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/cosmintrica/status/2131550492912128251">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131546248788197377/vid/avc1/1920x1080/X7qFR93kG5WpaMiL.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/susanryanlin/status/2131570231038669289"><img src="https://pbs.twimg.com/amplify_video_thumb/2131563891826302976/img/NFheSz8VR1uR4UKp.jpg" width="260" alt="最新 GPT 6.3 ASTRA 一小时游戏开发测试。"></a><br>
-<sub>「最新 GPT 6.3 ASTRA 一小时游戏开发测试。 从零开始,纯代码构建,甚至没有使用任何外部模型、贴图和音频素材。 滑铲冲刺、子弹时间、玻璃破碎、武器检视、随机强化、机械 Boss 战......连电影级自由运镜都做出来了。 这个是网页游戏,不用下载,手机也能玩…」</sub><br>
-<sub><b>怎么做的</b>: 作者自述：一小时游戏开发测试；纯代码，无外部模型贴图音频；视频由 Astra 自己试玩后剪辑</sub><br>
+<a href="https://x.com/susanryanlin/status/2131570231038669289"><img src="https://pbs.twimg.com/amplify_video_thumb/2131563891826302976/img/NFheSz8VR1uR4UKp.jpg" width="260" alt="一小时游戏开发测试"></a><br>
+<b><a href="https://x.com/susanryanlin/status/2131570231038669289">一小时游戏开发测试</a></b><br>
+<sub>一段 36 秒的视频，展示一小时测试里纯代码做出的游戏，没有外部模型、贴图或音频；作者说 Astra 自己试玩并剪辑了视频。</sub><br>
+<sub><b>怎么做的</b>: 用 Three.js · 作者自述：一小时游戏开发测试；纯代码，无外部模型贴图音频；视频由 Astra 自己试玩后剪辑</sub><br>
 <sub><a href="https://x.com/susanryanlin">@susanryanlin</a> · 1,413 播放 · 6 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/susanryanlin/status/2131570231038669289">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131563891826302976/vid/avc1/1920x1080/jR2-uF0JGegH5vL-.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
-<a href="https://x.com/random_9a3f2/status/2131517822991733063"><img src="https://pbs.twimg.com/amplify_video_thumb/2131517531517075456/img/0sSRwHU86qAa2RzR.jpg" width="260" alt="Video of FPS Gameplay made by GPT 6.3 Astra."></a><br>
-<sub>「Video of FPS Gameplay made by GPT 6.3 Astra. Took 15 minutes to make.」</sub><br>
+<a href="https://x.com/Matt321492814/status/2131501810133381484"><img src="https://pbs.twimg.com/amplify_video_thumb/2131501723118145536/img/CvTJ3ftBPOvl-w1B.jpg" width="260" alt="Toshi 的赛车挑战"></a><br>
+<b><a href="https://x.com/Matt321492814/status/2131501810133381484">Toshi 的赛车挑战</a></b><br>
+<sub>一款赛车游戏，作者说用一个很基础的提示词、约 14 分钟写成；视频 21 秒。</sub><br>
+<sub><b>怎么做的</b>: 作者自述：约 14 分钟；提示词很简单</sub><br>
+<sub><a href="https://x.com/Matt321492814">@Matt321492814</a> · 291 播放 · 5 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/Matt321492814/status/2131501810133381484">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131501723118145536/vid/avc1/1920x1080/F4GJpWcDI8BFPWd8.mp4">▶ 看视频 (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/validatedev/status/2131542126462751098"><img src="https://pbs.twimg.com/amplify_video_thumb/2131541729325006848/img/ma-doZEuNPD4YmGj.jpg" width="260" alt="能打电话的鸭子模拟器"></a><br>
+<b><a href="https://x.com/validatedev/status/2131542126462751098">能打电话的鸭子模拟器</a></b><br>
+<sub>一个鸭子模拟器，可以打电话给另一只鸭子，它会嘎嘎叫然后挂断；作者说用了不到一小时。</sub><br>
+<sub><b>怎么做的</b>: 作者自述：不到 1 小时</sub><br>
+<sub><a href="https://x.com/validatedev">@validatedev</a> · 397 播放 · 5 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/validatedev/status/2131542126462751098">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131541729325006848/vid/avc1/1920x1080/_jPlutjCoxDGs9Xe.mp4">▶ 看视频 (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/random_9a3f2/status/2131517822991733063"><img src="https://pbs.twimg.com/amplify_video_thumb/2131517531517075456/img/0sSRwHU86qAa2RzR.jpg" width="260" alt="FPS 游戏实机视频"></a><br>
+<b><a href="https://x.com/random_9a3f2/status/2131517822991733063">FPS 游戏实机视频</a></b><br>
+<sub>一段 16 秒的 FPS 游戏实机视频，作者说用了 15 分钟。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：用时 15 分钟</sub><br>
 <sub><a href="https://x.com/random_9a3f2">@random_9a3f2</a> · 6,378 播放 · 51 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/random_9a3f2/status/2131517822991733063">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131517531517075456/vid/avc1/1280x720/75ebbaLDXwnFegFS.mp4?tag=14">▶ 看视频 (MP4)</a></sub>
@@ -399,47 +352,44 @@
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://x.com/Kamal_AnanD1/status/2131512821771055409"><img src="https://pbs.twimg.com/amplify_video_thumb/2131511835920891904/img/1YjH-8HHZN3GRmfs.jpg" width="260" alt="GPT-6.3 Astra is easily the best model right now."></a><br>
-<sub>「GPT-6.3 Astra is easily the best model right now. Straight up mogging every other model. Built this entire 3D open-world GTA-style browser game (Low Tide) in…」</sub><br>
+<a href="https://x.com/Kamal_AnanD1/status/2131512821771055409"><img src="https://pbs.twimg.com/amplify_video_thumb/2131511835920891904/img/1YjH-8HHZN3GRmfs.jpg" width="260" alt="单个 HTML 文件里的 Three.js 游戏"></a><br>
+<b><a href="https://x.com/Kamal_AnanD1/status/2131512821771055409">单个 HTML 文件里的 Three.js 游戏</a></b><br>
+<sub>一段 60 秒的 Three.js 游戏视频，整个游戏在一个 HTML 文件里，素材用 Blender 制作；作者说在 20 美元套餐上用 xhigh，用满了全部额度。</sub><br>
 <sub><b>怎么做的</b>: 用 Three.js、Blender · 作者自述：单个HTML，20美元套餐，xhigh；用 Blender 制作了素材；用光了全部额度</sub><br>
 <sub><a href="https://x.com/Kamal_AnanD1">@Kamal_AnanD1</a> · 595 播放 · 3 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/Kamal_AnanD1/status/2131512821771055409">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131511835920891904/vid/avc1/1920x1080/8_Swgz9BYxEaX2XZ.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/vivigft5/status/2131529461657112582"><img src="https://pbs.twimg.com/amplify_video_thumb/2131487785089437697/img/9OBwYCx37eT2dkcQ.jpg" width="260" alt="GPT-6.3 Astra 一次就做出了这款游戏。"></a><br>
-<sub>「GPT-6.3 Astra 一次就做出了这款游戏。 可以看到它对3D 理解和生成能力的增强 简直太离谱了,游戏中可以摧毁一切建筑比较解压。 你可以试下这个游戏: 视频出自@mattshumer_」</sub><br>
+<a href="https://x.com/vivigft5/status/2131529461657112582"><img src="https://pbs.twimg.com/amplify_video_thumb/2131487785089437697/img/9OBwYCx37eT2dkcQ.jpg" width="260" alt="一次做成的游戏"></a><br>
+<b><a href="https://x.com/vivigft5/status/2131529461657112582">一次做成的游戏</a></b><br>
+<sub>一段 57 秒的游戏视频，由他人用模型一次做成；帖子没有进一步描述。</sub><br>
 <sub><i>@vivigft5 转发分享的，作品是别人做的。</i></sub><br>
 <sub><a href="https://x.com/vivigft5">@vivigft5</a> · 438 播放 · 2 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/vivigft5/status/2131529461657112582">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131487785089437697/vid/avc1/3022x1586/Ja592HfRu02WCuUE.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/kureakurea01/status/2131538314843000928"><img src="https://pbs.twimg.com/amplify_video_thumb/2131538286971895808/img/T3x6FLPWZVcLZtM-.jpg" width="260" alt="こういうプロンプトを簡単に作れるアプリを開発中。"></a><br>
-<sub>「こういうプロンプトを簡単に作れるアプリを開発中。 # GPT-6.3 Astra 依頼書:ゲームUI・HUD一式 ## 目的 シューティングゲームのステージ用のゲームUI一式(HP/MPゲージ、スキルスロット、ミニマップ枠、ダイアログ、ポーズメニュー、ボタン状態)をデザインし、動く見本画面にまとめる。 ##…」</sub><br>
-<sub><b>怎么做的</b>: 作者自述：要求做成单个 HTML+CSS 动画；思考量设为 high · 提示词: <i>「シューティングゲームのステージ用のゲームUI一式」</i></sub><br>
-<sub><a href="https://x.com/kureakurea01">@kureakurea01</a> · 957 播放 · 5 赞 · 12-12</sub><br>
-<sub><a href="https://x.com/kureakurea01/status/2131538314843000928">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131538286971895808/vid/avc1/1920x1080/SMRJWCU4Qr4xRVmk.mp4">▶ 看视频 (MP4)</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://x.com/DanielHJiang/status/2131505599812903098"><img src="https://pbs.twimg.com/amplify_video_thumb/2131504536925900800/img/SFDwH3UvgfwiR1D4.jpg" width="260" alt="GPT-6.3 Astra built an entire deep-sea exploration game from a single prompt."></a><br>
-<sub>「GPT-6.3 Astra built an entire deep-sea exploration game from a single prompt. The deeper you go, the darker it gets. Glowing fish scatter from your light…」</sub><br>
+<a href="https://x.com/DanielHJiang/status/2131505599812903098"><img src="https://pbs.twimg.com/amplify_video_thumb/2131504536925900800/img/SFDwH3UvgfwiR1D4.jpg" width="260" alt="一句话做出的深海探索游戏"></a><br>
+<b><a href="https://x.com/DanielHJiang/status/2131505599812903098">一句话做出的深海探索游戏</a></b><br>
+<sub>一段 18 秒的深海探索游戏视频，作者说来自一个提示词，整个游戏是一个无素材的 HTML 文件。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：一个提示词；一个 HTML 文件，零素材</sub><br>
 <sub><a href="https://x.com/DanielHJiang">@DanielHJiang</a> · 243 播放 · 2 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/DanielHJiang/status/2131505599812903098">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131504536925900800/vid/avc1/1940x1080/g4qwBexvES9kivEa.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
-<a href="https://x.com/duange6099/status/2131556624989028790"><img src="https://pbs.twimg.com/amplify_video_thumb/2131555666666168320/img/b9EeNUGfGYjdhmAS.jpg" width="260" alt="GPT-6.3 Astra 制作第一人称 FPS 射击小游戏 融合废弃飞机探 索、第一人称射击、劫匪 AI、电影级氛围和交互体验 新增玩法 - 5…"></a><br>
-<sub>「GPT-6.3 Astra 制作第一人称 FPS 射击小游戏 融合废弃飞机探 索、第一人称射击、劫匪 AI、电影级氛围和交互体验 新增玩法 - 5 名蒙面劫匪,会主动逼近并攻击玩家 - 第一人称持枪视角,配备科幻脉冲手枪 - 射击音效、发光特效、命中反馈 - 生命值系统、受伤特效、任务进度 -」</sub><br>
-<sub><a href="https://x.com/duange6099">@duange6099</a> · 1,070 播放 · 2 赞 · 12-12</sub><br>
-<sub><a href="https://x.com/duange6099/status/2131556624989028790">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131555666666168320/vid/avc1/1448x720/vkwH-WvihYkBduZ8.mp4">▶ 看视频 (MP4)</a></sub>
+<a href="https://x.com/neoldu/status/2131564694372569403"><img src="https://pbs.twimg.com/amplify_video_thumb/2131510232807362560/img/smnmP2uaPb6Fg0aZ.jpg" width="260" alt="用 Astra 做的游戏"></a><br>
+<b><a href="https://x.com/neoldu/status/2131564694372569403">用 Astra 做的游戏</a></b><br>
+<sub>一段 57 秒的游戏视频，用 Astra 制作；帖子没有描述。</sub><br>
+<sub><a href="https://x.com/neoldu">@neoldu</a> · 19.1 万播放 · 855 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/neoldu/status/2131564694372569403">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131510232807362560/vid/avc1/3022x1586/x3jX9vZrnaznC9ZQ.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/yupengfei990919/status/2131551114403467775"><img src="https://pbs.twimg.com/amplify_video_thumb/2131551024577998848/img/CRKzu4oirwyoI7Fd.jpg" width="260" alt="GPT-6.3 Astra 亲测。"></a><br>
-<sub>「GPT-6.3 Astra 亲测。 人物建模和 3A 游戏都测了。 设定图做成 3D 模型, 发型、眼睛、衣服都对得上。 游戏里角色 AOI 在竞技场打 Boss, 技能和特效都做出来了。 这个能力已经是顶级水准, 之前没有哪个模型这么强过。 AGI 已经到来。」</sub><br>
-<sub><b>怎么做的</b>: 作者自述：由设定图做成 3D 模型</sub><br>
-<sub><a href="https://x.com/yupengfei990919">@yupengfei990919</a> · 609 播放 · 1 赞 · 12-12</sub><br>
-<sub><a href="https://x.com/yupengfei990919/status/2131551114403467775">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131551024577998848/vid/avc1/1920x1080/luJQPRW3CqJ1Bakr.mp4">▶ 看视频 (MP4)</a></sub>
+<a href="https://x.com/duange6099/status/2131556624989028790"><img src="https://pbs.twimg.com/amplify_video_thumb/2131555666666168320/img/b9EeNUGfGYjdhmAS.jpg" width="260" alt="废弃飞机里的第一人称射击游戏"></a><br>
+<b><a href="https://x.com/duange6099/status/2131556624989028790">废弃飞机里的第一人称射击游戏</a></b><br>
+<sub>一款第一人称射击游戏，有科幻脉冲手枪，五名蒙面劫匪会逼近玩家，并带生命值、受伤特效和任务进度；视频 38 秒。</sub><br>
+<sub><a href="https://x.com/duange6099">@duange6099</a> · 1,070 播放 · 2 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/duange6099/status/2131556624989028790">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131555666666168320/vid/avc1/1448x720/vkwH-WvihYkBduZ8.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
 </table>

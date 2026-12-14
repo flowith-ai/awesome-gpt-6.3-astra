@@ -11,20 +11,20 @@ Most viewed and liked first.
 | [A 12-hour Unreal, fal and Blender preview](xikhar-960467.md) | 3d | @xikhar |
 | [A dog that disappears when you pause](elizaveta-ai-118479.md) | av | @Elizaveta_ai |
 | [Aftershock, a destruction game](aftershock-destruction-game.md) | games | @mattshumer_ |
-| [Afterlight, a global illumination demo in the browser](dimillian-361417.md) | more | @Dimillian |
-| [A Tokyo station platform in Three.js](norio-871262.md) | av | @norio |
+| [Afterlight, a global illumination demo in the browser](dimillian-361417.md) | 3d | @Dimillian |
+| [A Tokyo station platform in Three.js](norio-871262.md) | 3d | @norio |
 | [The Sutro Baths rebuilt in Blender](sutro-baths-blender-6-3.md) | 3d | @sharifshameem |
-| [A glass dark mode toggle](matteodotsui-561556.md) | more | @matteodotsui |
+| [A glass dark mode toggle](matteodotsui-561556.md) | ui | @matteodotsui |
 | [The most AI-slop video it could make](most-ai-slop-video-6-3.md) | av | @MatthewBerman |
-| [Garden House, a floor plan that opens into a 3D house](adrianabelarde-414464.md) | more | @adrianabelarde |
+| [Garden House, a floor plan that opens into a 3D house](adrianabelarde-414464.md) | 3d | @adrianabelarde |
 | [The Crystal Palace rebuilt in Blender](crystal-palace-blender-6-3.md) | av | @Dimillian |
 | [A racing game from one prompt](linea-gt-racing-game.md) | games | @skirano |
 | [A 19-shot film rendered in C++](studio-yebisu-597259.md) | 3d | @studio_yebisu |
 | [Slopwater, an underwater browser game](slopwater-underwater-game.md) | games | @theo |
-| [The world of *Along the River During the Qingming Festival*](khazix0918-996911.md) | compare | @Khazix0918 |
+| [The world of *Along the River During the Qingming Festival*](khazix0918-996911.md) | 3d | @Khazix0918 |
 | [Sagrada Família's 144-year construction as a timelapse](krishnerkar-347304.md) | 3d | @krishnerkar |
 | [Sci-fi worlds, ships and a dungeon game](sci-fi-worlds-thread-6-3.md) | more | @davis7 |
-| [The "Beat It" guitar solo, simulated in the browser](mnat-258138.md) | more | @_mnat_ |
+| [The "Beat It" guitar solo, simulated in the browser](mnat-258138.md) | av | @_mnat_ |
 | [A 64 KiB demo in ARM assembly](arm-assembly-64k-demo.md) | engineering | @0x00B1 |
 | [A pirate-ship cannon battle game in Three.js](akakuma0219-945746.md) | games | @akakuma0219 |
 | [An open-world racing game turned cyberpunk city](tokengremlin-112460.md) | games | @TokenGremlin |

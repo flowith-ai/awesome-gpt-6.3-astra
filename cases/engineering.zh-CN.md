@@ -3,15 +3,16 @@
 
 # ⚙️ 代码工程与算法
 
-**共 15 条**，按互动热度排序。 [在 Flowith 自己做一个 →](https://flowith.io/blank?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=category-engineering) 写代码、Blender 和各类模型都在一张画布上。
+**共 18 条**，按互动热度排序。 [在 Flowith 自己做一个 →](https://flowith.io/blank?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=category-engineering) 写代码、Blender 和各类模型都在一张画布上。
 
-<sub>X 数据查于北京时间 12 月 14 日 00:49 至 12 月 14 日 01:01</sub>
+<sub>X 数据查于北京时间 12 月 14 日 00:49 至 12 月 14 日 01:02</sub>
 
 <table>
 <tr>
 <td width="33%" valign="top">
 <a href="https://x.com/0x00B1/status/2131492760255369600"><img src="https://pbs.twimg.com/amplify_video_thumb/2131492364266934272/img/-S3Tl_9X2rtIkWKh.jpg" width="260" alt="ARM 汇编写的 64KiB demo"></a><br>
 <b><a href="https://x.com/0x00B1/status/2131492760255369600">ARM 汇编写的 64KiB demo</a></b><br>
+<sub><code>📖 做法</code></sub><br>
 <sub>一段塞进 64KiB 的 demoscene 风格视听作品，全部用 ARM 汇编写成，跑在 M5 上。作者说模型一次就写成了。</sub><br>
 <sub><i>作者的 X 简介写着在 OpenAI 做研究。</i></sub><br>
 <sub><b>怎么做的</b>: 用 ARM assembly · 作者自述：「第一个汇编写得比我好的模型」；一次写成（one-shot）</sub><br>
@@ -19,109 +20,146 @@
 <sub><a href="https://x.com/0x00B1/status/2131492760255369600">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131492364266934272/vid/avc1/1280x720/tWWuEd9G7dle1fpm.mp4">▶ 看视频 (MP4)</a> · <a href="https://github.com/flowith-ai/awesome-gpt-6.3-astra/blob/main/skills/gpt-6-3-astra-cases/recipes/arm-assembly-64k-demo.md">📖 做法</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/petergostev/status/2131487507871322476"><img src="https://pbs.twimg.com/amplify_video_thumb/2131487348881809411/img/M7SSjOCf_Bk0um6c.jpg" width="260" alt="GPT-6.3-Astra - another go with Craig Federighi, this time in C++, 100% in code"></a><br>
-<sub>「GPT-6.3-Astra - another go with Craig Federighi, this time in C++, 100% in code」</sub><br>
+<a href="https://x.com/petergostev/status/2131487507871322476"><img src="https://pbs.twimg.com/amplify_video_thumb/2131487348881809411/img/M7SSjOCf_Bk0um6c.jpg" width="260" alt="纯 C++ 写出的 Craig Federighi"></a><br>
+<b><a href="https://x.com/petergostev/status/2131487507871322476">纯 C++ 写出的 Craig Federighi</a></b><br>
+<sub>一段 18 秒的片段，Craig Federighi 的形象完全用 C++ 代码做成，是作者第二次尝试这个题材。</sub><br>
 <sub><b>怎么做的</b>: 用 C++ · 作者自述：用 C++ 做的，全部是代码</sub><br>
 <sub><a href="https://x.com/petergostev">@petergostev</a> · 54.1 万播放 · 4,900 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/petergostev/status/2131487507871322476">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131487348881809411/vid/avc1/1920x2400/OR9oxrlgjmbt3ssF.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/goodside/status/2132004419512549836"><img src="https://pbs.twimg.com/amplify_video_thumb/2132003113934499840/img/CJf0Jx0ol3WUkwiV.jpg" width="260" alt="6.3 Astra can directly write machine code."></a><br>
-<sub>「6.3 Astra can directly write machine code. This entire one-minute demo is a 16 KiB x86-64 Linux executable, written byte by byte, without an assembler or…」</sub><br>
+<a href="https://x.com/Kellyv_ai/status/2131740127005483303"><img src="https://pbs.twimg.com/amplify_video_thumb/2131739181332512768/img/1fO1mldOON2hz9M4.jpg" width="260" alt="一天左右完成的高密度多层 PCB"></a><br>
+<b><a href="https://x.com/Kellyv_ai/status/2131740127005483303">一天左右完成的高密度多层 PCB</a></b><br>
+<sub>含 BGA 的多层 PCB，564 个封装、9,627 段走线、1,450 个过孔；作者说用时近一天，之前 GPT-5.6 花了一个月。</sub><br>
+<sub><b>怎么做的</b>: 作者自述：用 GPT-6.3 几乎一天做完；封装564、走线9627、过孔1450</sub><br>
+<sub><a href="https://x.com/Kellyv_ai">@Kellyv_ai</a> · 14.3 万播放 · 2,330 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/Kellyv_ai/status/2131740127005483303">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131739181332512768/vid/avc1/1920x1080/c_Ei5ydjWqLjEPi2.mp4">▶ 看视频 (MP4)</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/morbianai/status/2131815692152316118"><img src="https://pbs.twimg.com/amplify_video_thumb/2131815458059792384/img/RPehQ19vyRbo35Nb.jpg" width="260" alt="改写成 DirectX 9.0c 的渲染器"></a><br>
+<b><a href="https://x.com/morbianai/status/2131815692152316118">改写成 DirectX 9.0c 的渲染器</a></b><br>
+<sub>一段 20 秒演示，渲染器被改写为 DirectX 9.0c；作者说是模型直接在 cmd.exe 里完成的。</sub><br>
+<sub><a href="https://x.com/morbianai">@morbianai</a> · 9.8 万播放 · 1,637 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/morbianai/status/2131815692152316118">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131815458059792384/vid/avc1/1440x1080/i7qIEYh8_gTlVqqr.mp4">▶ 看视频 (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/goodside/status/2132004419512549836"><img src="https://pbs.twimg.com/amplify_video_thumb/2132003113934499840/img/CJf0Jx0ol3WUkwiV.jpg" width="260" alt="逐字节手写的 16 KiB 可执行文件"></a><br>
+<b><a href="https://x.com/goodside/status/2132004419512549836">逐字节手写的 16 KiB 可执行文件</a></b><br>
+<sub>一段 60 秒演示，模型直接写机器码；作者说 16 KiB 的可执行文件是逐字节写成的，没有编译器。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：逐字节写成 16 KiB，无编译器</sub><br>
 <sub><a href="https://x.com/goodside">@goodside</a> · 11.6 万播放 · 1,535 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/goodside/status/2132004419512549836">原帖</a> · <a href="https://video.twimg.com/amplify_video/2132003113934499840/vid/avc1/1280x720/cFuocDs2i0LmZjVv.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
-<a href="https://x.com/petergostev/status/2131473225012134377"><img src="https://pbs.twimg.com/amplify_video_thumb/2131470008664440832/img/KIiWERwFq8tVr01m.jpg" width="260" alt="Movie I created with GPT-6.3-Astra by using C++"></a><br>
-<sub>「Movie I created with GPT-6.3-Astra by using C++」</sub><br>
-<sub><b>怎么做的</b>: 用 C++ · 作者自述：用 C++ 做的</sub><br>
-<sub><a href="https://x.com/petergostev">@petergostev</a> · 9.3 万播放 · 475 赞 · 12-12</sub><br>
-<sub><a href="https://x.com/petergostev/status/2131473225012134377">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131470008664440832/vid/avc1/2076x1080/1ql_0-63JfGM4ril.mp4">▶ 看视频 (MP4)</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/j4kcdq/status/2131519395314925694"><img src="https://pbs.twimg.com/amplify_video_thumb/2131507674412142592/img/e0kC2RFbm10HNOJD.jpg" width="260" alt="GPT-6.3 Astra制作 水墨中国龙，纯代码，无其他 效果已经不需要我来形容了"></a><br>
-<sub>「GPT-6.3 Astra制作 水墨中国龙，纯代码，无其他 效果已经不需要我来形容了」</sub><br>
-<sub><a href="https://x.com/j4kcdq">@j4kcdq</a> · 14.2 万播放 · 1,229 赞 · 12-12</sub><br>
-<sub><a href="https://x.com/j4kcdq/status/2131519395314925694">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131507674412142592/vid/avc1/3840x2160/8rWhIiCa-Aes4IwA.mp4">▶ 看视频 (MP4)</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/j4kcdq/status/2131504229978435618"><img src="https://pbs.twimg.com/amplify_video_thumb/2131501157050929152/img/BwkjcWXWPoHW_nOo.jpg" width="260" alt="这是GPT-6.3 Astra制作的 除了震撼，还是震撼 无提示词，纯代码 他自己从0-1完成，只用了1轮 可以算是AGI了吗？"></a><br>
-<sub>「这是GPT-6.3 Astra制作的 除了震撼，还是震撼 无提示词，纯代码 他自己从0-1完成，只用了1轮 可以算是AGI了吗？」</sub><br>
-<sub><b>怎么做的</b>: 作者自述：只用了 1 轮</sub><br>
-<sub><a href="https://x.com/j4kcdq">@j4kcdq</a> · 8,289 播放 · 71 赞 · 12-12</sub><br>
-<sub><a href="https://x.com/j4kcdq/status/2131504229978435618">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131501157050929152/vid/avc1/3840x1920/BrVzNJ50p5oskb_D.mp4">▶ 看视频 (MP4)</a></sub>
+<a href="https://x.com/Stefan_3D_AI/status/2132073866931712415"><img src="https://pbs.twimg.com/amplify_video_thumb/2132073420552851457/img/TGnqq7Ue6JL5B71b.jpg" width="260" alt="把一张照片变成植物模型的 Unity 插件"></a><br>
+<b><a href="https://x.com/Stefan_3D_AI/status/2132073866931712415">把一张照片变成植物模型的 Unity 插件</a></b><br>
+<sub>Astra 在 Hermes Agent 里做的 Unity 插件，一张照片生成可用于游戏的植物，用到 Nano Banana 3 和 Meshy，作者说每朵花约 0.15 美元。</sub><br>
+<sub><b>怎么做的</b>: 用 Hermes Agent、Unity、Comfy Router、Nano Banana 3、Meshy · 作者自述：Astra 经 Hermes 写插件；图片贴图用 Nano Banana 3；每朵花约 $0.15</sub><br>
+<sub><a href="https://x.com/Stefan_3D_AI">@Stefan_3D_AI</a> · 7,875 播放 · 205 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/Stefan_3D_AI/status/2132073866931712415">原帖</a> · <a href="https://video.twimg.com/amplify_video/2132073420552851457/vid/avc1/1920x1080/FuAO3t44kyMQtZYU.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://x.com/Leapofcode/status/2132090979251589552"><img src="https://pbs.twimg.com/amplify_video_thumb/2132090849916014592/img/JoFaZdUNYjgLiL_c.jpg" width="260" alt="“Why aren’t vibe coders building operating systems, compilers, and databases?”…"></a><br>
-<sub>「“Why aren’t vibe coders building operating systems, compilers, and databases?” I just cooked an entire OS in 10 minutes with GPT-6.3 Astra. 💀 Minimum system…」</sub><br>
+<a href="https://x.com/0interestrates/status/2131960796792099179"><img src="https://pbs.twimg.com/amplify_video_thumb/2131954761750757376/img/TlE1isZEw6fNhaP7.jpg" width="260" alt="手写权重的桌面宠物猫"></a><br>
+<b><a href="https://x.com/0interestrates/status/2131960796792099179">手写权重的桌面宠物猫</a></b><br>
+<sub>一段 48 秒的演示：桌面宠物猫 Miso，它的 10,426 个参数的神经网络，权重由 Astra 手写。</sub><br>
+<sub><b>怎么做的</b>: 作者自述：权重由 Astra 手写；10426 个参数的神经网络</sub><br>
+<sub><a href="https://x.com/0interestrates">@0interestrates</a> · 5,063 播放 · 130 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/0interestrates/status/2131960796792099179">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131954761750757376/vid/avc1/1112x720/Eig6_J9F3TLUMKWn.mp4">▶ 看视频 (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/swaglord__420/status/2131934513991495809"><img src="https://pbs.twimg.com/amplify_video_thumb/2131934114488229888/img/VjtUrc7xJGYN9oXU.jpg" width="260" alt="吉他谱转写中的决策模型"></a><br>
+<b><a href="https://x.com/swaglord__420/status/2131934513991495809">吉他谱转写中的决策模型</a></b><br>
+<sub><code>💻 代码</code> <code>▶ 在线演示</code></sub><br>
+<sub>作者把一个开源工具的决策模型换成 Astra，工具用 GAPS 和 Basic Pitch，匹配了 76 个弦位品位中的 74 个；附代码和演示。</sub><br>
+<sub><b>怎么做的</b>: 用 GAPS、Basic Pitch · 对比 Gemini · 作者自述：Astra 作决策模型；对上 74/76 个弦品位；完全开源</sub><br>
+<sub><a href="https://x.com/swaglord__420">@swaglord__420</a> · 5,316 播放 · 80 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/swaglord__420/status/2131934513991495809">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131934114488229888/vid/avc1/1080x1350/W48yNB5oOWk-D1xU.mp4">▶ 看视频 (MP4)</a> · <a href="https://github.com/robinnnnn/yt-guitar-tabs">代码</a> · <a href="https://youtubetoguitartabs.com">演示</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/nickbaumann_/status/2131796222448894131"><img src="https://pbs.twimg.com/amplify_video_thumb/2131482463734030336/img/TQ9K33Ak_Jmnky9W.jpg" width="260" alt="从零训练 3 对 3 足球模型"></a><br>
+<b><a href="https://x.com/nickbaumann_/status/2131796222448894131">从零训练 3 对 3 足球模型</a></b><br>
+<sub>模型先做了个足球游戏，再用 18000 场比赛训练下一球预测器；作者说每轮有 24 个模型版本打同样的 12 场比赛。</sub><br>
+<sub><b>怎么做的</b>: 作者自述：每轮 24 个模型版本打同样 12 场；用 18,000 场比赛训练进球预测模型</sub><br>
+<sub><a href="https://x.com/nickbaumann_">@nickbaumann_</a> · 7,102 播放 · 60 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/nickbaumann_/status/2131796222448894131">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131482463734030336/vid/avc1/1600x900/_jXmFDf8cJy6BWAv.mp4">▶ 看视频 (MP4)</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/Leapofcode/status/2132090979251589552"><img src="https://pbs.twimg.com/amplify_video_thumb/2132090849916014592/img/JoFaZdUNYjgLiL_c.jpg" width="260" alt="10 分钟做出的小型操作系统"></a><br>
+<b><a href="https://x.com/Leapofcode/status/2132090979251589552">10 分钟做出的小型操作系统</a></b><br>
+<sub>一段 53 秒的操作系统演示；作者说用 10 分钟做成，以此回应“为什么没人用 AI 做操作系统”的质疑。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：10 分钟做完</sub><br>
 <sub><a href="https://x.com/Leapofcode">@Leapofcode</a> · 745 播放 · 34 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/Leapofcode/status/2132090979251589552">原帖</a> · <a href="https://video.twimg.com/amplify_video/2132090849916014592/vid/avc1/1080x1080/uoJwT0lW-IcvPl-J.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/shenfanlaogou/status/2131550071242281022"><img src="https://pbs.twimg.com/amplify_video_thumb/2131549926006091776/img/p3nd6-vaGaogLvZs.jpg" width="260" alt="提示词： 请使用纯代码制作一条15秒左右的竖屏实拍感商业短片，主题是《冰美式咖啡广告》 GPT 6.3 Astra：👇"></a><br>
-<sub>「提示词： 请使用纯代码制作一条15秒左右的竖屏实拍感商业短片，主题是《冰美式咖啡广告》 GPT 6.3 Astra：👇」</sub><br>
-<sub><b>怎么做的</b>: 提示词: <i>「请使用纯代码制作一条15秒左右的竖屏实拍感商业短片，主题是《冰美式咖啡广告》」</i></sub><br>
-<sub><a href="https://x.com/shenfanlaogou">@shenfanlaogou</a> · 1.2 万播放 · 101 赞 · 12-12</sub><br>
-<sub><a href="https://x.com/shenfanlaogou/status/2131550071242281022">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131549926006091776/vid/avc1/1080x1920/1O7-m2hNxAtCCgPZ.mp4">▶ 看视频 (MP4)</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/startvoyager/status/2131502380827164701"><img src="https://pbs.twimg.com/amplify_video_thumb/2131501669250928640/img/goTF3L-FF1Sv0vbn.jpg" width="260" alt="We gave GPT‐6.3 Astra the Voyager CLI and asked it to build four worlds in…"></a><br>
-<sub>「We gave GPT‐6.3 Astra the Voyager CLI and asked it to build four worlds in Blender. Voyager Cloud split 480 frames across 13 GPU jobs. All four shots were…」</sub><br>
-<sub><b>怎么做的</b>: 用 Voyager CLI、Blender、Voyager Cloud · 作者自述：在 Blender 里建了四个世界；480 帧拆成 13 个 GPU 任务；四段 1080p 用时 14分24秒</sub><br>
-<sub><a href="https://x.com/startvoyager">@startvoyager</a> · 8.6 万播放 · 80 赞 · 12-12</sub><br>
-<sub><a href="https://x.com/startvoyager/status/2131502380827164701">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131501669250928640/vid/avc1/1920x1080/PoSHNn3dW_yuxWEq.mp4">▶ 看视频 (MP4)</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://x.com/DDJCXX/status/2131667354585350494"><img src="https://pbs.twimg.com/amplify_video_thumb/2131667318233341952/img/yE9WJHUgXax0rAAR.jpg" width="260" alt="以前说 AI 做动画,大家想的都是抽卡式视频模型;GPT-6.3 Astra 刚发一天,X 上全在拿它写代码直接硬渲染短片。"></a><br>
-<sub>「以前说 AI 做动画,大家想的都是抽卡式视频模型;GPT-6.3 Astra 刚发一天,X 上全在拿它写代码直接硬渲染短片。 从质子一镜到底拉到整个数据中心、从零手写渲染器穿过黄昏森林、C++ 零实拍拍出 19 镜日本街景,甚至还有 64 KiB 汇编动效和 28 分钟代码版《逍遥游》。 按原帖热度从高到低整理了 10」</sub><br>
-<sub><i>@DDJCXX 转发分享的，作品是别人做的。</i></sub><br>
-<sub><a href="https://x.com/DDJCXX">@DDJCXX</a> · 3,615 播放 · 21 赞 · 12-12</sub><br>
-<sub><a href="https://x.com/DDJCXX/status/2131667354585350494">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131667318233341952/vid/avc1/1920x1080/4WQcPiYprQKx_fDw.mp4">▶ 看视频 (MP4)</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/shiqway92/status/2132120250367799752"><img src="https://pbs.twimg.com/amplify_video_thumb/2132037427950690304/img/mECu2MA68gmoWc68.jpg" width="260" alt="HOLY F*CK. I TURNED A RANDOM PHOTO FROM THE INTERNET INTO A WORKING 3D ASSEMBLY."></a><br>
-<sub>「HOLY F*CK. I TURNED A RANDOM PHOTO FROM THE INTERNET INTO A WORKING 3D ASSEMBLY. THEN I BUILT A SECOND PART TO SEE IF THEY WOULD FIT TOGETHER. this is what i…」</sub><br>
-<sub><b>怎么做的</b>: 作者自述：起点是一张旧轴承照片</sub><br>
-<sub><a href="https://x.com/shiqway92">@shiqway92</a> · 657 播放 · 31 赞 · 12-13</sub><br>
-<sub><a href="https://x.com/shiqway92/status/2132120250367799752">原帖</a> · <a href="https://video.twimg.com/amplify_video/2132037427950690304/vid/avc1/1920x1200/cuYsvWlXucyGcn5C.mp4">▶ 看视频 (MP4)</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/positronx_/status/2131650792449003776"><img src="https://pbs.twimg.com/amplify_video_thumb/2131649674352406528/img/voTlASjrI36biYAg.jpg" width="260" alt="made with 6.3 astra flight through the abandoned MZK assembly and fuelling…"></a><br>
-<sub>「made with 6.3 astra flight through the abandoned MZK assembly and fuelling hall in Kazakhstan. The camera crosses the steppe, passes under the thermal tiles…」</sub><br>
-<sub><b>怎么做的</b>: 用 Blender · 作者自述：全部在 Blender 渲染；花了 13 小时以上</sub><br>
-<sub><a href="https://x.com/positronx_">@positronx_</a> · 565 播放 · 24 赞 · 12-12</sub><br>
-<sub><a href="https://x.com/positronx_/status/2131650792449003776">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131649674352406528/vid/avc1/3840x2160/B5esAJadFKtrs30B.mp4">▶ 看视频 (MP4)</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://x.com/alexgetmancom/status/2132091584946561501"><img src="https://pbs.twimg.com/amplify_video_thumb/2132090574379335680/img/zXqnmoFYBL7ElS49.jpg" width="260" alt="GPT-6.3 Astra wrote this entire animation in ARM64 assembly, literally one…"></a><br>
-<sub>「GPT-6.3 Astra wrote this entire animation in ARM64 assembly, literally one step above raw machine code. 34,976 bytes. Including the music.」</sub><br>
+<a href="https://x.com/alexgetmancom/status/2132091584946561501"><img src="https://pbs.twimg.com/amplify_video_thumb/2132090574379335680/img/zXqnmoFYBL7ElS49.jpg" width="260" alt="用 ARM64 汇编写的动画"></a><br>
+<b><a href="https://x.com/alexgetmancom/status/2132091584946561501">用 ARM64 汇编写的动画</a></b><br>
+<sub>一段 32 秒的动画，作者说完全用 ARM64 汇编写成，含音乐共 34,976 字节。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：全部用 ARM64 汇编写成；含音乐共 34976 字节</sub><br>
 <sub><a href="https://x.com/alexgetmancom">@alexgetmancom</a> · 688 播放 · 24 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/alexgetmancom/status/2132091584946561501">原帖</a> · <a href="https://video.twimg.com/amplify_video/2132090574379335680/vid/avc1/1280x720/tb2rArwZSwYYpcQZ.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/itsfazley/status/2131763830749622473"><img src="https://pbs.twimg.com/amplify_video_thumb/2131719270107332608/img/18CNg0QchrZHgqd_.jpg" width="260" alt="Having way too much fun building this with GPT-6.3 Astra!"></a><br>
-<sub>「Having way too much fun building this with GPT-6.3 Astra! Built Doctor Doom in ~21 minutes, entirely procedural in Three.js. • 1,500+ individually generated…」</sub><br>
-<sub><b>怎么做的</b>: 用 Three.js · 作者自述：约 21 分钟完成；Three.js 纯程序化生成；没有导入 3D 模型</sub><br>
-<sub><a href="https://x.com/itsfazley">@itsfazley</a> · 375 播放 · 8 赞 · 12-12</sub><br>
-<sub><a href="https://x.com/itsfazley/status/2131763830749622473">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131719270107332608/vid/avc1/1250x830/1_e9o-MdbqYxBuHW.mp4">▶ 看视频 (MP4)</a></sub>
+<a href="https://x.com/morbianai/status/2132104118483157429"><img src="https://pbs.twimg.com/amplify_video_thumb/2132103902417895424/img/-ecy8Te7uHbyi3B8.jpg" width="260" alt="改写到 DirectX 9.0c 的渲染器"></a><br>
+<b><a href="https://x.com/morbianai/status/2132104118483157429">改写到 DirectX 9.0c 的渲染器</a></b><br>
+<sub>GPT-6.3 Astra 在 cmd.exe 里把一个渲染器改写到 DirectX 9.0c，20 秒演示。</sub><br>
+<sub><b>怎么做的</b>: 作者自述：渲染器改写为 DirectX 9.0c</sub><br>
+<sub><a href="https://x.com/morbianai">@morbianai</a> · 875 播放 · 16 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/morbianai/status/2132104118483157429">原帖</a> · <a href="https://video.twimg.com/amplify_video/2132103902417895424/vid/avc1/1440x1080/Phz6SJmU9qo4RqXU.mp4">▶ 看视频 (MP4)</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/alexmichael/status/2131469768821502278"><img src="https://pbs.twimg.com/amplify_video_thumb/2131469736131141632/img/5cNmJIGTAeGseHWP.jpg" width="260" alt="电路板布局与布线"></a><br>
+<b><a href="https://x.com/alexmichael/status/2131469768821502278">电路板布局与布线</a></b><br>
+<sub>一段 12 秒视频，GPT-6.3 Astra 在电路板上摆放元件并布线，这是硬件设计里很耗时的环节。</sub><br>
+<sub><a href="https://x.com/alexmichael">@alexmichael</a> · 1,994 播放 · 32 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/alexmichael/status/2131469768821502278">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131469736131141632/vid/avc1/1920x1080/aX1EoKIRhzxhRxWg.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/rameadows/status/2131555190398660619"><img src="https://pbs.twimg.com/amplify_video_thumb/2131554121492914176/img/P-HYLGFcZrZGmYsD.jpg" width="260" alt="I've been enjoying GPT 6.3 so far in my testing!"></a><br>
-<sub>「I've been enjoying GPT 6.3 so far in my testing! I tasked 6.3 Astra with making a simple, fun enclosure and test pattern set for a new display + driver board…」</sub><br>
+<a href="https://x.com/Rufuszone/status/2131537833487643107"><img src="https://pbs.twimg.com/amplify_video_thumb/2131537729569628160/img/cHkpA9aDUEJRrbo1.jpg" width="260" alt="有限元分析测试"></a><br>
+<b><a href="https://x.com/Rufuszone/status/2131537833487643107">有限元分析测试</a></b><br>
+<sub>一段 34 秒的有限元分析测试；作者说模型按前处理、网格划分、求解、后处理的流程进行。</sub><br>
+<sub><b>怎么做的</b>: 作者自述：按 FEA 前处理、网格求解、后处理</sub><br>
+<sub><a href="https://x.com/Rufuszone">@Rufuszone</a> · 1.7 万播放 · 5 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/Rufuszone/status/2131537833487643107">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131537729569628160/vid/avc1/1920x1080/_qPEvKg3PTq70dLj.mp4">▶ 看视频 (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/rameadows/status/2131555190398660619"><img src="https://pbs.twimg.com/amplify_video_thumb/2131554121492914176/img/P-HYLGFcZrZGmYsD.jpg" width="260" alt="查找、设计并 3D 打印的零件"></a><br>
+<b><a href="https://x.com/rameadows/status/2131555190398660619">查找、设计并 3D 打印的零件</a></b><br>
+<sub>作者说约 1.5 小时的模型工作加 15 分钟指导做出了打印件；模型从作者邮件里查零件，在 Bambu Lab P2S 上约 2 小时打完。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：模型干约1.5小时，人指导15分钟；从邮件里查到具体元件；拓竹 P2S 打印约2小时</sub><br>
 <sub><a href="https://x.com/rameadows">@rameadows</a> · 1,891 播放 · 41 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/rameadows/status/2131555190398660619">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131554121492914176/vid/avc1/1600x1600/hEVOwoyjNtS_-JRK.mp4">▶ 看视频 (MP4)</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/AYUSHKUMAR82274/status/2131506682895487116"><img src="https://pbs.twimg.com/amplify_video_thumb/2131506357757157376/img/fKKRwnhDiyRnW2fr.jpg" width="260" alt="机械到电气的 CAD 交接"></a><br>
+<b><a href="https://x.com/AYUSHKUMAR82274/status/2131506682895487116">机械到电气的 CAD 交接</a></b><br>
+<sub>一段 25 秒的视频，据帖子所述，模型自动完成机械到电气的 CAD 交接，并让柔性电路板布局与 3D 设计保持一致。</sub><br>
+<sub><a href="https://x.com/AYUSHKUMAR82274">@AYUSHKUMAR82274</a> · 758 播放 · 6 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/AYUSHKUMAR82274/status/2131506682895487116">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131506357757157376/vid/avc1/1920x1080/oVmtWqYhQmRSm2Mu.mp4">▶ 看视频 (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/AYUSHKUMAR82274/status/2131505523178791407"><img src="https://pbs.twimg.com/amplify_video_thumb/2131505330962268160/img/4jvK_QEIqmi0u9SS.jpg" width="260" alt="处理器与 LPDDR4 的八层 PCB 布局"></a><br>
+<b><a href="https://x.com/AYUSHKUMAR82274/status/2131505523178791407">处理器与 LPDDR4 的八层 PCB 布局</a></b><br>
+<sub>一段 12 秒的视频，模型为处理器和 LPDDR4 内存做八层 PCB 布局；帖子没有更多说明。</sub><br>
+<sub><a href="https://x.com/AYUSHKUMAR82274">@AYUSHKUMAR82274</a> · 939 播放 · 10 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/AYUSHKUMAR82274/status/2131505523178791407">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131505330962268160/vid/avc1/3840x2160/SAum4r7qF5B35Qrg.mp4">▶ 看视频 (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/arianitg99/status/2131526702979289298"><img src="https://pbs.twimg.com/amplify_video_thumb/2131524476298743809/img/AYe1403bUTtCwGsv.jpg" width="260" alt="结构工程应用"></a><br>
+<b><a href="https://x.com/arianitg99/status/2131526702979289298">结构工程应用</a></b><br>
+<sub>一段 63 秒的视频，把模型用于结构工程；帖子没有更多说明。</sub><br>
+<sub><a href="https://x.com/arianitg99">@arianitg99</a> · 348 播放 · 3 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/arianitg99/status/2131526702979289298">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131524476298743809/vid/avc1/1280x720/RZBF_MsPgAAdIPIM.mp4?tag=14">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
 </table>

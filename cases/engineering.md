@@ -3,15 +3,16 @@
 
 # ⚙️ Code engineering &amp; algorithms
 
-**15 projects**, sorted by engagement. [Make your own on Flowith →](https://flowith.io/blank?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=category-engineering) Code, Blender and every media model on one canvas.
+**18 projects**, sorted by engagement. [Make your own on Flowith →](https://flowith.io/blank?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=category-engineering) Code, Blender and every media model on one canvas.
 
-<sub>Numbers read from X between Dec 13, 16:49 UTC and Dec 13, 17:01 UTC</sub>
+<sub>Numbers read from X between Dec 13, 16:49 UTC and Dec 13, 17:02 UTC</sub>
 
 <table>
 <tr>
 <td width="33%" valign="top">
 <a href="https://x.com/0x00B1/status/2131492760255369600"><img src="https://pbs.twimg.com/amplify_video_thumb/2131492364266934272/img/-S3Tl_9X2rtIkWKh.jpg" width="260" alt="A 64 KiB demo in ARM assembly"></a><br>
 <b><a href="https://x.com/0x00B1/status/2131492760255369600">A 64 KiB demo in ARM assembly</a></b><br>
+<sub><code>📖 Recipe</code></sub><br>
 <sub>A demoscene-style audiovisual piece that fits in 64 KiB, written entirely in ARM assembly to run on an M5. The author says the model wrote it in one go.</sub><br>
 <sub><i>The author's X bio: “research @openai”.</i></sub><br>
 <sub><b>How it was made</b>: ARM assembly · author says: “The first model that writes better assembly than me”; Written in one go (“one-shot”)</sub><br>
@@ -19,109 +20,146 @@
 <sub><a href="https://x.com/0x00B1/status/2131492760255369600">Post</a> · <a href="https://video.twimg.com/amplify_video/2131492364266934272/vid/avc1/1280x720/tWWuEd9G7dle1fpm.mp4">▶ Watch (MP4)</a> · <a href="https://github.com/flowith-ai/awesome-gpt-6.3-astra/blob/main/skills/gpt-6-3-astra-cases/recipes/arm-assembly-64k-demo.md">📖 Recipe</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/petergostev/status/2131487507871322476"><img src="https://pbs.twimg.com/amplify_video_thumb/2131487348881809411/img/M7SSjOCf_Bk0um6c.jpg" width="260" alt="GPT-6.3-Astra - another go with Craig Federighi, this time in C++, 100% in code"></a><br>
-<sub>“GPT-6.3-Astra - another go with Craig Federighi, this time in C++, 100% in code”</sub><br>
+<a href="https://x.com/petergostev/status/2131487507871322476"><img src="https://pbs.twimg.com/amplify_video_thumb/2131487348881809411/img/M7SSjOCf_Bk0um6c.jpg" width="260" alt="Craig Federighi rendered in C++"></a><br>
+<b><a href="https://x.com/petergostev/status/2131487507871322476">Craig Federighi rendered in C++</a></b><br>
+<sub>An 18-second clip of Craig Federighi made 100% in C++ code; the author's second attempt at the same subject.</sub><br>
 <sub><b>How it was made</b>: C++ · author says: Made in C++, 100% in code</sub><br>
 <sub><a href="https://x.com/petergostev">@petergostev</a> · 541K views · 4.9K likes · Dec 11</sub><br>
 <sub><a href="https://x.com/petergostev/status/2131487507871322476">Post</a> · <a href="https://video.twimg.com/amplify_video/2131487348881809411/vid/avc1/1920x2400/OR9oxrlgjmbt3ssF.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/goodside/status/2132004419512549836"><img src="https://pbs.twimg.com/amplify_video_thumb/2132003113934499840/img/CJf0Jx0ol3WUkwiV.jpg" width="260" alt="6.3 Astra can directly write machine code."></a><br>
-<sub>“6.3 Astra can directly write machine code. This entire one-minute demo is a 16 KiB x86-64 Linux executable, written byte by byte, without an assembler or…”</sub><br>
+<a href="https://x.com/Kellyv_ai/status/2131740127005483303"><img src="https://pbs.twimg.com/amplify_video_thumb/2131739181332512768/img/1fO1mldOON2hz9M4.jpg" width="260" alt="A dense multilayer PCB with BGA, designed in about a day"></a><br>
+<b><a href="https://x.com/Kellyv_ai/status/2131740127005483303">A dense multilayer PCB with BGA, designed in about a day</a></b><br>
+<sub>A PCB with BGA parts and multiple layers: 564 footprints, 9,627 trace segments, 1,450 vias. The author says it took almost a day versus a month with GPT-5.6.</sub><br>
+<sub><b>How it was made</b>: author says: Took almost one day with GPT-6.3; 564 footprints, 9,627 trace segments, 1,450 vias</sub><br>
+<sub><a href="https://x.com/Kellyv_ai">@Kellyv_ai</a> · 143K views · 2.3K likes · Dec 12</sub><br>
+<sub><a href="https://x.com/Kellyv_ai/status/2131740127005483303">Post</a> · <a href="https://video.twimg.com/amplify_video/2131739181332512768/vid/avc1/1920x1080/c_Ei5ydjWqLjEPi2.mp4">▶ Watch (MP4)</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/morbianai/status/2131815692152316118"><img src="https://pbs.twimg.com/amplify_video_thumb/2131815458059792384/img/RPehQ19vyRbo35Nb.jpg" width="260" alt="A renderer rewritten for DirectX 9.0c from cmd.exe"></a><br>
+<b><a href="https://x.com/morbianai/status/2131815692152316118">A renderer rewritten for DirectX 9.0c from cmd.exe</a></b><br>
+<sub>A 20-second demo of a renderer rewritten for DirectX 9.0c, which the author says the model did straight from cmd.exe.</sub><br>
+<sub><a href="https://x.com/morbianai">@morbianai</a> · 97.9K views · 1.6K likes · Dec 12</sub><br>
+<sub><a href="https://x.com/morbianai/status/2131815692152316118">Post</a> · <a href="https://video.twimg.com/amplify_video/2131815458059792384/vid/avc1/1440x1080/i7qIEYh8_gTlVqqr.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/goodside/status/2132004419512549836"><img src="https://pbs.twimg.com/amplify_video_thumb/2132003113934499840/img/CJf0Jx0ol3WUkwiV.jpg" width="260" alt="A 16 KiB executable written byte by byte"></a><br>
+<b><a href="https://x.com/goodside/status/2132004419512549836">A 16 KiB executable written byte by byte</a></b><br>
+<sub>A 60-second demo of the model writing machine code directly; the author says the 16 KiB executable was written byte by byte with no compiler.</sub><br>
 <sub><b>How it was made</b>: author says: 16 KiB executable written byte by byte, no compiler</sub><br>
 <sub><a href="https://x.com/goodside">@goodside</a> · 116K views · 1.5K likes · Dec 13</sub><br>
 <sub><a href="https://x.com/goodside/status/2132004419512549836">Post</a> · <a href="https://video.twimg.com/amplify_video/2132003113934499840/vid/avc1/1280x720/cFuocDs2i0LmZjVv.mp4">▶ Watch (MP4)</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
-<a href="https://x.com/petergostev/status/2131473225012134377"><img src="https://pbs.twimg.com/amplify_video_thumb/2131470008664440832/img/KIiWERwFq8tVr01m.jpg" width="260" alt="Movie I created with GPT-6.3-Astra by using C++"></a><br>
-<sub>“Movie I created with GPT-6.3-Astra by using C++”</sub><br>
-<sub><b>How it was made</b>: C++ · author says: Made with C++</sub><br>
-<sub><a href="https://x.com/petergostev">@petergostev</a> · 93.4K views · 475 likes · Dec 11</sub><br>
-<sub><a href="https://x.com/petergostev/status/2131473225012134377">Post</a> · <a href="https://video.twimg.com/amplify_video/2131470008664440832/vid/avc1/2076x1080/1ql_0-63JfGM4ril.mp4">▶ Watch (MP4)</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/j4kcdq/status/2131519395314925694"><img src="https://pbs.twimg.com/amplify_video_thumb/2131507674412142592/img/e0kC2RFbm10HNOJD.jpg" width="260" alt="GPT-6.3 Astra制作 水墨中国龙，纯代码，无其他 效果已经不需要我来形容了"></a><br>
-<sub>“GPT-6.3 Astra制作 水墨中国龙，纯代码，无其他 效果已经不需要我来形容了”</sub><br>
-<sub><a href="https://x.com/j4kcdq">@j4kcdq</a> · 142K views · 1.2K likes · Dec 11</sub><br>
-<sub><a href="https://x.com/j4kcdq/status/2131519395314925694">Post</a> · <a href="https://video.twimg.com/amplify_video/2131507674412142592/vid/avc1/3840x2160/8rWhIiCa-Aes4IwA.mp4">▶ Watch (MP4)</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/j4kcdq/status/2131504229978435618"><img src="https://pbs.twimg.com/amplify_video_thumb/2131501157050929152/img/BwkjcWXWPoHW_nOo.jpg" width="260" alt="这是GPT-6.3 Astra制作的 除了震撼，还是震撼 无提示词，纯代码 他自己从0-1完成，只用了1轮 可以算是AGI了吗？"></a><br>
-<sub>“这是GPT-6.3 Astra制作的 除了震撼，还是震撼 无提示词，纯代码 他自己从0-1完成，只用了1轮 可以算是AGI了吗？”</sub><br>
-<sub><b>How it was made</b>: author says: One round only</sub><br>
-<sub><a href="https://x.com/j4kcdq">@j4kcdq</a> · 8.3K views · 71 likes · Dec 11</sub><br>
-<sub><a href="https://x.com/j4kcdq/status/2131504229978435618">Post</a> · <a href="https://video.twimg.com/amplify_video/2131501157050929152/vid/avc1/3840x1920/BrVzNJ50p5oskb_D.mp4">▶ Watch (MP4)</a></sub>
+<a href="https://x.com/Stefan_3D_AI/status/2132073866931712415"><img src="https://pbs.twimg.com/amplify_video_thumb/2132073420552851457/img/TGnqq7Ue6JL5B71b.jpg" width="260" alt="A Unity plugin turning one photo into foliage"></a><br>
+<b><a href="https://x.com/Stefan_3D_AI/status/2132073866931712415">A Unity plugin turning one photo into foliage</a></b><br>
+<sub>A Unity plugin built by Astra in Hermes Agent that makes game-ready foliage from one photo, using Nano Banana 3 images and Meshy; about $0.15 per flower.</sub><br>
+<sub><b>How it was made</b>: Hermes Agent, Unity, Comfy Router, Nano Banana 3, Meshy · author says: Astra in Hermes Agent built the plugin; Plant images and textures from Nano Banana 3; About $0.15 per flower</sub><br>
+<sub><a href="https://x.com/Stefan_3D_AI">@Stefan_3D_AI</a> · 7.9K views · 205 likes · Dec 13</sub><br>
+<sub><a href="https://x.com/Stefan_3D_AI/status/2132073866931712415">Post</a> · <a href="https://video.twimg.com/amplify_video/2132073420552851457/vid/avc1/1920x1080/FuAO3t44kyMQtZYU.mp4">▶ Watch (MP4)</a></sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://x.com/Leapofcode/status/2132090979251589552"><img src="https://pbs.twimg.com/amplify_video_thumb/2132090849916014592/img/JoFaZdUNYjgLiL_c.jpg" width="260" alt="“Why aren’t vibe coders building operating systems, compilers, and databases?”…"></a><br>
-<sub>““Why aren’t vibe coders building operating systems, compilers, and databases?” I just cooked an entire OS in 10 minutes with GPT-6.3 Astra. 💀 Minimum system…”</sub><br>
+<a href="https://x.com/0interestrates/status/2131960796792099179"><img src="https://pbs.twimg.com/amplify_video_thumb/2131954761750757376/img/TlE1isZEw6fNhaP7.jpg" width="260" alt="Hand-written weights for a desktop pet cat"></a><br>
+<b><a href="https://x.com/0interestrates/status/2131960796792099179">Hand-written weights for a desktop pet cat</a></b><br>
+<sub>A 48-second demo of Miso, a desktop pet cat whose 10,426-parameter neural net has weights Astra wrote by hand.</sub><br>
+<sub><b>How it was made</b>: author says: Astra hand-wrote the weights; Neural net with 10,426 parameters</sub><br>
+<sub><a href="https://x.com/0interestrates">@0interestrates</a> · 5.1K views · 130 likes · Dec 13</sub><br>
+<sub><a href="https://x.com/0interestrates/status/2131960796792099179">Post</a> · <a href="https://video.twimg.com/amplify_video/2131954761750757376/vid/avc1/1112x720/Eig6_J9F3TLUMKWn.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/swaglord__420/status/2131934513991495809"><img src="https://pbs.twimg.com/amplify_video_thumb/2131934114488229888/img/VjtUrc7xJGYN9oXU.jpg" width="260" alt="A decision model for guitar tab transcription"></a><br>
+<b><a href="https://x.com/swaglord__420/status/2131934513991495809">A decision model for guitar tab transcription</a></b><br>
+<sub><code>💻 Code</code> <code>▶ Live demo</code></sub><br>
+<sub>The author switched the decision model to Astra in an open-source tool using GAPS and Basic Pitch, which matched 74 of 76 string and fret positions; code and demo linked.</sub><br>
+<sub><b>How it was made</b>: GAPS, Basic Pitch · vs Gemini · author says: Astra is the decision model; Matched 74 of 76 string/fret positions; Fully open source</sub><br>
+<sub><a href="https://x.com/swaglord__420">@swaglord__420</a> · 5.3K views · 80 likes · Dec 13</sub><br>
+<sub><a href="https://x.com/swaglord__420/status/2131934513991495809">Post</a> · <a href="https://video.twimg.com/amplify_video/2131934114488229888/vid/avc1/1080x1350/W48yNB5oOWk-D1xU.mp4">▶ Watch (MP4)</a> · <a href="https://github.com/robinnnnn/yt-guitar-tabs">Code</a> · <a href="https://youtubetoguitartabs.com">Demo</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/nickbaumann_/status/2131796222448894131"><img src="https://pbs.twimg.com/amplify_video_thumb/2131482463734030336/img/TQ9K33Ak_Jmnky9W.jpg" width="260" alt="Training a 3v3 soccer player model from scratch"></a><br>
+<b><a href="https://x.com/nickbaumann_/status/2131796222448894131">Training a 3v3 soccer player model from scratch</a></b><br>
+<sub>The model built a soccer game, then trained a next-goal predictor on 18,000 games; each round 24 model versions played the same 12 games, per the author.</sub><br>
+<sub><b>How it was made</b>: author says: Each round, 24 model versions played the same 12 games; Trained a next-goal predictor on 18,000 games</sub><br>
+<sub><a href="https://x.com/nickbaumann_">@nickbaumann_</a> · 7.1K views · 60 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/nickbaumann_/status/2131796222448894131">Post</a> · <a href="https://video.twimg.com/amplify_video/2131482463734030336/vid/avc1/1600x900/_jXmFDf8cJy6BWAv.mp4">▶ Watch (MP4)</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/Leapofcode/status/2132090979251589552"><img src="https://pbs.twimg.com/amplify_video_thumb/2132090849916014592/img/JoFaZdUNYjgLiL_c.jpg" width="260" alt="A small operating system built in 10 minutes"></a><br>
+<b><a href="https://x.com/Leapofcode/status/2132090979251589552">A small operating system built in 10 minutes</a></b><br>
+<sub>A 53-second demo of an operating system that the author says was built in 10 minutes, answering the question of why nobody builds OSes with AI.</sub><br>
 <sub><b>How it was made</b>: author says: Built in 10 minutes</sub><br>
 <sub><a href="https://x.com/Leapofcode">@Leapofcode</a> · 745 views · 34 likes · Dec 13</sub><br>
 <sub><a href="https://x.com/Leapofcode/status/2132090979251589552">Post</a> · <a href="https://video.twimg.com/amplify_video/2132090849916014592/vid/avc1/1080x1080/uoJwT0lW-IcvPl-J.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/shenfanlaogou/status/2131550071242281022"><img src="https://pbs.twimg.com/amplify_video_thumb/2131549926006091776/img/p3nd6-vaGaogLvZs.jpg" width="260" alt="提示词： 请使用纯代码制作一条15秒左右的竖屏实拍感商业短片，主题是《冰美式咖啡广告》 GPT 6.3 Astra：👇"></a><br>
-<sub>“提示词： 请使用纯代码制作一条15秒左右的竖屏实拍感商业短片，主题是《冰美式咖啡广告》 GPT 6.3 Astra：👇”</sub><br>
-<sub><b>How it was made</b>: prompt: <i>“请使用纯代码制作一条15秒左右的竖屏实拍感商业短片，主题是《冰美式咖啡广告》”</i></sub><br>
-<sub><a href="https://x.com/shenfanlaogou">@shenfanlaogou</a> · 11.9K views · 101 likes · Dec 12</sub><br>
-<sub><a href="https://x.com/shenfanlaogou/status/2131550071242281022">Post</a> · <a href="https://video.twimg.com/amplify_video/2131549926006091776/vid/avc1/1080x1920/1O7-m2hNxAtCCgPZ.mp4">▶ Watch (MP4)</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/startvoyager/status/2131502380827164701"><img src="https://pbs.twimg.com/amplify_video_thumb/2131501669250928640/img/goTF3L-FF1Sv0vbn.jpg" width="260" alt="We gave GPT‐6.3 Astra the Voyager CLI and asked it to build four worlds in…"></a><br>
-<sub>“We gave GPT‐6.3 Astra the Voyager CLI and asked it to build four worlds in Blender. Voyager Cloud split 480 frames across 13 GPU jobs. All four shots were…”</sub><br>
-<sub><b>How it was made</b>: Voyager CLI, Blender, Voyager Cloud · author says: Built four worlds in Blender via the Voyager CLI; Voyager Cloud rendered 480 frames across 13 GPU jobs; Four 1080p shots returned in 14m 24s</sub><br>
-<sub><a href="https://x.com/startvoyager">@startvoyager</a> · 86K views · 80 likes · Dec 11</sub><br>
-<sub><a href="https://x.com/startvoyager/status/2131502380827164701">Post</a> · <a href="https://video.twimg.com/amplify_video/2131501669250928640/vid/avc1/1920x1080/PoSHNn3dW_yuxWEq.mp4">▶ Watch (MP4)</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://x.com/DDJCXX/status/2131667354585350494"><img src="https://pbs.twimg.com/amplify_video_thumb/2131667318233341952/img/yE9WJHUgXax0rAAR.jpg" width="260" alt="以前说 AI 做动画,大家想的都是抽卡式视频模型;GPT-6.3 Astra 刚发一天,X 上全在拿它写代码直接硬渲染短片。"></a><br>
-<sub>“以前说 AI 做动画,大家想的都是抽卡式视频模型;GPT-6.3 Astra 刚发一天,X 上全在拿它写代码直接硬渲染短片。 从质子一镜到底拉到整个数据中心、从零手写渲染器穿过黄昏森林、C++ 零实拍拍出 19 镜日本街景,甚至还有 64 KiB 汇编动效和 28 分钟代码版《逍遥游》。 按原帖热度从高到低整理了 10”</sub><br>
-<sub><i>Shared by @DDJCXX; someone else made it.</i></sub><br>
-<sub><a href="https://x.com/DDJCXX">@DDJCXX</a> · 3.6K views · 21 likes · Dec 12</sub><br>
-<sub><a href="https://x.com/DDJCXX/status/2131667354585350494">Post</a> · <a href="https://video.twimg.com/amplify_video/2131667318233341952/vid/avc1/1920x1080/4WQcPiYprQKx_fDw.mp4">▶ Watch (MP4)</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/shiqway92/status/2132120250367799752"><img src="https://pbs.twimg.com/amplify_video_thumb/2132037427950690304/img/mECu2MA68gmoWc68.jpg" width="260" alt="HOLY F*CK. I TURNED A RANDOM PHOTO FROM THE INTERNET INTO A WORKING 3D ASSEMBLY."></a><br>
-<sub>“HOLY F*CK. I TURNED A RANDOM PHOTO FROM THE INTERNET INTO A WORKING 3D ASSEMBLY. THEN I BUILT A SECOND PART TO SEE IF THEY WOULD FIT TOGETHER. this is what i…”</sub><br>
-<sub><b>How it was made</b>: author says: Started from one photo of an old bearing</sub><br>
-<sub><a href="https://x.com/shiqway92">@shiqway92</a> · 657 views · 31 likes · Dec 13</sub><br>
-<sub><a href="https://x.com/shiqway92/status/2132120250367799752">Post</a> · <a href="https://video.twimg.com/amplify_video/2132037427950690304/vid/avc1/1920x1200/cuYsvWlXucyGcn5C.mp4">▶ Watch (MP4)</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/positronx_/status/2131650792449003776"><img src="https://pbs.twimg.com/amplify_video_thumb/2131649674352406528/img/voTlASjrI36biYAg.jpg" width="260" alt="made with 6.3 astra flight through the abandoned MZK assembly and fuelling…"></a><br>
-<sub>“made with 6.3 astra flight through the abandoned MZK assembly and fuelling hall in Kazakhstan. The camera crosses the steppe, passes under the thermal tiles…”</sub><br>
-<sub><b>How it was made</b>: Blender · author says: Everything rendered in Blender; Took more than 13 hours</sub><br>
-<sub><a href="https://x.com/positronx_">@positronx_</a> · 565 views · 24 likes · Dec 12</sub><br>
-<sub><a href="https://x.com/positronx_/status/2131650792449003776">Post</a> · <a href="https://video.twimg.com/amplify_video/2131649674352406528/vid/avc1/3840x2160/B5esAJadFKtrs30B.mp4">▶ Watch (MP4)</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://x.com/alexgetmancom/status/2132091584946561501"><img src="https://pbs.twimg.com/amplify_video_thumb/2132090574379335680/img/zXqnmoFYBL7ElS49.jpg" width="260" alt="GPT-6.3 Astra wrote this entire animation in ARM64 assembly, literally one…"></a><br>
-<sub>“GPT-6.3 Astra wrote this entire animation in ARM64 assembly, literally one step above raw machine code. 34,976 bytes. Including the music.”</sub><br>
+<a href="https://x.com/alexgetmancom/status/2132091584946561501"><img src="https://pbs.twimg.com/amplify_video_thumb/2132090574379335680/img/zXqnmoFYBL7ElS49.jpg" width="260" alt="An animation written in ARM64 assembly"></a><br>
+<b><a href="https://x.com/alexgetmancom/status/2132091584946561501">An animation written in ARM64 assembly</a></b><br>
+<sub>A 32-second animation the author says was written entirely in ARM64 assembly, 34,976 bytes including the music.</sub><br>
 <sub><b>How it was made</b>: author says: Written entirely in ARM64 assembly; 34,976 bytes including music</sub><br>
 <sub><a href="https://x.com/alexgetmancom">@alexgetmancom</a> · 688 views · 24 likes · Dec 13</sub><br>
 <sub><a href="https://x.com/alexgetmancom/status/2132091584946561501">Post</a> · <a href="https://video.twimg.com/amplify_video/2132090574379335680/vid/avc1/1280x720/tb2rArwZSwYYpcQZ.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/itsfazley/status/2131763830749622473"><img src="https://pbs.twimg.com/amplify_video_thumb/2131719270107332608/img/18CNg0QchrZHgqd_.jpg" width="260" alt="Having way too much fun building this with GPT-6.3 Astra!"></a><br>
-<sub>“Having way too much fun building this with GPT-6.3 Astra! Built Doctor Doom in ~21 minutes, entirely procedural in Three.js. • 1,500+ individually generated…”</sub><br>
-<sub><b>How it was made</b>: Three.js · author says: Built in about 21 minutes; Fully procedural in Three.js; No imported 3D models</sub><br>
-<sub><a href="https://x.com/itsfazley">@itsfazley</a> · 375 views · 8 likes · Dec 12</sub><br>
-<sub><a href="https://x.com/itsfazley/status/2131763830749622473">Post</a> · <a href="https://video.twimg.com/amplify_video/2131719270107332608/vid/avc1/1250x830/1_e9o-MdbqYxBuHW.mp4">▶ Watch (MP4)</a></sub>
+<a href="https://x.com/morbianai/status/2132104118483157429"><img src="https://pbs.twimg.com/amplify_video_thumb/2132103902417895424/img/-ecy8Te7uHbyi3B8.jpg" width="260" alt="A renderer rewritten for DirectX 9.0c"></a><br>
+<b><a href="https://x.com/morbianai/status/2132104118483157429">A renderer rewritten for DirectX 9.0c</a></b><br>
+<sub>A 20-second clip of a renderer that GPT-6.3 Astra rewrote for DirectX 9.0c, working from cmd.exe.</sub><br>
+<sub><b>How it was made</b>: author says: Renderer rewritten for DirectX 9.0c</sub><br>
+<sub><a href="https://x.com/morbianai">@morbianai</a> · 875 views · 16 likes · Dec 13</sub><br>
+<sub><a href="https://x.com/morbianai/status/2132104118483157429">Post</a> · <a href="https://video.twimg.com/amplify_video/2132103902417895424/vid/avc1/1440x1080/Phz6SJmU9qo4RqXU.mp4">▶ Watch (MP4)</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/alexmichael/status/2131469768821502278"><img src="https://pbs.twimg.com/amplify_video_thumb/2131469736131141632/img/5cNmJIGTAeGseHWP.jpg" width="260" alt="Circuit board layout and routing"></a><br>
+<b><a href="https://x.com/alexmichael/status/2131469768821502278">Circuit board layout and routing</a></b><br>
+<sub>A 12-second clip of GPT-6.3 Astra placing parts and routing traces on a circuit board, one of the slowest jobs in hardware design.</sub><br>
+<sub><a href="https://x.com/alexmichael">@alexmichael</a> · 2K views · 32 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/alexmichael/status/2131469768821502278">Post</a> · <a href="https://video.twimg.com/amplify_video/2131469736131141632/vid/avc1/1920x1080/aX1EoKIRhzxhRxWg.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/rameadows/status/2131555190398660619"><img src="https://pbs.twimg.com/amplify_video_thumb/2131554121492914176/img/P-HYLGFcZrZGmYsD.jpg" width="260" alt="I've been enjoying GPT 6.3 so far in my testing!"></a><br>
-<sub>“I've been enjoying GPT 6.3 so far in my testing! I tasked 6.3 Astra with making a simple, fun enclosure and test pattern set for a new display + driver board…”</sub><br>
+<a href="https://x.com/Rufuszone/status/2131537833487643107"><img src="https://pbs.twimg.com/amplify_video_thumb/2131537729569628160/img/cHkpA9aDUEJRrbo1.jpg" width="260" alt="A finite element analysis test"></a><br>
+<b><a href="https://x.com/Rufuszone/status/2131537833487643107">A finite element analysis test</a></b><br>
+<sub>A 34-second test of the model on finite element analysis; the author says it followed the usual steps of pre-processing, meshing, solving and post-processing.</sub><br>
+<sub><b>How it was made</b>: author says: Followed FEA steps: pre-processing, meshing and solving, post-processing</sub><br>
+<sub><a href="https://x.com/Rufuszone">@Rufuszone</a> · 16.9K views · 5 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/Rufuszone/status/2131537833487643107">Post</a> · <a href="https://video.twimg.com/amplify_video/2131537729569628160/vid/avc1/1920x1080/_qPEvKg3PTq70dLj.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/rameadows/status/2131555190398660619"><img src="https://pbs.twimg.com/amplify_video_thumb/2131554121492914176/img/P-HYLGFcZrZGmYsD.jpg" width="260" alt="A part found, designed and 3D printed"></a><br>
+<b><a href="https://x.com/rameadows/status/2131555190398660619">A part found, designed and 3D printed</a></b><br>
+<sub>The author says about 1.5 hours of model work and 15 minutes of guidance produced a printed part; it looked up the parts from the author's email and printed in about 2 hours on a Bambu Lab P2S.</sub><br>
 <sub><b>How it was made</b>: author says: About 1.5 hours of model work, 15 minutes guidance; Looked up the parts from the author's email; Printed in about 2 hours on a Bambu Lab P2S</sub><br>
 <sub><a href="https://x.com/rameadows">@rameadows</a> · 1.9K views · 41 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/rameadows/status/2131555190398660619">Post</a> · <a href="https://video.twimg.com/amplify_video/2131554121492914176/vid/avc1/1600x1600/hEVOwoyjNtS_-JRK.mp4">▶ Watch (MP4)</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/AYUSHKUMAR82274/status/2131506682895487116"><img src="https://pbs.twimg.com/amplify_video_thumb/2131506357757157376/img/fKKRwnhDiyRnW2fr.jpg" width="260" alt="Mechanical-to-electrical CAD handoff"></a><br>
+<b><a href="https://x.com/AYUSHKUMAR82274/status/2131506682895487116">Mechanical-to-electrical CAD handoff</a></b><br>
+<sub>A 25-second clip of the model automating the handoff from mechanical to electrical CAD and keeping a flexible board layout tied to the 3D design, per the post.</sub><br>
+<sub><a href="https://x.com/AYUSHKUMAR82274">@AYUSHKUMAR82274</a> · 758 views · 6 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/AYUSHKUMAR82274/status/2131506682895487116">Post</a> · <a href="https://video.twimg.com/amplify_video/2131506357757157376/vid/avc1/1920x1080/oVmtWqYhQmRSm2Mu.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/AYUSHKUMAR82274/status/2131505523178791407"><img src="https://pbs.twimg.com/amplify_video_thumb/2131505330962268160/img/4jvK_QEIqmi0u9SS.jpg" width="260" alt="Eight-layer PCB layout for a processor and LPDDR4"></a><br>
+<b><a href="https://x.com/AYUSHKUMAR82274/status/2131505523178791407">Eight-layer PCB layout for a processor and LPDDR4</a></b><br>
+<sub>A 12-second clip of the model laying out an eight-layer PCB for a processor and LPDDR4 memory; the post gives no more detail.</sub><br>
+<sub><a href="https://x.com/AYUSHKUMAR82274">@AYUSHKUMAR82274</a> · 939 views · 10 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/AYUSHKUMAR82274/status/2131505523178791407">Post</a> · <a href="https://video.twimg.com/amplify_video/2131505330962268160/vid/avc1/3840x2160/SAum4r7qF5B35Qrg.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/arianitg99/status/2131526702979289298"><img src="https://pbs.twimg.com/amplify_video_thumb/2131524476298743809/img/AYe1403bUTtCwGsv.jpg" width="260" alt="Structural engineering with Astra"></a><br>
+<b><a href="https://x.com/arianitg99/status/2131526702979289298">Structural engineering with Astra</a></b><br>
+<sub>A 63-second clip applying the model to structural engineering; the post gives no more detail.</sub><br>
+<sub><a href="https://x.com/arianitg99">@arianitg99</a> · 348 views · 3 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/arianitg99/status/2131526702979289298">Post</a> · <a href="https://video.twimg.com/amplify_video/2131524476298743809/vid/avc1/1280x720/RZBF_MsPgAAdIPIM.mp4?tag=14">▶ Watch (MP4)</a></sub>
 </td>
 </tr>
 </table>

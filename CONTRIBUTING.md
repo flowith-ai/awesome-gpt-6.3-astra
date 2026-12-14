@@ -17,6 +17,7 @@ A project is listed when all of these hold. `scripts/lint.mjs` checks each one, 
 | 7 | Numbers are X's, with the time we read them. What the author says about their own work (hours, shots, prompts, "one shot") goes in `authorSays` and is shown as their claim. | `stats.at`, `authorSays` |
 | 8 | Context that matters is shown: when the author's X bio says they work at OpenAI, or they had the model before launch, the entry says so. | `note` |
 | 9 | Plain words in what we write. Say what it is; no slogans ("insane", "game-changer", 炸裂, 王炸 …). Quotes from authors are left as they wrote them. | `title`, `hook`, `what` |
+| 10 | Quotes stay short: `proof` is the sentence that says 6.3, and any quote of the post is at most 25 words. | `proof`, `title`, `what` |
 
 ### Flags
 
@@ -26,7 +27,7 @@ A post that misses rule 2 or 3 is listed only with a flag that says so, so an ex
 |---|---|
 | `pre-release` | Posted before the release time; the card says “Early access, posted before launch” |
 | `below-bar` | Under 200 views and under 10 likes |
-| `post-unavailable` | X no longer shows the post |
+| `post-unavailable` | X no longer shows the post. The work is not shown until the post is back |
 | `stats-unverified` | Numbers come from the list, not read from X |
 | `link-broken` | A code or demo link does not open |
 | `needs-review` | Set by hand: someone should look at it |
@@ -39,6 +40,17 @@ A card says how a work was made only with what the author said, in the post or t
 - `vs`: models the post compares against.
 - `authorSays`: the author's own claims about time, cost, number of prompts, settings, "one shot", each as `{en, zh}`.
 - `prompt`: a short quote of the prompt, at most 25 words, only when the author shared it.
+
+### Title and description
+
+`title` and `what` are ours: a plain title that says what the work is, and one sentence on what it is and what the author says about how it was made, in English and in Chinese. Such an entry carries `"wording": "ours"`. A post that was just imported has no `wording` yet: its title and description are a short quote of the post (at most 25 words), shown in quotes on the cards until someone rewrites them. Lint checks that our English has no CJK characters, our Chinese is Chinese, and neither uses slogans.
+
+### What you can start from, and stacks
+
+Both are computed, never typed in (`scripts/lib.mjs`):
+
+- **What you get** (`sharesOf`): our recipe, the author's code (a repository), a live demo, the author's prompt, or only the author's notes on how. Cards show the first four as badges; `cases/rebuild.md` lists every work that has one of them.
+- **Stacks** (`STACKS`): the tools a work names, grouped the way a builder looks for them (Three.js, Blender, WebGL and shaders, game engines, native code, Python, video made in code, HTML and SVG, AI media models, Codex). A stack with at least 10 works gets a page, `cases/stack-<id>.md`.
 
 ## Resources
 
@@ -59,14 +71,16 @@ Resources are things you use to make something with GPT‑6.3 Astra: what OpenAI
 
 `node scripts/build.mjs` writes every page from the data:
 
-- `README.md` (English, the default) and `README.zh-CN.md`: what is new this week, the 60 hottest as a three-column grid of covers, resources to start with, and the category table.
+- `README.md` (English, the default) and `README.zh-CN.md`: what is new this week, the 60 hottest as a three-column grid of covers, the works you can rebuild, the stacks, what the works tell us, resources to start with, and the category table. Flowith gets one line at the top and its full section at the bottom.
 - `cases/<category>.md` and `cases/<category>.zh-CN.md`: every project in that category, sorted the same way (`rank`, 1 = most engagement), 300 to a page; later pages are `cases/<category>-2.md` and so on.
 - `RESOURCES.md` and `RESOURCES.zh-CN.md`: every resource, by category.
+- `cases/rebuild.md` and `cases/stack-<id>.md` (and `.zh-CN.md`): compact tables, no covers. The stack pages put the works you can rebuild first.
+- `INSIGHTS.md` and `INSIGHTS.zh-CN.md`: what the works and their authors' own words say (how many were one prompt, build times, effort settings, stacks, where the views go), computed on every build.
 - `CHANGELOG.md`: from `changelog` in the data, newest first.
 
 Each card: the post's cover, linked to the post; how it was made, when the author said; the author and numbers; the post, the MP4, any code or demo link; and, only when Flowith has a matching work, **Make the same on Flowith** or **Make one like it on Flowith**.
 
-The numbers are refreshed every day by `ci/daily-refresh.yml` (it reads X and GitHub, re-checks links, rebuilds, and commits only if every check passes).
+The numbers are refreshed every day by `.github/workflows/daily-refresh.yml` (it reads X and GitHub, re-checks links, rebuilds, and commits only if every check passes).
 
 ## Suggest a project
 
@@ -144,14 +158,26 @@ Projects built on someone's likeness, broadcast footage or a franchise stay off 
 7. 数据用 X 的数，写明查的时间。作者自己说的数字（花了几小时、几个镜头、几句提示词、「一次做成」）放进 `authorSays`，页面上标「作者自述」。
 8. 作者的 X 简介写着在 OpenAI 工作，或者发布前就拿到了模型，条目里用 `note` 写明。
 9. 我们自己写的部分说人话，说清楚是什么，不写口号（炸裂、王炸、颠覆、insane……）。引用作者原话时保留原样。
+10. 引用都要短：`proof` 只留说 6.3 的那一句，引用帖子原文不超过 25 个词。
 
 ### 标记
 
-不满足第 2、3 条的条目必须带上对应标记，例外在数据里一眼能看到。`scripts/refresh.mjs` 自动打标记，原因写在 `flagNotes` 里；缺标记时 lint 会报错。标记有：`pre-release`（发在模型发布前，卡片上标「发布前的测试帖」）、`below-bar`（不到 200 播放也不到 10 赞）、`post-unavailable`（X 上看不到了）、`stats-unverified`（数字来自清单，没从 X 读到）、`link-broken`（代码或演示链接打不开）、`needs-review`（手动标：要人看一下）。
+不满足第 2、3 条的条目必须带上对应标记，例外在数据里一眼能看到。`scripts/refresh.mjs` 自动打标记，原因写在 `flagNotes` 里；缺标记时 lint 会报错。标记有：`pre-release`（发在模型发布前，卡片上标「发布前的测试帖」）、`below-bar`（不到 200 播放也不到 10 赞）、`post-unavailable`（X 上看不到了；帖子恢复之前不展示）、`stats-unverified`（数字来自清单，没从 X 读到）、`link-broken`（代码或演示链接打不开）、`needs-review`（手动标：要人看一下）。
 
 ### 怎么做的
 
 卡片上的「怎么做的」只写作者自己说过的（原帖或作者自己的回复），标成「作者自述」，不猜。字段：`tools`（帖子里点名的工具）、`vs`（对比的模型）、`authorSays`（作者自己说的用时、花费、几句提示词、设置、「一次做成」）、`prompt`（作者公开的提示词，只引不超过 25 个词的短句）。
+
+### 标题和简介
+
+`title` 和 `what` 是我们自己写的：标题说清楚做的是什么，简介一句话讲它是什么、作者说是怎么做的，中英文各一份，这样的条目带 `"wording": "ours"`。刚导入、还没改写的条目没有 `wording`，标题和简介是原帖的短摘录（不超过 25 个词），卡片上加引号显示，等人改写。lint 会检查：英文里没有中日韩文字，中文确实是中文，两种语言都不用口号词。
+
+### 能照着做的程度和技术栈
+
+两者都是算出来的，不手填（`scripts/lib.mjs`）：
+
+- **附了什么**（`sharesOf`）：我们写的做法、作者的代码（仓库）、在线演示、作者的提示词，或者只有作者说的做法。前四种在卡片上显示成标记；`cases/rebuild.zh-CN.md` 列出所有带其中一种的作品。
+- **技术栈**（`STACKS`）：按作品点名的工具归类（Three.js、Blender、WebGL 和 Shader、游戏引擎、原生代码、Python、用代码做视频、HTML 和 SVG、AI 媒体模型、Codex）。满 10 个作品的技术栈有自己的页面 `cases/stack-<id>.zh-CN.md`。
 
 ### 资源
 
@@ -168,7 +194,7 @@ Projects built on someone's likeness, broadcast footage or a franchise stay off 
 
 ### 页面
 
-`node scripts/build.mjs` 从数据生成全部页面：`README.md`（英文，默认）和 `README.zh-CN.md` 放本周新增、最热的 60 条（三列封面网格）、资源入门和分类目录；`RESOURCES.md` 和 `RESOURCES.zh-CN.md` 放全部资源；`CHANGELOG.md` 是更新日志；`cases/<分类>.md` 和 `cases/<分类>.zh-CN.md` 放该分类全部条目，按 `rank`（互动热度，1 最高）排，每页 300 条，后面的页是 `cases/<分类>-2.md` 等。每张卡片：原帖封面（点开是原帖）、作者和数据、原帖 / MP4 / 代码或演示链接，以及 Flowith 上有对应作品时的「在 Flowith 做同款」或「在 Flowith 做个类似的」。
+`node scripts/build.mjs` 从数据生成全部页面：`README.md`（英文，默认）和 `README.zh-CN.md` 放本周新增、最热的 60 条（三列封面网格）、可以照着做的、技术栈、从作品里看出的规律、资源入门和分类目录（Flowith 在顶部只占一行，完整介绍在底部）；`cases/rebuild.md`、`cases/stack-<id>.md` 是不带封面的紧凑表格；`INSIGHTS.md` 和 `INSIGHTS.zh-CN.md` 每次生成时从数据现算；`RESOURCES.md` 和 `RESOURCES.zh-CN.md` 放全部资源；`CHANGELOG.md` 是更新日志；`cases/<分类>.md` 和 `cases/<分类>.zh-CN.md` 放该分类全部条目，按 `rank`（互动热度，1 最高）排，每页 300 条，后面的页是 `cases/<分类>-2.md` 等。每张卡片：原帖封面（点开是原帖）、作者和数据、原帖 / MP4 / 代码或演示链接，以及 Flowith 上有对应作品时的「在 Flowith 做同款」或「在 Flowith 做个类似的」。
 
 ### 投稿
 

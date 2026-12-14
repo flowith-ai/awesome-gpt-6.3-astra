@@ -5,6 +5,8 @@
 
 ## 2026-12-14
 
+- Every work now has a title and a one-line description in our own words, in English and in Chinese, instead of a cut of the post; quotes of posts are kept to one short line. Cards show what you can start from (the author's code, a live demo, the prompt or a recipe), and new pages list every such work, the works by stack (Three.js, Blender, shaders, game engines…) and what the works tell us (one-prompt works, build times, effort settings, where the views go). Categories were checked again: 846 works moved to a better fit. The daily refresh and the checks now run on GitHub Actions.<br>
+  每个作品都换成了我们自己写的中英文标题和一句话简介，不再是截一段原帖；引用原帖只留一句短的。卡片上标出能从什么上手（作者的代码、在线演示、提示词或做法），新增三个页面：所有能照着做的作品、按技术栈分的作品（Three.js、Blender、Shader、游戏引擎……），以及从作品里看出的规律（一次做成的比例、花多久、用什么档位、播放集中在哪）。分类重新核了一遍，846 个作品换到更合适的分类。每日刷新和自动检查已经在 GitHub Actions 上跑起来。
 - Recipes for the 25 hot cases that have been on Flowith’s Trending on X board: what it is, what it’s built with, how the author made it (from their own post), and how to make one like it on Flowith, with a starter prompt. They come with the skill, so an agent that has it (in Codex, Claude Code or Flowith’s Skills) has them too; cards link them as 📖 Recipe.<br>
   给上过 Flowith「X 上正火」的 25 个爆款写了做法卡：是什么、用什么做的、作者怎么做的（依据作者自己的帖子），以及在 Flowith 上怎么做一个类似的，附起手提示词。做法卡随 skill 一起，装了 skill 的 Agent（Codex、Claude Code 或 Flowith 的 Skills）都能用；卡片上的链接是「📖 做法」。
 - The top and the bottom of the README now say what Flowith adds to works like these: code with Codex (GPT‑6.3 Astra) or Claude Code, Blender on a cloud Mac, and the top models for pictures, video, voice and music, on one canvas. A card links Flowith only while its work is on Flowith’s Trending on X board, to that work’s own page there.<br>

@@ -1,12 +1,12 @@
 # For agents
 
-**Looking for ideas or reference cases?** Read `data/cases.jsonl`: one work made with GPT‑6.3 Astra per line, most viewed and liked first, each with its author, original post, X's numbers and, when the author said, how it was made. Resources are in `data/resources.jsonl`. The fields are described in [`skills/gpt-6-3-astra-cases/SKILL.md`](skills/gpt-6-3-astra-cases/SKILL.md), and [`llms.txt`](llms.txt) indexes everything. Name the author and link the original post when you use a case; link covers and videos where X serves them, don't copy them.
+**Looking for ideas or reference cases?** Read `data/cases.jsonl`: one work made with GPT‑6.3 Astra per line, most viewed and liked first, each with its author, original post, X's numbers and, when the author said, how it was made. Each line also says what you can start from (`shares`: recipe, code, demo, prompt, notes) and the stacks its post names (`stack`). Resources are in `data/resources.jsonl`. The fields are described in [`skills/gpt-6-3-astra-cases/SKILL.md`](skills/gpt-6-3-astra-cases/SKILL.md), and [`llms.txt`](llms.txt) indexes everything. Name the author and link the original post when you use a case; link covers and videos where X serves them, don't copy them.
 
 **Changing the list?** Everything comes from `data/projects.json`. Edit it, then run:
 
 ```sh
 node scripts/lint.mjs && node scripts/lint.mjs --selftest   # the rules in CONTRIBUTING.md
-node scripts/build.mjs                                       # README, pages, data/*.jsonl, llms.txt
+node scripts/build.mjs                                       # README, pages, INSIGHTS, data/*.jsonl, llms.txt
 node scripts/check-links.mjs --x 40                          # every link opens
 ```
 

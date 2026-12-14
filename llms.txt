@@ -1,12 +1,12 @@
 # Awesome GPT‑6.3 Astra
 
-> 2,908 things people made with GPT‑6.3 Astra and posted on X (films, games, 3D, UI, code), each with the author, the original post, X's numbers and, when the author said, how it was made; plus 46 resources. Updated as new works appear on X. Maintained by Flowith.
+> 2,906 things people made with GPT‑6.3 Astra and posted on X (films, games, 3D, UI, code), each with the author, the original post, X's numbers and, when the author said, how it was made; plus 46 resources. Updated as new works appear on X. Maintained by Flowith.
 
 Use it to find ideas and reference cases. Name the author and link the original post when you use one. Covers and videos are served by X: link them, don't copy them. `authorSays` and `prompt` are what the author said, quoted briefly.
 
 ## Data
 
-- [data/cases.jsonl](https://raw.githubusercontent.com/flowith-ai/awesome-gpt-6.3-astra/main/data/cases.jsonl): one work per line, most viewed and liked first. Fields: id, rank, category, title, what, author, post, posted, earlyAccess, views, likes, statsAt, cover, mp4, links, tools, vs, authorSays, prompt, makeOnFlowith, page
+- [data/cases.jsonl](https://raw.githubusercontent.com/flowith-ai/awesome-gpt-6.3-astra/main/data/cases.jsonl): one work per line, most viewed and liked first. Fields: id, rank, category, title, what, wording, stack, shares, author, post, posted, earlyAccess, views, likes, statsAt, cover, mp4, links, tools, vs, authorSays, prompt, recipe, note, makeOnFlowith, page
 - [data/resources.jsonl](https://raw.githubusercontent.com/flowith-ai/awesome-gpt-6.3-astra/main/data/resources.jsonl): one resource per line: OpenAI's docs, style and prompt libraries, code, tools, guides, benchmarks and reading
 - [Agent skill](https://raw.githubusercontent.com/flowith-ai/awesome-gpt-6.3-astra/main/skills/gpt-6-3-astra-cases/SKILL.md): how to search the cases and present them; install with `npx skills add flowith-ai/awesome-gpt-6.3-astra`
 
@@ -14,21 +14,36 @@ Use it to find ideas and reference cases. Name the author and link the original 
 
 ## Categories
 
-- [Audio, video & multimodal](https://raw.githubusercontent.com/flowith-ai/awesome-gpt-6.3-astra/main/cases/av.md): 813 works, category id `av`
-- [Model comparisons](https://raw.githubusercontent.com/flowith-ai/awesome-gpt-6.3-astra/main/cases/compare.md): 262 works, category id `compare`
-- [3D & physics](https://raw.githubusercontent.com/flowith-ai/awesome-gpt-6.3-astra/main/cases/3d.md): 420 works, category id `3d`
-- [Games & interactive](https://raw.githubusercontent.com/flowith-ai/awesome-gpt-6.3-astra/main/cases/games.md): 357 works, category id `games`
-- [Front-end UI & web design](https://raw.githubusercontent.com/flowith-ai/awesome-gpt-6.3-astra/main/cases/ui.md): 90 works, category id `ui`
-- [Agents & automation](https://raw.githubusercontent.com/flowith-ai/awesome-gpt-6.3-astra/main/cases/agents.md): 97 works, category id `agents`
-- [Creative visuals, SVG & shaders](https://raw.githubusercontent.com/flowith-ai/awesome-gpt-6.3-astra/main/cases/visuals.md): 60 works, category id `visuals`
+- [Audio, video & multimodal](https://raw.githubusercontent.com/flowith-ai/awesome-gpt-6.3-astra/main/cases/av.md): 910 works, category id `av`
+- [Model comparisons](https://raw.githubusercontent.com/flowith-ai/awesome-gpt-6.3-astra/main/cases/compare.md): 382 works, category id `compare`
+- [3D & physics](https://raw.githubusercontent.com/flowith-ai/awesome-gpt-6.3-astra/main/cases/3d.md): 560 works, category id `3d`
+- [Games & interactive](https://raw.githubusercontent.com/flowith-ai/awesome-gpt-6.3-astra/main/cases/games.md): 344 works, category id `games`
+- [Front-end UI & web design](https://raw.githubusercontent.com/flowith-ai/awesome-gpt-6.3-astra/main/cases/ui.md): 84 works, category id `ui`
+- [Agents & automation](https://raw.githubusercontent.com/flowith-ai/awesome-gpt-6.3-astra/main/cases/agents.md): 98 works, category id `agents`
+- [Creative visuals, SVG & shaders](https://raw.githubusercontent.com/flowith-ai/awesome-gpt-6.3-astra/main/cases/visuals.md): 114 works, category id `visuals`
 - [Official launch & benchmark demos](https://raw.githubusercontent.com/flowith-ai/awesome-gpt-6.3-astra/main/cases/official.md): 11 works, category id `official`
-- [Code engineering & algorithms](https://raw.githubusercontent.com/flowith-ai/awesome-gpt-6.3-astra/main/cases/engineering.md): 15 works, category id `engineering`
-- [Data visualization & animation](https://raw.githubusercontent.com/flowith-ai/awesome-gpt-6.3-astra/main/cases/dataviz.md): 8 works, category id `dataviz`
-- [Education & science simulations](https://raw.githubusercontent.com/flowith-ai/awesome-gpt-6.3-astra/main/cases/education.md): 34 works, category id `education`
-- [More standouts](https://raw.githubusercontent.com/flowith-ai/awesome-gpt-6.3-astra/main/cases/more.md): 741 works, category id `more`
+- [Code engineering & algorithms](https://raw.githubusercontent.com/flowith-ai/awesome-gpt-6.3-astra/main/cases/engineering.md): 18 works, category id `engineering`
+- [Data visualization & animation](https://raw.githubusercontent.com/flowith-ai/awesome-gpt-6.3-astra/main/cases/dataviz.md): 11 works, category id `dataviz`
+- [Education & science simulations](https://raw.githubusercontent.com/flowith-ai/awesome-gpt-6.3-astra/main/cases/education.md): 44 works, category id `education`
+- [More standouts](https://raw.githubusercontent.com/flowith-ai/awesome-gpt-6.3-astra/main/cases/more.md): 330 works, category id `more`
+
+## Stacks
+
+- [Three.js](https://raw.githubusercontent.com/flowith-ai/awesome-gpt-6.3-astra/main/cases/stack-threejs.md): 191 works, stack id `threejs`
+- [Blender](https://raw.githubusercontent.com/flowith-ai/awesome-gpt-6.3-astra/main/cases/stack-blender.md): 300 works, stack id `blender`
+- [WebGL, WebGPU and shaders](https://raw.githubusercontent.com/flowith-ai/awesome-gpt-6.3-astra/main/cases/stack-gpu.md): 59 works, stack id `gpu`
+- [Game engines (Unreal, Unity, Godot)](https://raw.githubusercontent.com/flowith-ai/awesome-gpt-6.3-astra/main/cases/stack-engines.md): 37 works, stack id `engines`
+- [C++, Rust and other native code](https://raw.githubusercontent.com/flowith-ai/awesome-gpt-6.3-astra/main/cases/stack-native.md): 65 works, stack id `native`
+- [Python](https://raw.githubusercontent.com/flowith-ai/awesome-gpt-6.3-astra/main/cases/stack-python.md): 55 works, stack id `python`
+- [Video made in code (FFmpeg, Remotion, Manim)](https://raw.githubusercontent.com/flowith-ai/awesome-gpt-6.3-astra/main/cases/stack-code-video.md): 22 works, stack id `code-video`
+- [HTML, SVG and p5.js](https://raw.githubusercontent.com/flowith-ai/awesome-gpt-6.3-astra/main/cases/stack-web.md): 22 works, stack id `web`
+- [With AI image, video, 3D or music models](https://raw.githubusercontent.com/flowith-ai/awesome-gpt-6.3-astra/main/cases/stack-media-ai.md): 210 works, stack id `media-ai`
+- [Made in Codex](https://raw.githubusercontent.com/flowith-ai/awesome-gpt-6.3-astra/main/cases/stack-codex.md): 120 works, stack id `codex`
 
 ## Optional
 
+- [Ready to rebuild](https://raw.githubusercontent.com/flowith-ai/awesome-gpt-6.3-astra/main/cases/rebuild.md): every work with code, a demo, a prompt or a recipe
+- [What the works tell us](https://raw.githubusercontent.com/flowith-ai/awesome-gpt-6.3-astra/main/INSIGHTS.md): one-prompt works, build times, effort settings, stacks and where the views go, computed from the data
 - [README](https://raw.githubusercontent.com/flowith-ai/awesome-gpt-6.3-astra/main/README.md): the 60 hottest, with covers
 - [Resources](https://raw.githubusercontent.com/flowith-ai/awesome-gpt-6.3-astra/main/RESOURCES.md): every resource, described
 - [How the list is kept](https://raw.githubusercontent.com/flowith-ai/awesome-gpt-6.3-astra/main/CONTRIBUTING.md): what gets in, quotes, credit and takedowns

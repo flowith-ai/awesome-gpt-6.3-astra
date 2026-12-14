@@ -19,13 +19,15 @@ The hottest cases also have a **recipe** in `recipes/<id>.md` next to this file 
 
 1. Fetch the file fresh each time; it changes as works are added and numbers are re-read. In a clone of the repository, read `data/cases.jsonl` instead.
 2. Narrow it to what the user is making: search `title`, `what`, `tools`, `prompt` and `authorSays` for their words, and filter by `category`.
-3. Keep the order (engagement) unless the user wants something else, such as the newest (`posted`) or only works with code (`links`).
-4. Show 3 to 8 that fit. When the user wants to build something, prefer works where the author said how (`authorSays`, `prompt`, `tools`) or shared code or a demo (`links`).
+3. Filter by `stack` when the user names a technology (`threejs`, `blender`, `gpu`, `engines`, `native`, `python`, `code-video`, `web`, `media-ai`, `codex`), and by `shares` when they want something to start from (`recipe`, `code`, `demo`, `prompt`).
+4. Keep the order (engagement) unless the user wants something else, such as the newest (`posted`).
+5. Show 3 to 8 that fit. When the user wants to build something, prefer works with a recipe, code, a demo or a prompt (`shares`), then those where the author said how (`authorSays`, `tools`).
 
 ```sh
 curl -sL https://raw.githubusercontent.com/flowith-ai/awesome-gpt-6.3-astra/main/data/cases.jsonl -o /tmp/astra-cases.jsonl
 grep -i 'three.js' /tmp/astra-cases.jsonl | head -5
 jq -c 'select(.category == "games" and (.links | length) > 0) | {title: .title.en, post, views, tools}' /tmp/astra-cases.jsonl | head
+jq -c 'select((.stack | index("threejs")) and (.shares | index("code") or index("prompt"))) | {title: .title.en, post, shares}' /tmp/astra-cases.jsonl | head
 ```
 
 Categories: `av` (audio, video and multimodal), `compare` (model comparisons), `3d` (3D and physics), `games`, `ui` (front-end UI and web design), `agents` (agents and automation), `visuals` (creative visuals, SVG and shaders), `official` (OpenAI's launch and benchmark demos), `engineering` (code and algorithms), `dataviz`, `education` (education and science simulations), `more`.
@@ -36,7 +38,9 @@ Categories: `av` (audio, video and multimodal), `compare` (model comparisons), `
 |---|---|
 | `id`, `rank` | Stable id; position by engagement (1 = most) |
 | `category` | One of the ids above |
-| `title`, `what` | `{en, zh}`. For collected posts these are short excerpts of the author's own post |
+| `title`, `what` | `{en, zh}`: what the work is, in our words (`wording: "ours"`), or for a post not yet rewritten a short quote of it (`wording: "post"`) |
+| `stack` | Stacks the post's tools belong to (ids above) |
+| `shares` | What you can start from, best first: `recipe`, `code`, `demo`, `prompt`, `notes` (the author said how) |
 | `author` | `{name, handle, url}` on X |
 | `post`, `posted` | The original post and when it went up (UTC) |
 | `earlyAccess` | `true` when it was posted before the public release, by someone who had the model early |

@@ -6,7 +6,7 @@
 // visible in the data and in reports; refresh.mjs sets those flags.
 import fs from 'node:fs';
 import path from 'node:path';
-import { ROOT, BAR, RBAR, QUOTE_WORDS, words, loadData } from './lib.mjs';
+import { ROOT, BAR, RBAR, QUOTE_WORDS, words, loadData, ours } from './lib.mjs';
 
 // Words we do not use in our own titles, hooks and descriptions. Quotes from authors are not checked.
 const HYPE = ['insane', 'mind-blowing', 'mind blowing', 'jaw-dropping', 'game-changer', 'game changer', 'revolutionary', 'unbelievable', 'unreal', 'groundbreaking', 'next-level', 'epic',
@@ -36,6 +36,7 @@ export function lintProject(p, ctx) {
   else if (Date.parse(x.posted) < Date.parse(ctx.release.at) && !flags.has('pre-release')) err('release', `posted before GPT-6.3 Astra was released (${ctx.release.at}) and not flagged pre-release`);
 
   if (!/(^|[^\d.])6\.3([^\d]|$)/.test(p.proof || '')) err('proof', 'proof must quote the post (or the author\'s reply) where it says 6.3');
+  else if (words(p.proof) > QUOTE_WORDS) err('quote', `proof is a short quote of the sentence that says 6.3, at most ${QUOTE_WORDS} words (lib.mjs proofQuote cuts it)`);
 
   const s = p.stats || {};
   for (const k of ['views', 'likes', 'reposts']) if (!(s[k] === null && k === 'views') && (!Number.isInteger(s[k]) || s[k] < 0)) err('stats', `stats.${k} must be a whole number`);
@@ -52,9 +53,16 @@ export function lintProject(p, ctx) {
   if (p.board?.export && !both(p.hook)) err('text', 'a project for the board needs a hook in en and zh');
   if (both(p.hook) && (p.hook.en.length > 90 || p.hook.zh.length > 40)) err('text', 'hook is a one-line card text: at most 90 characters in English, 40 in Chinese');
   if (p.note !== undefined && !both(p.note)) err('text', 'note (context such as the author\'s employer or early access) needs both en and zh');
-  if (p.source === 'curated') {
-    const ours = ['title', 'hook', 'what'].flatMap((k) => [p[k]?.en, p[k]?.zh]).filter(Boolean).join(' ').toLowerCase();
-    for (const w of HYPE) if (new RegExp(`(^|[^a-z])${w.replace(/[-]/g, '\\-')}([^a-z]|$)`).test(ours)) err('hype', `"${w}" is a slogan word; say what it is instead`);
+  if (p.wording !== undefined && p.wording !== 'ours') err('text', 'wording is "ours" (title and what are our own words) or left out (they are a short quote of the post)');
+  if (ours(p)) {
+    // Our own words: no slogans ("Unreal" with a capital is the engine), and English that is English.
+    const text = ['title', 'hook', 'what'].flatMap((k) => [p[k]?.en, p[k]?.zh]).filter(Boolean).join(' ').replace(/\bUnreal\b/g, '').toLowerCase();
+    for (const w of HYPE) if (new RegExp(`(^|[^a-z])${w.replace(/[-]/g, '\\-')}([^a-z]|$)`).test(text)) err('hype', `"${w}" is a slogan word; say what it is instead`);
+    for (const k of ['title', 'what']) if (/[぀-ヿ㐀-鿿가-힯]/.test(p[k]?.en || '')) err('text', `${k}.en has Chinese, Japanese or Korean characters; translate or romanize them`);
+    for (const k of ['title', 'what']) if (p[k]?.zh && !/[㐀-鿿]/.test(p[k].zh)) err('text', `${k}.zh is not in Chinese`);
+  } else {
+    // Until someone rewrites them, title and what are the author's words: a short quote, like every other quote here.
+    for (const k of ['title', 'what']) for (const v of [p[k]?.en, p[k]?.zh]) if (typeof v === 'string' && words(v) > QUOTE_WORDS) err('quote', `${k} is a quote of the post until it is rewritten (wording: "ours"), at most ${QUOTE_WORDS} words`);
   }
 
   if (!Array.isArray(p.tools) || p.tools.some((x) => typeof x !== 'string' || !x)) err('text', 'tools must be a list of names (empty when the author does not say)');

@@ -3,65 +3,97 @@
 
 # 📊 数据可视化与动画
 
-**共 8 条**，按互动热度排序。 [在 Flowith 自己做一个 →](https://flowith.io/blank?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=category-dataviz) 写代码、Blender 和各类模型都在一张画布上。
+**共 11 条**，按互动热度排序。 [在 Flowith 自己做一个 →](https://flowith.io/blank?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=category-dataviz) 写代码、Blender 和各类模型都在一张画布上。
 
 <sub>X 数据查于北京时间 12 月 14 日 00:50 至 12 月 14 日 01:01</sub>
 
 <table>
 <tr>
 <td width="33%" valign="top">
-<a href="https://x.com/Opi/status/2131805509443580335"><img src="https://pbs.twimg.com/amplify_video_thumb/2131805398827237376/img/ZCZcoeqgHexfTZbP.jpg" width="260" alt="Astraが出てから、たくさんの人がMusic Videoを作っていて楽しいですね!"></a><br>
-<sub>「Astraが出てから、たくさんの人がMusic Videoを作っていて楽しいですね! 僕もやりたくなってしまったので、ポン出しではなく、ちゃんとコンテを切って作ってみました。作っているうちに楽しくなってしまい、まさかのフル尺をやってしまったよ! 今回はタイポグラフィなしで、映像だけで頑張りました(字幕は別ね)…」</sub><br>
-<sub><b>怎么做的</b>: 用 Suno、Midjourney、Nano Banana 3、Python、NumPy、Pillow、HappyWan、Higgsfield、FFmpeg、OpenCV、Real-ESRGAN、PyTorch · 作者自述：Astra 用代码做 58 镜预演到放大；预演用 Python，非 Blender；音乐和人声用 Suno</sub><br>
-<sub><a href="https://x.com/Opi">@Opi</a> · 19.4 万播放 · 481 赞 · 12-13</sub><br>
-<sub><a href="https://x.com/Opi/status/2131805509443580335">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131805398827237376/vid/avc1/1920x1080/bpkUGsuOSIUjkfMs.mp4">▶ 看视频 (MP4)</a></sub>
+<a href="https://x.com/ashebytes/status/2131582293676335490"><img src="https://pbs.twimg.com/amplify_video_thumb/2131581846810959872/img/4TuRzsmqs9GtaxLK.jpg" width="260" alt="由邮件收据和 Instagram 生成的数字衣橱"></a><br>
+<b><a href="https://x.com/ashebytes/status/2131582293676335490">由邮件收据和 Instagram 生成的数字衣橱</a></b><br>
+<sub>一段 40 秒的可视化，用 Gmail 收据和 Instagram 把作者的衣橱整理出来，作者说一次生成。</sub><br>
+<sub><b>怎么做的</b>: 作者自述：从邮件收据和 Instagram 一次生成</sub><br>
+<sub><a href="https://x.com/ashebytes">@ashebytes</a> · 3.9 万播放 · 786 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/ashebytes/status/2131582293676335490">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131581846810959872/vid/avc1/3840x2160/L-5TEm6UfVFQ4S2h.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/cshapiro/status/2131853995526504647"><img src="https://pbs.twimg.com/amplify_video_thumb/2131853981013987328/img/ZnW0sz6eu-8YCgWI.jpg" width="260" alt="Asked GPT-6.3 Astra to animate the famous LEGO brick patent."></a><br>
-<sub>「Asked GPT-6.3 Astra to animate the famous LEGO brick patent. Literally just uploaded the patent PDF and it made this explainer video with the animation and…」</sub><br>
-<sub><b>怎么做的</b>: 作者自述：上传专利 PDF 生成；不到 7 分钟</sub><br>
-<sub><a href="https://x.com/cshapiro">@cshapiro</a> · 2.7 万播放 · 65 赞 · 12-13</sub><br>
-<sub><a href="https://x.com/cshapiro/status/2131853995526504647">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131853981013987328/vid/avc1/848x480/HFiRoPKtDk2-IZ7P.mp4">▶ 看视频 (MP4)</a></sub>
+<a href="https://x.com/danicrack18_/status/2131887221187752228"><img src="https://pbs.twimg.com/amplify_video_thumb/2131883571929300992/img/hLiZNwp32tvT2GlR.jpg" width="260" alt="带战术地图的比赛追踪系统"></a><br>
+<b><a href="https://x.com/danicrack18_/status/2131887221187752228">带战术地图的比赛追踪系统</a></b><br>
+<sub>一段 15 秒演示，作者在做的比赛追踪系统：追踪每名球员、同步战术地图、球轨迹，并可逐帧分析。</sub><br>
+<sub><a href="https://x.com/danicrack18_">@danicrack18_</a> · 4.4 万播放 · 412 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/danicrack18_/status/2131887221187752228">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131883571929300992/vid/avc1/1920x1080/OGVUWo-O9APXNPC6.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/AiBattle_/status/2131493531911090261"><img src="https://pbs.twimg.com/amplify_video_thumb/2131493148580835328/img/3hHjzoE2lk5MxDev.jpg" width="260" alt="GPT-6.3 Astra (xHigh) - Mecha Battle (45 seconds) Astra 6.3 created the entire…"></a><br>
-<sub>「GPT-6.3 Astra (xHigh) - Mecha Battle (45 seconds) Astra 6.3 created the entire animation from scratch using only code, no external assets used. It took 25…」</sub><br>
-<sub><b>怎么做的</b>: 作者自述：用 xHigh 档；用了 25 分钟</sub><br>
-<sub><a href="https://x.com/AiBattle_">@AiBattle_</a> · 4,023 播放 · 87 赞 · 12-12</sub><br>
-<sub><a href="https://x.com/AiBattle_/status/2131493531911090261">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131493148580835328/vid/avc1/1920x1080/we7ujJSjtc9ysKPP.mp4">▶ 看视频 (MP4)</a></sub>
+<a href="https://x.com/AntCaveClub/status/2131594432877367301"><img src="https://pbs.twimg.com/amplify_video_thumb/2131590459629940736/img/uNXf6DvdNsH2-x2L.jpg" width="260" alt="仅凭一张图推演的比特币三个月走势"></a><br>
+<b><a href="https://x.com/AntCaveClub/status/2131594432877367301">仅凭一张图推演的比特币三个月走势</a></b><br>
+<sub>只给了一张比特币图、没补充数据，模型推演了未来三个月的价格走势；视频 75 秒。</sub><br>
+<sub><b>怎么做的</b>: 作者自述：只给一张 BTC 图，无额外数据</sub><br>
+<sub><a href="https://x.com/AntCaveClub">@AntCaveClub</a> · 1.9 万播放 · 40 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/AntCaveClub/status/2131594432877367301">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131590459629940736/vid/avc1/1920x1080/fYbZDuBs_nYPdm4m.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://x.com/databricks/status/2131476511865590013"><img src="https://pbs.twimg.com/media/HZSGl55XIAAxK99.jpg" width="260" alt="The next generation of GPT Astra has arrived, and Databricks customers can…"></a><br>
-<sub>「The next generation of GPT Astra has arrived, and Databricks customers can start using GPT-6.3 Astra today. GPT-6.3 Astra sets a new state of the art on…」</sub><br>
-<sub><b>怎么做的</b>: 对比 GPT-6.2</sub><br>
-<sub><a href="https://x.com/databricks">@databricks</a> · 4,242 播放 · 55 赞 · 12-12</sub><br>
-<sub><a href="https://x.com/databricks/status/2131476511865590013">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131476497969930240/vid/avc1/1200x628/-4_p2M_5HS0icrXE.mp4?tag=16">▶ 看视频 (MP4)</a></sub>
+<a href="https://x.com/_nodelay/status/2131758916178743682"><img src="https://pbs.twimg.com/amplify_video_thumb/2131758776730685440/img/5k0s4HmJSzNC_wAy.jpg" width="260" alt="用 Astra Max 做的议题追踪可视化"></a><br>
+<b><a href="https://x.com/_nodelay/status/2131758916178743682">用 Astra Max 做的议题追踪可视化</a></b><br>
+<sub>一段 59 秒的议题追踪（issue tracker）可视化，作者说用 Astra Max 档做成。</sub><br>
+<sub><b>怎么做的</b>: 作者自述：用 Astra Max 做</sub><br>
+<sub><a href="https://x.com/_nodelay">@_nodelay</a> · 988 播放 · 26 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/_nodelay/status/2131758916178743682">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131758776730685440/vid/avc1/1920x1080/UkUMHFxZaqdb9Eem.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/rvm0n_/status/2131885467742453979"><img src="https://pbs.twimg.com/amplify_video_thumb/2131883250029064194/img/Tu639NPt6HRmg_8a.jpg" width="260" alt="sheet music visualization x gpt 6.3 astra goes crazy"></a><br>
-<sub>「sheet music visualization x gpt 6.3 astra goes crazy」</sub><br>
+<a href="https://x.com/bil0090/status/2131852766486126659"><img src="https://pbs.twimg.com/amplify_video_thumb/2131852475908943872/img/Y27lVl56FUEC_6Kd.jpg" width="260" alt="各家实验室的 AI 进展时间线"></a><br>
+<b><a href="https://x.com/bil0090/status/2131852766486126659">各家实验室的 AI 进展时间线</a></b><br>
+<sub>一段近三分钟的时间线，对比年初与现在各家实验室、各个模型的 AI 水平。</sub><br>
+<sub><a href="https://x.com/bil0090">@bil0090</a> · 911 播放 · 26 赞 · 12-13</sub><br>
+<sub><a href="https://x.com/bil0090/status/2131852766486126659">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131852475908943872/vid/avc1/1920x1080/S4RPo5VVq4P8nTYJ.mp4">▶ 看视频 (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/us_stock_invest/status/2131662299190698395"><img src="https://pbs.twimg.com/amplify_video_thumb/2131660474790133760/img/q20w7Wk-1Jbka575.jpg" width="260" alt="把美股走势当钢琴演奏"></a><br>
+<b><a href="https://x.com/us_stock_invest/status/2131662299190698395">把美股走势当钢琴演奏</a></b><br>
+<sub>股价曲线从右侧流来，碰到左端钢琴键就发声：AAPL 是旋律，MSFT 是和弦，IBM 是低音。作者说模型加了乐理修正。</sub><br>
+<sub><b>怎么做的</b>: 作者自述：模型加了乐理修正</sub><br>
+<sub><a href="https://x.com/us_stock_invest">@us_stock_invest</a> · 5,275 播放 · 17 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/us_stock_invest/status/2131662299190698395">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131660474790133760/vid/avc1/1920x1080/6T8CoQPgrNXe2Nrp.mp4">▶ 看视频 (MP4)</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/rvm0n_/status/2131885467742453979"><img src="https://pbs.twimg.com/amplify_video_thumb/2131883250029064194/img/Tu639NPt6HRmg_8a.jpg" width="260" alt="乐谱可视化"></a><br>
+<b><a href="https://x.com/rvm0n_/status/2131885467742453979">乐谱可视化</a></b><br>
+<sub>一段 65 秒的乐谱可视化，用 GPT-6.3 Astra 制作，帖子没有其他说明。</sub><br>
 <sub><a href="https://x.com/rvm0n_">@rvm0n_</a> · 1,221 播放 · 24 赞 · 12-13</sub><br>
 <sub><a href="https://x.com/rvm0n_/status/2131885467742453979">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131883250029064194/vid/avc1/2160x3840/rXfDBxlLxwOzffUZ.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/SadAlbert10/status/2131489734124040660"><img src="https://pbs.twimg.com/amplify_video_thumb/2131489572886585345/img/ZADHZpIsX6ibplZM.jpg" width="260" alt="Persistent mode animation of GPT 6.3 ASTRA is insane"></a><br>
-<sub>「Persistent mode animation of GPT 6.3 ASTRA is insane」</sub><br>
+<a href="https://x.com/SadAlbert10/status/2131489734124040660"><img src="https://pbs.twimg.com/amplify_video_thumb/2131489572886585345/img/ZADHZpIsX6ibplZM.jpg" width="260" alt="Persistent 模式动画"></a><br>
+<b><a href="https://x.com/SadAlbert10/status/2131489734124040660">Persistent 模式动画</a></b><br>
+<sub>一段 14 秒的动画，作者称之为 persistent 模式动画，帖子没再说具体内容。</sub><br>
 <sub><a href="https://x.com/SadAlbert10">@SadAlbert10</a> · 3,376 播放 · 30 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/SadAlbert10/status/2131489734124040660">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131489572886585345/vid/avc1/1032x476/Sz857CUWJHcBW2OG.mp4">▶ 看视频 (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/muratcan/status/2131772135160815676"><img src="https://pbs.twimg.com/amplify_video_thumb/2131770229000736768/img/qqvJ_lMsWDDPRTCu.jpg" width="260" alt="做成 3D 信息空间的阿波罗 11 号档案"></a><br>
+<b><a href="https://x.com/muratcan/status/2131772135160815676">做成 3D 信息空间的阿波罗 11 号档案</a></b><br>
+<sub>把 141,972 条阿波罗 11 号档案用 embedding 互相关联，做成浏览器里的 3D 空间，用 Blender Cycles 和 Three.js 制作。</sub><br>
+<sub><b>怎么做的</b>: 用 Blender、Cycles、Three.js · 作者自述：处理了 141,972 条档案；用嵌入关联各类记录；Cycles+Three.js，网页运行</sub><br>
+<sub><a href="https://x.com/muratcan">@muratcan</a> · 1,869 播放 · 14 赞 · 12-12</sub><br>
+<sub><a href="https://x.com/muratcan/status/2131772135160815676">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131770229000736768/vid/avc1/3598x2082/sEHvV0KlEpS79Keq.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://x.com/zswang24/status/2131504274060480616"><img src="https://pbs.twimg.com/amplify_video_thumb/2131502862706581504/img/zDCuZsA6sUzkNEoz.jpg" width="260" alt="Asked 6.3 Astra to make my scatterplot a little more interesting."></a><br>
-<sub>「Asked 6.3 Astra to make my scatterplot a little more interesting. Give it a second 🐋 @OpenAI #astra」</sub><br>
+<a href="https://x.com/zswang24/status/2131504274060480616"><img src="https://pbs.twimg.com/amplify_video_thumb/2131502862706581504/img/zDCuZsA6sUzkNEoz.jpg" width="260" alt="更有趣的散点图"></a><br>
+<b><a href="https://x.com/zswang24/status/2131504274060480616">更有趣的散点图</a></b><br>
+<sub>一段 22 秒片段，作者让 Astra 把自己的散点图做得更有趣一点。</sub><br>
 <sub><a href="https://x.com/zswang24">@zswang24</a> · 606 播放 · 18 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/zswang24/status/2131504274060480616">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131502862706581504/vid/avc1/1920x1080/GhkDZTvYb3OEAvPH.mp4">▶ 看视频 (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/rivkalipko/status/2131530829511762120"><img src="https://pbs.twimg.com/amplify_video_thumb/2131528549412597760/img/cMPvugAI3HFVXqSx.jpg" width="260" alt="I participated in a research study this morning that let me keep the MRI scans…"></a><br>
-<sub>「I participated in a research study this morning that let me keep the MRI scans of my (apparently 1.23-liter) brain, so I had GPT-6.3 Astra analyze them and…」</sub><br>
+<a href="https://x.com/rivkalipko/status/2131530829511762120"><img src="https://pbs.twimg.com/amplify_video_thumb/2131528549412597760/img/cMPvugAI3HFVXqSx.jpg" width="260" alt="作者本人大脑 MRI 的可视化"></a><br>
+<b><a href="https://x.com/rivkalipko/status/2131530829511762120">作者本人大脑 MRI 的可视化</a></b><br>
+<sub>作者参加一项研究后拿到自己的大脑 MRI 扫描，让模型分析并做成 27 秒的可视化，显示大脑体积约 1.23 升。</sub><br>
 <sub><b>怎么做的</b>: 作者自述：基于作者本人的脑部 MRI</sub><br>
 <sub><a href="https://x.com/rivkalipko">@rivkalipko</a> · 569 播放 · 11 赞 · 12-12</sub><br>
 <sub><a href="https://x.com/rivkalipko/status/2131530829511762120">原帖</a> · <a href="https://video.twimg.com/amplify_video/2131528549412597760/vid/avc1/1080x1350/Jdmy2RCgvpz1rm7u.mp4">▶ 看视频 (MP4)</a></sub>

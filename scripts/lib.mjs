@@ -172,3 +172,106 @@ export async function xPost(url, { mp4 } = {}) {
     text: t.text,
   };
 }
+
+// ---------- wording, depth and stacks (shared by build, lint, import and refresh) ----------
+
+// Whose words a project's title and description are. Curated entries and rewritten ones (wording: 'ours') are ours:
+// a plain description in English and Chinese. Anything else is a short excerpt of the author's post, shown in quotes,
+// until someone rewrites it.
+export const ours = (p) => p.source === 'curated' || p.wording === 'ours';
+
+// Cut a quote to at most n words (CJK characters count half a word, as words() does), on whole characters, with an
+// ellipsis where text was cut. around: a pattern the quote must keep (the "6.3" in a proof).
+export function quoteWords(text, n = QUOTE_WORDS, around = null) {
+  const clean = String(text || '').replace(/https?:\/\/t\.co\/\S+/g, '').replace(/\s+/g, ' ').trim();
+  if (words(clean) <= n) return clean;
+  const chars = [...clean];
+  const hit = around ? clean.search(around) : 0;
+  let at = hit > 0 ? [...clean.slice(0, hit)].length : 0;
+  let a = at, b = at;
+  // Grow a window around the match, a character at a time, right first, while it stays within n words.
+  for (let grew = true; grew;) {
+    grew = false;
+    if (b < chars.length && words(chars.slice(a, b + 1).join('')) <= n) { b++; grew = true; }
+    if (a > 0 && words(chars.slice(a - 1, b).join('')) <= n) { a--; grew = true; }
+  }
+  // Don't end or start in the middle of a Latin word.
+  const latin = (c) => /[A-Za-z0-9'’]/.test(c || '');
+  while (b < chars.length && b > at + 1 && latin(chars[b]) && latin(chars[b - 1])) b--;
+  while (a > 0 && a < at && latin(chars[a - 1]) && latin(chars[a])) a++;
+  const build = (x, y) => {
+    let s = chars.slice(x, y).join('').trim().replace(/[\uD800-\uDBFF]$/, '');
+    if (x > 0) s = '…' + s.replace(/^[\s,.;:，。、]+/, '');
+    if (y < chars.length) s = s.replace(/[\s,.;:，。、]+$/, '') + '…';
+    return s;
+  };
+  // An ellipsis next to a CJK character counts as a word of its own: shrink until the quote with them fits.
+  while (words(build(a, b)) > n && b > at + 1) b--;
+  while (words(build(a, b)) > n && a < at) a++;
+  return build(a, b);
+}
+
+// The author's own sentence that says 6.3, cut to a short quote.
+export function proofQuote(text) {
+  const clean = String(text || '').replace(/https?:\/\/t\.co\/\S+/g, '').replace(/\s+/g, ' ').trim();
+  // A Latin full stop ends a sentence only before a space (the one in "6.3" does not); a CJK one always does.
+  const parts = clean.split(/(?<=[.!?])\s+|(?<=[。！？])\s*/);
+  const VERSION = /(^|[^\d.])6\.3([^\d]|$)/;
+  return quoteWords(parts.find((s) => VERSION.test(s)) || clean, QUOTE_WORDS, /6\.3/);
+}
+
+// Tools a post names in its own text, as canonical names. Only names that can't be ordinary words: "Unity", "Rust"
+// and "Unreal" count only with a capital, and nothing is guessed from what a video looks like.
+const TOOL_WORDS = [
+  ['Three.js', /\bthree\.?js\b|react[- ]three[- ]fiber/i], ['WebGPU', /\bwebgpu\b/i], ['WebGL', /\bwebgl\b/i],
+  ['GLSL', /\bglsl\b/i], ['Shadertoy', /\bshadertoy\b/i], ['Blender', /\bblender\b/i],
+  ['Unreal Engine', /\bUnreal\b|\bUE5\b/], ['Unity', /\bUnity\b/], ['Godot', /\bgodot\b/i],
+  ['C++', /(^|[^A-Za-z])C\+\+/], ['Rust', /\bRust\b/], ['Zig', /\bZig\b/], ['Python', /\bpython\b/i], ['Pygame', /\bpygame\b/i],
+  ['p5.js', /\bp5\.?js\b/i], ['Remotion', /\bremotion\b/i], ['FFmpeg', /\bffmpeg\b/i], ['Manim', /\bmanim\b/i],
+  ['HyperFrames', /\bhyperframes\b/i], ['SVG', /\bsvg\b/i], ['SwiftUI', /\bswiftui\b/i], ['Codex', /\bcodex\b/i],
+  ['Suno', /\bsuno\b/i], ['Nano Banana', /nano ?banana/i], ['Seedance', /\bseedance\b/i], ['Seedream', /\bseedream\b/i],
+  ['ElevenLabs', /\beleven ?labs\b/i], ['Higgsfield', /\bhiggsfield\b/i], ['Midjourney', /\bmidjourney\b/i],
+  ['Kling', /\bkling\b/i], ['Veo', /\bveo ?\d/i], ['GPT Image', /\bgpt[- ]?image\b/i], ['Tripo', /\btripo\b/i], ['Meshy', /\bmeshy\b/i],
+];
+export function toolsInText(text, have = []) {
+  const known = have.map((t) => t.toLowerCase().replace(/[^a-z0-9+]/g, ''));
+  const out = [];
+  for (const [name, re] of TOOL_WORDS) {
+    if (!re.test(String(text || ''))) continue;
+    const k = name.toLowerCase().replace(/[^a-z0-9+]/g, '');
+    if (known.some((h) => h.includes(k) || k.includes(h))) continue;
+    out.push(name);
+    known.push(k);
+  }
+  return out;
+}
+
+// Stacks: the tools a work names, grouped the way a builder looks for them. build.mjs makes a page for each stack
+// that has enough works. A work is in a stack when one of its tools matches.
+export const STACKS = [
+  { id: 'threejs', icon: '🧊', en: 'Three.js', zh: 'Three.js', re: /three\.?js|react three fiber|\br3f\b/i },
+  { id: 'blender', icon: '🟠', en: 'Blender', zh: 'Blender', re: /blender|\bcycles\b|\beevee\b/i },
+  { id: 'gpu', icon: '🎛️', en: 'WebGL, WebGPU and shaders', zh: 'WebGL、WebGPU 和 Shader', re: /webgl|webgpu|\bglsl\b|\bhlsl\b|\bwgsl\b|shader|\bmetal\b|opengl|moderngl/i },
+  { id: 'engines', icon: '🕹️', en: 'Game engines (Unreal, Unity, Godot)', zh: '游戏引擎（Unreal、Unity、Godot）', re: /unreal|\bunity\b|godot/i },
+  { id: 'native', icon: '⚙️', en: 'C++, Rust and other native code', zh: 'C++、Rust 等原生代码', re: /^c\+\+$|^c$|\brust\b|\bzig\b|assembly|\bcuda\b|\bswift(ui)?\b/i },
+  { id: 'python', icon: '🐍', en: 'Python', zh: 'Python', re: /python|numpy|pygame|opencv/i },
+  { id: 'code-video', icon: '🎞️', en: 'Video made in code (FFmpeg, Remotion, Manim)', zh: '用代码做视频（FFmpeg、Remotion、Manim）', re: /ffmpeg|remotion|manim|hyperframes|motion canvas/i },
+  { id: 'web', icon: '🌐', en: 'HTML, SVG and p5.js', zh: 'HTML、SVG 和 p5.js', re: /^html|\bsvg\b|p5\.?js|\bcss\b|react(?! three)|next\.js|tailwind/i },
+  { id: 'media-ai', icon: '🎨', en: 'With AI image, video, 3D or music models', zh: '配合 AI 生图、视频、3D 或音乐模型', re: /suno|udio|ace music|elevenlabs|nano banana|midjourney|gpt image|seedream|flux|imagen|stable diffusion|comfyui|higgsfield|seedance|kling|veo|sora|runway|hailuo|luma|pika|happywan|google flow|tripo|meshy/i },
+  { id: 'codex', icon: '💻', en: 'Made in Codex', zh: '在 Codex 里做的', re: /^codex/i },
+];
+export const stacksOf = (p) => STACKS.filter((s) => (p.tools || []).some((t) => s.re.test(t))).map((s) => s.id);
+
+// What a work gives someone who wants to make one like it, best first. recipe: our step-by-step reference; code: the
+// author's repository; demo: a live page to open; prompt: the author's prompt; notes: the author said how (tools,
+// time, settings). A link to OpenAI's own pages or to a video is not a demo.
+export function sharesOf(p, hasRecipe = false) {
+  const out = [];
+  const live = (p.links || []).filter((l) => !/youtube\.com|youtu\.be|\/\/([^/]*\.)?openai\.com\//.test(l.url) && !(p.flagNotes || []).some((n) => n.startsWith(`${l.url} (`)));
+  if (hasRecipe) out.push('recipe');
+  if (live.some((l) => /github\.com|gitlab\.com|huggingface\.co|codepen\.io|codesandbox\.io/.test(l.url) || l.label?.en === 'Code')) out.push('code');
+  if (live.some((l) => !/github\.com|gitlab\.com/.test(l.url) && l.label?.en !== 'Code')) out.push('demo');
+  if (p.prompt) out.push('prompt');
+  if ((p.authorSays || []).length || (p.tools || []).length) out.push('notes');
+  return out;
+}

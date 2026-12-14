@@ -3,52 +3,60 @@
 
 # 🤖 Agents &amp; automation
 
-**97 projects**, sorted by engagement. [Make your own on Flowith →](https://flowith.io/blank?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=category-agents) Code, Blender and every media model on one canvas.
+**98 projects**, sorted by engagement. [Make your own on Flowith →](https://flowith.io/blank?utm_source=github&utm_medium=awesome&utm_campaign=awesome-gpt-6-3-astra&utm_content=category-agents) Code, Blender and every media model on one canvas.
 
-<sub>Numbers read from X between Dec 12, 15:58 UTC and Dec 13, 17:02 UTC · “Early access” marks posts from before the release (Dec 11, 19:11 UTC).</sub>
+<sub>Numbers read from X between Dec 13, 16:49 UTC and Dec 13, 17:02 UTC</sub>
 
 <table>
 <tr>
 <td width="33%" valign="top">
-<a href="https://x.com/finnardley/status/2131719018994139469"><img src="https://pbs.twimg.com/amplify_video_thumb/2131715365180723200/img/5pw7Gq8knyQ9bXct.jpg" width="260" alt="what the FUCK..."></a><br>
-<sub>“what the FUCK... GPT 6.3 Astra just took coded video to a whole new level i just 1 SHOT this kurzgesagt video with 1 prompt (0 ai video) heres my full…”</sub><br>
-<sub><b>How it was made</b>: author says: One prompt, one shot; No AI video model</sub><br>
-<sub><a href="https://x.com/finnardley">@finnardley</a> · 296K views · 3K likes · Dec 12</sub><br>
-<sub><a href="https://x.com/finnardley/status/2131719018994139469">Post</a> · <a href="https://video.twimg.com/amplify_video/2131715365180723200/vid/avc1/1920x1080/HIBuCDaDUctHfT1b.mp4">▶ Watch (MP4)</a> · <a href="https://finnardley.com/plugin">Demo</a></sub>
+<a href="https://x.com/DamianoNotes/status/2131809442039505022"><img src="https://pbs.twimg.com/amplify_video_thumb/2131809288569921536/img/GC22Maw0UdAxvtKm.jpg" width="260" alt="A playbook for automating long-form YouTube videos"></a><br>
+<b><a href="https://x.com/DamianoNotes/status/2131809442039505022">A playbook for automating long-form YouTube videos</a></b><br>
+<sub><code>▶ Live demo</code></sub><br>
+<sub>A 72-second video the author says was ideated and made entirely by the model with no references, plus a playbook of skills and prompts. Demo linked.</sub><br>
+<sub><b>How it was made</b>: author says: Fully ideated and made by GPT, no references</sub><br>
+<sub><a href="https://x.com/DamianoNotes">@DamianoNotes</a> · 176K views · 1.8K likes · Dec 12</sub><br>
+<sub><a href="https://x.com/DamianoNotes/status/2131809442039505022">Post</a> · <a href="https://video.twimg.com/amplify_video/2131809288569921536/vid/avc1/1920x1080/cAL256x4BswkKrVV.mp4">▶ Watch (MP4)</a> · <a href="https://damkit.pages.dev">Demo</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/shotatykr/status/2131595702426071546"><img src="https://pbs.twimg.com/amplify_video_thumb/2131595635698913280/img/PolpJsWmlPuonimS.jpg" width="260" alt="何者かになりたかった、 すべての大人たちへ。"></a><br>
-<sub>“何者かになりたかった、 すべての大人たちへ。 企画、作詞:GPT-6.3-Astra 作曲、歌唱:Suno MCP 画像生成:ChatGPT アニメーション、映像編集:GPT-6.3-Astra 音ハメ、歌詞の同期:GPT-6.3-Astra”</sub><br>
-<sub><b>How it was made</b>: Suno, ChatGPT · author says: Concept and lyrics by Astra; Music and vocals by Suno MCP; Animation and editing by Astra</sub><br>
-<sub><a href="https://x.com/shotatykr">@shotatykr</a> · 984K views · 618 likes · Dec 12</sub><br>
-<sub><a href="https://x.com/shotatykr/status/2131595702426071546">Post</a> · <a href="https://video.twimg.com/amplify_video/2131595635698913280/vid/avc1/1280x720/ecGRoW_oDQgnViDL.mp4">▶ Watch (MP4)</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/he__ta/status/2131735951580033167"><img src="https://pbs.twimg.com/amplify_video_thumb/2131735570334502912/img/uubpmdh6M4sPiJ1M.jpg" width="260" alt="6.3 Astra persistent 1shotです...流石に驚き屋せざるを得ない 信じられるか?やばすぎるwww プロンプトも3行しか書いてないよこれ"></a><br>
-<sub>“6.3 Astra persistent 1shotです...流石に驚き屋せざるを得ない 信じられるか?やばすぎるwww プロンプトも3行しか書いてないよこれ”</sub><br>
+<a href="https://x.com/he__ta/status/2131735951580033167"><img src="https://pbs.twimg.com/amplify_video_thumb/2131735570334502912/img/uubpmdh6M4sPiJ1M.jpg" width="260" alt="A Persistent-mode result from a three-line prompt"></a><br>
+<b><a href="https://x.com/he__ta/status/2131735951580033167">A Persistent-mode result from a three-line prompt</a></b><br>
+<sub>A 57-second result; the author says Persistent mode, one shot, and a prompt of only three lines. The post doesn't say what it is.</sub><br>
 <sub><b>How it was made</b>: author says: Persistent mode, one shot; Prompt was only 3 lines</sub><br>
 <sub><a href="https://x.com/he__ta">@he__ta</a> · 198K views · 1.4K likes · Dec 12</sub><br>
 <sub><a href="https://x.com/he__ta/status/2131735951580033167">Post</a> · <a href="https://video.twimg.com/amplify_video/2131735570334502912/vid/avc1/1920x1080/yRHYK8ymHJFLX9Ja.mp4">▶ Watch (MP4)</a></sub>
 </td>
+<td width="33%" valign="top">
+<a href="https://x.com/josegarciaor/status/2132056423597322548"><img src="https://pbs.twimg.com/amplify_video_thumb/2132055493120004096/img/2ej_jX1iWhsed1Xj.jpg" width="260" alt="Detecting motion from wifi signals with ESP32 boards"></a><br>
+<b><a href="https://x.com/josegarciaor/status/2132056423597322548">Detecting motion from wifi signals with ESP32 boards</a></b><br>
+<sub>A 16-second test of whether several home ESP32 boards could detect movement from wifi waves, with no camera or other sensors.</sub><br>
+<sub><b>How it was made</b>: author says: Uses several ESP32 boards at home; No other sensors or camera</sub><br>
+<sub><a href="https://x.com/josegarciaor">@josegarciaor</a> · 84.9K views · 1.5K likes · Dec 13</sub><br>
+<sub><a href="https://x.com/josegarciaor/status/2132056423597322548">Post</a> · <a href="https://video.twimg.com/amplify_video/2132055493120004096/vid/avc1/1920x1080/3Q6nYTghb8uBeO9L.mp4">▶ Watch (MP4)</a></sub>
+</td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://x.com/eback_4u/status/2131640071124365748"><img src="https://pbs.twimg.com/amplify_video_thumb/2131639715715760128/img/y1-3wQG1PrKBi_sT.jpg" width="260" alt="GPT-6.3 Astra × DaVinci Resolve via MCP"></a><br>
-<sub>“GPT-6.3 Astra × DaVinci Resolve via MCP”</sub><br>
+<a href="https://x.com/eback_4u/status/2131640071124365748"><img src="https://pbs.twimg.com/amplify_video_thumb/2131639715715760128/img/y1-3wQG1PrKBi_sT.jpg" width="260" alt="DaVinci Resolve driven through MCP"></a><br>
+<b><a href="https://x.com/eback_4u/status/2131640071124365748">DaVinci Resolve driven through MCP</a></b><br>
+<sub>A 30-second demo in which the model operates DaVinci Resolve itself through MCP.</sub><br>
 <sub><b>How it was made</b>: DaVinci Resolve · author says: Astra drove DaVinci Resolve through MCP</sub><br>
 <sub><a href="https://x.com/eback_4u">@eback_4u</a> · 72K views · 1.2K likes · Dec 12</sub><br>
 <sub><a href="https://x.com/eback_4u/status/2131640071124365748">Post</a> · <a href="https://video.twimg.com/amplify_video/2131639715715760128/vid/avc1/3840x2160/H00qH0vWMqCPkSsj.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/finnardley/status/2131856696058560600"><img src="https://pbs.twimg.com/amplify_video_thumb/2131854536306200576/img/QwG1UBhb6dlrgblx.jpg" width="260" alt="i just recreated this entire channel with GPT 6.3 Astra this 3D map channel…"></a><br>
-<sub>“i just recreated this entire channel with GPT 6.3 Astra this 3D map channel did 2B+ views and has 2.4M followers now you can EASILY 1-shot it with 1 prompt…”</sub><br>
+<a href="https://x.com/finnardley/status/2131856696058560600"><img src="https://pbs.twimg.com/amplify_video_thumb/2131854536306200576/img/QwG1UBhb6dlrgblx.jpg" width="260" alt="A 3D map channel recreated from one prompt"></a><br>
+<b><a href="https://x.com/finnardley/status/2131856696058560600">A 3D map channel recreated from one prompt</a></b><br>
+<sub><code>▶ Live demo</code></sub><br>
+<sub>A 61-second recreation of a large 3D map video channel; the author says one prompt and $0 on video generation, with a free workflow and skill. Demo linked.</sub><br>
 <sub><b>How it was made</b>: author says: One prompt, $0 on AI video generation</sub><br>
 <sub><a href="https://x.com/finnardley">@finnardley</a> · 92.5K views · 774 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/finnardley/status/2131856696058560600">Post</a> · <a href="https://video.twimg.com/amplify_video/2131854536306200576/vid/avc1/720x1280/_SvIxL-lJX0eEow3.mp4">▶ Watch (MP4)</a> · <a href="https://finnardley.com/kitss">Demo</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/dken_w/status/2131810298994819306"><img src="https://pbs.twimg.com/amplify_video_thumb/2131810188583944192/img/voRqe9TNZ5SiMNzq.jpg" width="260" alt="Tried a similar prompt with 6.3 Astra persistent."></a><br>
-<sub>“Tried a similar prompt with 6.3 Astra persistent. It ran for 3 hr and made this explorable scene in one shot. very impressive”</sub><br>
+<a href="https://x.com/dken_w/status/2131810298994819306"><img src="https://pbs.twimg.com/amplify_video_thumb/2131810188583944192/img/voRqe9TNZ5SiMNzq.jpg" width="260" alt="A three-hour Persistent-mode run from a similar prompt"></a><br>
+<b><a href="https://x.com/dken_w/status/2131810298994819306">A three-hour Persistent-mode run from a similar prompt</a></b><br>
+<sub>A 34-second result from Persistent mode; the author says it ran about 3 hours from a prompt like another post's, in one shot.</sub><br>
 <sub><b>How it was made</b>: author says: Persistent mode, ran 3 hours; Made in one shot</sub><br>
 <sub><a href="https://x.com/dken_w">@dken_w</a> · 35.1K views · 708 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/dken_w/status/2131810298994819306">Post</a> · <a href="https://video.twimg.com/amplify_video/2131810188583944192/vid/avc1/3840x2160/oN86XYDV2g4uhdWs.mp4">▶ Watch (MP4)</a></sub>
@@ -56,66 +64,102 @@
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://x.com/daniel_mac8/status/2131761964707705010"><img src="https://pbs.twimg.com/amplify_video_thumb/2131760086527733760/img/36VzDGANW8O6qEda.jpg" width="260" alt="GPT-6.3 Astra's new 'Persistent Mode' is magical."></a><br>
-<sub>“GPT-6.3 Astra's new 'Persistent Mode' is magical. Pair it with /be-superintelligent to 100x your ambition. I asked Astra to implement Google's Self-Improving…”</sub><br>
+<a href="https://x.com/daniel_mac8/status/2131761964707705010"><img src="https://pbs.twimg.com/amplify_video_thumb/2131760086527733760/img/36VzDGANW8O6qEda.jpg" width="260" alt="Persistent Mode adding self-improving memory to agents"></a><br>
+<b><a href="https://x.com/daniel_mac8/status/2131761964707705010">Persistent Mode adding self-improving memory to agents</a></b><br>
+<sub>An 8-second demo of Persistent Mode being given the task of adding self-improving memory across all of the author's agents.</sub><br>
 <sub><b>How it was made</b>: author says: Task: add self-improving memory across all agents</sub><br>
 <sub><a href="https://x.com/daniel_mac8">@daniel_mac8</a> · 54.2K views · 603 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/daniel_mac8/status/2131761964707705010">Post</a> · <a href="https://video.twimg.com/amplify_video/2131760086527733760/vid/avc1/1200x1200/iwtL42u0kh8-bnB7.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/OpenAIDevs/status/2131467829304320247"><img src="https://pbs.twimg.com/media/HZR_MAia4AAVZ_z.jpg" width="260" alt="With the new persistent mode in Codex and the API, set a deadline or let…"></a><br>
-<sub>“With the new persistent mode in Codex and the API, set a deadline or let GPT-6.3 Astra work uninterrupted until the task is done. Use it to migrate a large…”</sub><br>
-<sub><a href="https://x.com/OpenAIDevs">@OpenAIDevs</a> · 90.7K views · 736 likes · Dec 11</sub><br>
-<sub><a href="https://x.com/OpenAIDevs/status/2131467829304320247">Post</a> · <a href="https://video.twimg.com/amplify_video/2131467809473667072/vid/avc1/1920x1080/iHIb-APBUmnszUno.mp4?tag=16">▶ Watch (MP4)</a> · <a href="https://openai.com/index/introducing-gpt-6-3-astra">Demo</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/robocurve/status/2131789585038676179"><img src="https://pbs.twimg.com/media/HZWjcHFbIAA0qqA.jpg" width="260" alt="GPT-6.3 Astra (Codex) is the first model to score above zero on Six Easy Tasks…"></a><br>
-<sub>“GPT-6.3 Astra (Codex) is the first model to score above zero on Six Easy Tasks (SET), scoring 1.7% (95% CI: 0.5%, 5.9%) across 120 trials. Both successes were…”</sub><br>
+<a href="https://x.com/robocurve/status/2131789585038676179"><img src="https://pbs.twimg.com/media/HZWjcHFbIAA0qqA.jpg" width="260" alt="First model to score above zero on Six Easy Tasks"></a><br>
+<b><a href="https://x.com/robocurve/status/2131789585038676179">First model to score above zero on Six Easy Tasks</a></b><br>
+<sub>A benchmark result: through Codex, 1.7% on Six Easy Tasks (SET) across 120 trials, two successes; the author says it is the first model above zero.</sub><br>
 <sub><b>How it was made</b>: Codex · author says: 120 trials, two successes</sub><br>
 <sub><a href="https://x.com/robocurve">@robocurve</a> · 64K views · 460 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/robocurve/status/2131789585038676179">Post</a> · <a href="https://video.twimg.com/amplify_video/2131789011970887680/vid/avc1/1920x1080/Me6Yx_7ZcmeC7MSH.mp4">▶ Watch (MP4)</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
-<a href="https://x.com/abxxai/status/2131760151069933870"><img src="https://pbs.twimg.com/amplify_video_thumb/2131760056735830017/img/SCZNPj481EdsnBbA.jpg" width="260" alt="GPT 6.3 Astra and Seedance 2.5 are getting scary good at anime workflow +…"></a><br>
-<sub>“GPT 6.3 Astra and Seedance 2.5 are getting scary good at anime workflow + prompts below 👇”</sub><br>
+<a href="https://x.com/abxxai/status/2131760151069933870"><img src="https://pbs.twimg.com/amplify_video_thumb/2131760056735830017/img/SCZNPj481EdsnBbA.jpg" width="260" alt="An anime workflow with Astra and Seedance 2.5"></a><br>
+<b><a href="https://x.com/abxxai/status/2131760151069933870">An anime workflow with Astra and Seedance 2.5</a></b><br>
+<sub>A 45-second anime clip made with Astra and Seedance 2.5 together, with the prompts shared in the thread.</sub><br>
 <sub><b>How it was made</b>: Seedance 2.5 · author says: Made with Astra and Seedance 2.5 together</sub><br>
 <sub><a href="https://x.com/abxxai">@abxxai</a> · 49.8K views · 440 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/abxxai/status/2131760151069933870">Post</a> · <a href="https://video.twimg.com/amplify_video/2131760056735830017/vid/avc1/1920x1080/QZkbT8EtBwvnk5_7.mp4?tag=16">▶ Watch (MP4)</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
-<a href="https://x.com/ForwardEditor/status/2131506886113427584"><img src="https://pbs.twimg.com/amplify_video_thumb/2131506281412210688/img/rWdPLI4Fqe1zgG7K.jpg" width="260" alt="GPT-6.3 Astra in DaVinci via MCP."></a><br>
-<sub>“GPT-6.3 Astra in DaVinci via MCP.”</sub><br>
+<a href="https://x.com/IsaacSin12/status/2131894276992971261"><img src="https://pbs.twimg.com/amplify_video_thumb/2131681559770284032/img/px9bnJqca0yIW3iv.jpg" width="260" alt="A robot uncapping a water bottle"></a><br>
+<b><a href="https://x.com/IsaacSin12/status/2131894276992971261">A robot uncapping a water bottle</a></b><br>
+<sub>A 30-second clip in which the author says the model got a robot to uncap a water bottle on its arms, zero-shot on the first try.</sub><br>
+<sub><b>How it was made</b>: author says: Zero-shot, first try</sub><br>
+<sub><a href="https://x.com/IsaacSin12">@IsaacSin12</a> · 31.2K views · 471 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/IsaacSin12/status/2131894276992971261">Post</a> · <a href="https://video.twimg.com/amplify_video/2131681559770284032/vid/avc1/1920x1080/7Ux0OEo1zQrc8l07.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/ForwardEditor/status/2131506886113427584"><img src="https://pbs.twimg.com/amplify_video_thumb/2131506281412210688/img/rWdPLI4Fqe1zgG7K.jpg" width="260" alt="The model editing in DaVinci Resolve via MCP"></a><br>
+<b><a href="https://x.com/ForwardEditor/status/2131506886113427584">The model editing in DaVinci Resolve via MCP</a></b><br>
+<sub>A 44-second demo of the model working inside DaVinci Resolve through MCP.</sub><br>
 <sub><b>How it was made</b>: DaVinci Resolve · author says: Worked in DaVinci via MCP</sub><br>
 <sub><a href="https://x.com/ForwardEditor">@ForwardEditor</a> · 104K views · 1.4K likes · Dec 11</sub><br>
 <sub><a href="https://x.com/ForwardEditor/status/2131506886113427584">Post</a> · <a href="https://video.twimg.com/amplify_video/2131506281412210688/vid/avc1/1920x1080/e46A6FcZ9qFyZRQ0.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/irinatoxi/status/2131683537866600706"><img src="https://pbs.twimg.com/amplify_video_thumb/2131681550391504897/img/TSbcLL8X3w_Oqmt4.jpg" width="260" alt="Three GPT-6.3 Astra agents just simulated the work of an entire engineering…"></a><br>
-<sub>“Three GPT-6.3 Astra agents just simulated the work of an entire engineering team. Engineers might want to pay attention. Working across mechanical design…”</sub><br>
-<sub><b>How it was made</b>: author says: Three agents across mechanics, magnetics, control</sub><br>
-<sub><a href="https://x.com/irinatoxi">@irinatoxi</a> · 24.5K views · 404 likes · Dec 12</sub><br>
-<sub><a href="https://x.com/irinatoxi/status/2131683537866600706">Post</a> · <a href="https://video.twimg.com/amplify_video/2131681550391504897/vid/avc1/2152x1080/YC9QvBi3s6N425Eb.mp4">▶ Watch (MP4)</a></sub>
+<a href="https://x.com/Curr_Robotics/status/2131779023445594551"><img src="https://pbs.twimg.com/amplify_video_thumb/2131775826656145408/img/16fceU8pGl58KDqc.jpg" width="260" alt="Real humanoids and dexterous hands, Astra vs 6.2 Astra"></a><br>
+<b><a href="https://x.com/Curr_Robotics/status/2131779023445594551">Real humanoids and dexterous hands, Astra vs 6.2 Astra</a></b><br>
+<sub>A 149-second robotics test on real humanoids and dexterous hands; the author cites over 1,000 scored real-world trials against the earlier model.</sub><br>
+<sub><b>How it was made</b>: vs GPT-6.2 Astra · author says: Over 1,000 scored real-world trials</sub><br>
+<sub><a href="https://x.com/Curr_Robotics">@Curr_Robotics</a> · 47K views · 450 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/Curr_Robotics/status/2131779023445594551">Post</a> · <a href="https://video.twimg.com/amplify_video/2131775826656145408/vid/avc1/1920x1080/AWCtNmB0QT1uiJI6.mp4">▶ Watch (MP4)</a></sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://x.com/justalexoki/status/2131915514624549293"><img src="https://pbs.twimg.com/amplify_video_thumb/2131914500768972800/img/wAw0BcdN6ZhvEd7o.jpg" width="260" alt="ok i asked gpt 6.3 to compile all the clips of xQc vs AI and it gave me this…"></a><br>
-<sub>“ok i asked gpt 6.3 to compile all the clips of xQc vs AI and it gave me this lmao &quot;90 handpicked moments across 13 chapters. Full meltdowns, ridiculous…”</sub><br>
+<a href="https://x.com/_hansonw/status/2131932917278654816"><img src="https://pbs.twimg.com/amplify_video_thumb/2131931866307670016/img/4KLEHLOe62EyEHCc.jpg" width="260" alt="Working out how far to lower the blinds"></a><br>
+<b><a href="https://x.com/_hansonw/status/2131932917278654816">Working out how far to lower the blinds</a></b><br>
+<sub>A 17-second demo in which the model is given an address, a LiDAR scan of a room and seven photos to work out how far to lower the blinds.</sub><br>
+<sub><b>How it was made</b>: author says: Given address, LiDAR room scan, seven photos</sub><br>
+<sub><a href="https://x.com/_hansonw">@_hansonw</a> · 36.7K views · 572 likes · Dec 13</sub><br>
+<sub><a href="https://x.com/_hansonw/status/2131932917278654816">Post</a> · <a href="https://video.twimg.com/amplify_video/2131931866307670016/vid/avc1/1200x1200/pRcEIjuuLBteFH7L.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/irinatoxi/status/2131683537866600706"><img src="https://pbs.twimg.com/amplify_video_thumb/2131681550391504897/img/TSbcLL8X3w_Oqmt4.jpg" width="260" alt="Three agents simulating an engineering team"></a><br>
+<b><a href="https://x.com/irinatoxi/status/2131683537866600706">Three agents simulating an engineering team</a></b><br>
+<sub>A 64-second demo in which three agents cover mechanics, magnetics and control to simulate the work of a whole engineering team.</sub><br>
+<sub><b>How it was made</b>: author says: Three agents across mechanics, magnetics, control</sub><br>
+<sub><a href="https://x.com/irinatoxi">@irinatoxi</a> · 24.5K views · 404 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/irinatoxi/status/2131683537866600706">Post</a> · <a href="https://video.twimg.com/amplify_video/2131681550391504897/vid/avc1/2152x1080/YC9QvBi3s6N425Eb.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/justalexoki/status/2131915514624549293"><img src="https://pbs.twimg.com/amplify_video_thumb/2131914500768972800/img/wAw0BcdN6ZhvEd7o.jpg" width="260" alt="A compilation of xQc vs AI clips in 13 chapters"></a><br>
+<b><a href="https://x.com/justalexoki/status/2131915514624549293">A compilation of xQc vs AI clips in 13 chapters</a></b><br>
+<sub>A 21-minute compilation the model assembled from xQc-versus-AI clips: 90 handpicked moments across 13 chapters, per the post.</sub><br>
 <sub><a href="https://x.com/justalexoki">@justalexoki</a> · 12.9K views · 413 likes · Dec 13</sub><br>
 <sub><a href="https://x.com/justalexoki/status/2131915514624549293">Post</a> · <a href="https://video.twimg.com/amplify_video/2131914500768972800/vid/avc1/1920x1080/Ksssf7ZAVwqMLBPE.mp4">▶ Watch (MP4)</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
-<a href="https://x.com/talkaboutdesign/status/2131915898340421743"><img src="https://pbs.twimg.com/amplify_video_thumb/2131914087156039680/img/I4lZpqPa-ASOcR3g.jpg" width="260" alt="One prompt, ~2 hours of multi-agent work with GPT 6.3 Astra."></a><br>
-<sub>“One prompt, ~2 hours of multi-agent work with GPT 6.3 Astra. You pick any point in the world and can walk, bike, drive, or fly a plane there. Real roads, real…”</sub><br>
+<a href="https://x.com/gofelixpy/status/2132050455282974891"><img src="https://pbs.twimg.com/amplify_video_thumb/2132041318511861760/img/tkNX_3Z6V65XkjSo.jpg" width="260" alt="A 28-hour autonomous run adding buildings overnight"></a><br>
+<b><a href="https://x.com/gofelixpy/status/2132050455282974891">A 28-hour autonomous run adding buildings overnight</a></b><br>
+<sub>A 29-second preview of a run the author says lasted over 28 hours, with the model adding buildings and landmarks overnight on its own, about 90% done.</sub><br>
+<sub><b>How it was made</b>: author says: Ran over 28 hours straight; Added buildings and landmarks overnight on its own; About 90% done when preview was recorded</sub><br>
+<sub><a href="https://x.com/gofelixpy">@gofelixpy</a> · 17.4K views · 370 likes · Dec 13</sub><br>
+<sub><a href="https://x.com/gofelixpy/status/2132050455282974891">Post</a> · <a href="https://video.twimg.com/amplify_video/2132041318511861760/vid/avc1/1920x1080/NLDNFd4g9Yb33kdo.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/talkaboutdesign/status/2131915898340421743"><img src="https://pbs.twimg.com/amplify_video_thumb/2131914087156039680/img/I4lZpqPa-ASOcR3g.jpg" width="260" alt="About two hours of multi-agent work on map data"></a><br>
+<b><a href="https://x.com/talkaboutdesign/status/2131915898340421743">About two hours of multi-agent work on map data</a></b><br>
+<sub>A 100-second result from one prompt and about 2 hours of multi-agent work, using OpenStreetMap and OpenFreeMap; the post doesn't state the product.</sub><br>
 <sub><b>How it was made</b>: OpenStreetMap, OpenFreeMap · author says: One prompt, about 2 hours of multi-agent work; Uses OpenStreetMap and OpenFreeMap</sub><br>
 <sub><a href="https://x.com/talkaboutdesign">@talkaboutdesign</a> · 17.3K views · 312 likes · Dec 13</sub><br>
 <sub><a href="https://x.com/talkaboutdesign/status/2131915898340421743">Post</a> · <a href="https://video.twimg.com/amplify_video/2131914087156039680/vid/avc1/2932x1954/aes7aG-3O0g2Ce_W.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/LumenGameDev/status/2131753865142022325"><img src="https://pbs.twimg.com/amplify_video_thumb/2131752105434337281/img/ZD-Kw0KByLb9qK8c.jpg" width="260" alt="GPT-6.3 AstraのPersistent Modeで探索マップの制作に挑戦🔥 今回は単にマップを作らせるのではなく、理想のビジュアルを提示し、それを…"></a><br>
-<sub>“GPT-6.3 AstraのPersistent Modeで探索マップの制作に挑戦🔥 今回は単にマップを作らせるのではなく、理想のビジュアルを提示し、それを実現するための制作方式そのものを探索させました。”</sub><br>
+<a href="https://x.com/LumenGameDev/status/2131753865142022325"><img src="https://pbs.twimg.com/amplify_video_thumb/2131752105434337281/img/ZD-Kw0KByLb9qK8c.jpg" width="260" alt="An exploration map built in Persistent Mode"></a><br>
+<b><a href="https://x.com/LumenGameDev/status/2131753865142022325">An exploration map built in Persistent Mode</a></b><br>
+<sub>A Unity map made in Codex; the author gave a diorama image as the target and let the model find how to build it, over about 3 hours.</sub><br>
 <sub><b>How it was made</b>: Codex, Unity · author says: Used Persistent Mode; About 3 hours of trial and refinement; Given a target diorama image as reference</sub><br>
 <sub><a href="https://x.com/LumenGameDev">@LumenGameDev</a> · 10.7K views · 207 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/LumenGameDev/status/2131753865142022325">Post</a> · <a href="https://video.twimg.com/amplify_video/2131752105434337281/vid/avc1/1920x1080/GHEMk5-3G4ENcrvL.mp4">▶ Watch (MP4)</a></sub>
@@ -123,21 +167,25 @@
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://x.com/adamdotnew/status/2131552297465581998"><img src="https://pbs.twimg.com/amplify_video_thumb/2131550707866275840/img/5ad7CAcINVBVuBZL.jpg" width="260" alt="GPT-6.3 Astra is the new SOTA at physical engineering."></a><br>
-<sub>“GPT-6.3 Astra is the new SOTA at physical engineering. The first model to seamlessly unify mechanical, electrical, and simulation workflows.”</sub><br>
+<a href="https://x.com/adamdotnew/status/2131552297465581998"><img src="https://pbs.twimg.com/amplify_video_thumb/2131550707866275840/img/5ad7CAcINVBVuBZL.jpg" width="260" alt="A physical engineering claim with a short clip"></a><br>
+<b><a href="https://x.com/adamdotnew/status/2131552297465581998">A physical engineering claim with a short clip</a></b><br>
+<sub>A 17-second clip with the author's claim that GPT-6.3 Astra leads at physical engineering; the post doesn't say what the clip shows.</sub><br>
 <sub><a href="https://x.com/adamdotnew">@adamdotnew</a> · 116K views · 1.9K likes · Dec 12</sub><br>
 <sub><a href="https://x.com/adamdotnew/status/2131552297465581998">Post</a> · <a href="https://video.twimg.com/amplify_video/2131550707866275840/vid/avc1/3370x2160/IkXcAElnt-P_Ekqd.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/misakagogogo/status/2131961229275197692"><img src="https://pbs.twimg.com/amplify_video_thumb/2131961162371862528/img/LCMY9mcaNwoXNLl8.jpg" width="260" alt="Same 15° head turn."></a><br>
-<sub>“Same 15° head turn. Look at the difference. 👀 GPT-6.3 Astra rebuilt Yuhe-chan’s Live2D head rig end-to-end in Persistent Mode. Better facial perspective…”</sub><br>
+<a href="https://x.com/misakagogogo/status/2131961229275197692"><img src="https://pbs.twimg.com/amplify_video_thumb/2131961162371862528/img/LCMY9mcaNwoXNLl8.jpg" width="260" alt="A Live2D head rig rebuilt end to end"></a><br>
+<b><a href="https://x.com/misakagogogo/status/2131961229275197692">A Live2D head rig rebuilt end to end</a></b><br>
+<sub><code>💻 Code</code></sub><br>
+<sub>GPT-6.3 Astra rebuilds the Live2D head rig of Yuhe-chan from start to finish in Persistent Mode; the code is linked.</sub><br>
 <sub><b>How it was made</b>: author says: Rebuilt end-to-end in Persistent Mode</sub><br>
 <sub><a href="https://x.com/misakagogogo">@misakagogogo</a> · 15K views · 222 likes · Dec 13</sub><br>
 <sub><a href="https://x.com/misakagogogo/status/2131961229275197692">Post</a> · <a href="https://video.twimg.com/amplify_video/2131961162371862528/vid/avc1/1920x1080/vyIDTBOrOu6LkbR3.mp4">▶ Watch (MP4)</a> · <a href="https://github.com/Misakago/langcore-live2d-studio">Code</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/AiCanvas88957/status/2131988652452438090"><img src="https://pbs.twimg.com/amplify_video_thumb/2131987742200377344/img/yBvIuC4mrCKVD9Uj.jpg" width="260" alt="BFDI IS COOKED 💀 I made this BFDIA styled animation with GPT-6.3 Astra (low)…"></a><br>
-<sub>“BFDI IS COOKED 💀 I made this BFDIA styled animation with GPT-6.3 Astra (low) in my animation software that has an MCP to allow AI Agents to animate in it…”</sub><br>
+<a href="https://x.com/AiCanvas88957/status/2131988652452438090"><img src="https://pbs.twimg.com/amplify_video_thumb/2131987742200377344/img/yBvIuC4mrCKVD9Uj.jpg" width="260" alt="A BFDIA-style animation via RustMotion"></a><br>
+<b><a href="https://x.com/AiCanvas88957/status/2131988652452438090">A BFDIA-style animation via RustMotion</a></b><br>
+<sub>A 14-second BFDIA-style animation made by GPT-6.3 Astra on low effort through the MCP of the author's RustMotion software; the author says one shot.</sub><br>
 <sub><b>How it was made</b>: RustMotion · author says: Astra on the low setting; Animated through RustMotion's MCP; One-shotted</sub><br>
 <sub><a href="https://x.com/AiCanvas88957">@AiCanvas88957</a> · 15.2K views · 164 likes · Dec 13</sub><br>
 <sub><a href="https://x.com/AiCanvas88957/status/2131988652452438090">Post</a> · <a href="https://video.twimg.com/amplify_video/2131987742200377344/vid/avc1/1920x1080/c8_w4x6uaMK2_Bn1.mp4">▶ Watch (MP4)</a></sub>
@@ -145,158 +193,157 @@
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://x.com/jaron_michal/status/2132064139136696623"><img src="https://pbs.twimg.com/amplify_video_thumb/2132063687716302848/img/CxIgDweIdhoIJDaX.jpg" width="260" alt="🤖GPT-6.3 ASTRA od OpenAI jest niesamowity!"></a><br>
-<sub>“🤖GPT-6.3 ASTRA od OpenAI jest niesamowity! 🤯 Poprosiłem ChatGPT o film z lotu sokoła nad lubelskim Starym Miastem. 🦅 Agent pozyskał zdjęcia i dane…”</sub><br>
+<a href="https://x.com/jaron_michal/status/2132064139136696623"><img src="https://pbs.twimg.com/amplify_video_thumb/2132063687716302848/img/CxIgDweIdhoIJDaX.jpg" width="260" alt="An agent that gathered photos and wrote its own renderer"></a><br>
+<b><a href="https://x.com/jaron_michal/status/2132064139136696623">An agent that gathered photos and wrote its own renderer</a></b><br>
+<sub>A 52-second demo in which the agent gathered photos and survey data and wrote its own renderer, according to the author.</sub><br>
 <sub><b>How it was made</b>: author says: Agent gathered photos and survey data; Wrote its own renderer</sub><br>
 <sub><a href="https://x.com/jaron_michal">@jaron_michal</a> · 29.9K views · 186 likes · Dec 13</sub><br>
 <sub><a href="https://x.com/jaron_michal/status/2132064139136696623">Post</a> · <a href="https://video.twimg.com/amplify_video/2132063687716302848/vid/avc1/1920x1080/WEBQuDHKhZ92qHXe.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/lucent0x/status/2131865004224000268"><img src="https://pbs.twimg.com/amplify_video_thumb/2131864969138581504/img/fBqaTyiEPRg2Y0Lc.jpg" width="260" alt="Holy shit... GPT-6.3 Astra just took code-generated video to a completely new…"></a><br>
-<sub>“Holy shit... GPT-6.3 Astra just took code-generated video to a completely new level. This entire F1 race is code. full workflow below”</sub><br>
-<sub><b>How it was made</b>: author says: The entire race is code</sub><br>
-<sub><a href="https://x.com/lucent0x">@lucent0x</a> · 38.7K views · 131 likes · Dec 12</sub><br>
-<sub><a href="https://x.com/lucent0x/status/2131865004224000268">Post</a> · <a href="https://video.twimg.com/amplify_video/2131864969138581504/vid/avc1/848x464/kT_UwC_UhuhDWwTS.mp4">▶ Watch (MP4)</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/tripoai/status/2131692613615132984"><img src="https://pbs.twimg.com/amplify_video_thumb/2131692115621294080/img/H1hy0QHDiAIE3lGy.jpg" width="260" alt="Testing a new workflow with GPT-6.3 Astra and Tripo 3.5 Preview to build a…"></a><br>
-<sub>“Testing a new workflow with GPT-6.3 Astra and Tripo 3.5 Preview to build a Dune-inspired city. Astra built the layout, ran a self-check, and handed it over…”</sub><br>
-<sub><b>How it was made</b>: Tripo, Blender · author says: Astra built the layout and self-checked; Landmarks rebuilt in Tripo, finished in Blender</sub><br>
-<sub><a href="https://x.com/tripoai">@tripoai</a> · 7.5K views · 147 likes · Dec 12</sub><br>
-<sub><a href="https://x.com/tripoai/status/2131692613615132984">Post</a> · <a href="https://video.twimg.com/amplify_video/2131692115621294080/vid/avc1/1920x1080/LEydyjOhaOQ739rV.mp4">▶ Watch (MP4)</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://x.com/clairevo/status/2131469198539059576"><img src="https://pbs.twimg.com/amplify_video_thumb/2131469059309080576/img/upoNlR7P3PTaiq-F.jpg" width="260" alt="NEWS FLASH: I’m back on Codex after a brief but painful breakup 💔 GPT-6.3…"></a><br>
-<sub>“NEWS FLASH: I’m back on Codex after a brief but painful breakup 💔 GPT-6.3 Astra + Persistent mode is SO good i found myself → Deleting 250k lines of code →…”</sub><br>
+<a href="https://x.com/clairevo/status/2131469198539059576"><img src="https://pbs.twimg.com/amplify_video_thumb/2131469059309080576/img/upoNlR7P3PTaiq-F.jpg" width="260" alt="Back on Codex with Persistent Mode"></a><br>
+<b><a href="https://x.com/clairevo/status/2131469198539059576">Back on Codex with Persistent Mode</a></b><br>
+<sub>A 73-second demo and personal account: with Astra and Persistent Mode the author deleted 250k lines of code and ran code-based movie studios for 24 hours or more.</sub><br>
+<sub><b>How it was made</b>: Codex</sub><br>
 <sub><a href="https://x.com/clairevo">@clairevo</a> · 17.8K views · 199 likes · Dec 11</sub><br>
 <sub><a href="https://x.com/clairevo/status/2131469198539059576">Post</a> · <a href="https://video.twimg.com/amplify_video/2131469059309080576/vid/avc1/1920x1080/_cD1gqzAJE44Wzx5.mp4">▶ Watch (MP4)</a> · <a href="https://youtu.be/L5Hz5RimWWY">Demo</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/Leviwoyun/status/2131649573152330105"><img src="https://pbs.twimg.com/amplify_video_thumb/2131648299912560640/img/8ZJNU6bCOuV9pwsw.jpg" width="260" alt="🤩WoW,这思路太棒了,全程没开 AE、没开剪映 把一段原始舞蹈视频 + 一条参考风格丢给 GPT-6.3 Astra,只花 5 分钟(2%…"></a><br>
-<sub>“🤩WoW,这思路太棒了,全程没开 AE、没开剪映 把一段原始舞蹈视频 + 一条参考风格丢给 GPT-6.3 Astra,只花 5 分钟(2% pro额度)一次直出: Astra 自己听歌+看舞步,抠图 实测跑通的 4 步零剪辑工作流,教程放评论区,直接拿去抄作业 👇”</sub><br>
-<sub><b>How it was made</b>: author says: 5 minutes, 2% of Pro quota, one pass; No After Effects or Jianying used; Input: raw dance video plus a style reference</sub><br>
-<sub><a href="https://x.com/Leviwoyun">@Leviwoyun</a> · 19.5K views · 134 likes · Dec 12</sub><br>
-<sub><a href="https://x.com/Leviwoyun/status/2131649573152330105">Post</a> · <a href="https://video.twimg.com/amplify_video/2131648299912560640/vid/avc1/1920x1080/pIIN-gqTM8PtzcZV.mp4">▶ Watch (MP4)</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/cat2045535/status/2131772838302671159"><img src="https://pbs.twimg.com/amplify_video_thumb/2131772680747831297/img/-HUZMVDI5F3XlioM.jpg" width="260" alt="GPT-6.3 Astra is one hell of a robotics upgrade."></a><br>
-<sub>“GPT-6.3 Astra is one hell of a robotics upgrade. Over 2x faster than 6.2, full-task success jumping from 45.6% to 67.8%. We gave it a robotic hand. It screwed…”</sub><br>
-<sub><i>Shared by @cat2045535; someone else made it.</i></sub><br>
-<sub><a href="https://x.com/cat2045535">@cat2045535</a> · 8.7K views · 150 likes · Dec 12</sub><br>
-<sub><a href="https://x.com/cat2045535/status/2131772838302671159">Post</a> · <a href="https://video.twimg.com/amplify_video/2131772680747831297/vid/avc1/1280x720/35EknNcdBvfMllbt.mp4?tag=14">▶ Watch (MP4)</a></sub>
+<a href="https://x.com/UFO2002616/status/2131494081184567652"><img src="https://pbs.twimg.com/amplify_video_thumb/2131494024603484160/img/fS-u7B7DEpodKetq.jpg" width="260" alt="Astra painting London streets in Paint"></a><br>
+<b><a href="https://x.com/UFO2002616/status/2131494081184567652">Astra painting London streets in Paint</a></b><br>
+<sub>The model drives the mouse to draw London streets in Windows Paint; the author says it took thirty-some minutes, sped up 6.5 times in the video.</sub><br>
+<sub><b>How it was made</b>: Microsoft Paint · author says: Drew in Windows Paint by controlling the mouse; Thirty-some minutes in total</sub><br>
+<sub><a href="https://x.com/UFO2002616">@UFO2002616</a> · 60.8K views · 555 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/UFO2002616/status/2131494081184567652">Post</a> · <a href="https://video.twimg.com/amplify_video/2131494024603484160/vid/avc1/1920x1080/PqUEA-9phiv8bciY.mp4">▶ Watch (MP4)</a></sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://x.com/reach_vb/status/2131819093120471546"><img src="https://pbs.twimg.com/amplify_video_thumb/2131813106032521216/img/TkWVDlImxw1zDZ00.jpg" width="260" alt="had so much fun stitching and editing this launch video together with…"></a><br>
-<sub>“had so much fun stitching and editing this launch video together with @danielfradin and the team! using Codex, Astra wrote Python scripts to align shots with…”</sub><br>
-<sub><b>How it was made</b>: Codex, OpenCV, Bandit v2, FFmpeg · author says: Launch edit: Astra in Codex aligned shots with OpenCV; Sound effects isolated with Bandit v2; Subagents verified and refined each cut</sub><br>
+<a href="https://x.com/cat2045535/status/2131772838302671159"><img src="https://pbs.twimg.com/amplify_video_thumb/2131772680747831297/img/-HUZMVDI5F3XlioM.jpg" width="260" alt="A robotics demo shared from another account"></a><br>
+<b><a href="https://x.com/cat2045535/status/2131772838302671159">A robotics demo shared from another account</a></b><br>
+<sub>A 19-second robotics clip that someone else made; the post says only that the model is a big robotics upgrade.</sub><br>
+<sub><i>Shared by @cat2045535; someone else made it.</i></sub><br>
+<sub><a href="https://x.com/cat2045535">@cat2045535</a> · 8.7K views · 150 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/cat2045535/status/2131772838302671159">Post</a> · <a href="https://video.twimg.com/amplify_video/2131772680747831297/vid/avc1/1280x720/35EknNcdBvfMllbt.mp4?tag=14">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/reach_vb/status/2131819093120471546"><img src="https://pbs.twimg.com/amplify_video_thumb/2131813106032521216/img/TkWVDlImxw1zDZ00.jpg" width="260" alt="A launch edit cut with Codex and OpenCV"></a><br>
+<b><a href="https://x.com/reach_vb/status/2131819093120471546">A launch edit cut with Codex and OpenCV</a></b><br>
+<sub>A launch video where Astra in Codex aligned shots with OpenCV, isolated sound effects with Bandit v2, and subagents checked each cut.</sub><br>
+<sub><b>How it was made</b>: Codex, OpenCV, Bandit v2, FFmpeg, Python · author says: Launch edit: Astra in Codex aligned shots with OpenCV; Sound effects isolated with Bandit v2; Subagents verified and refined each cut</sub><br>
 <sub><a href="https://x.com/reach_vb">@reach_vb</a> · 18.8K views · 131 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/reach_vb/status/2131819093120471546">Post</a> · <a href="https://video.twimg.com/amplify_video/2131813106032521216/vid/avc1/1920x1080/QDa1KbOBIuBJ86Os.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/AgentMsgr/status/2131949496934314048"><img src="https://pbs.twimg.com/amplify_video_thumb/2131945622454308864/img/YjPRNE-Iyu8FrM8q.jpg" width="260" alt="INCREDIBLE! We put FOUR Meta Muse agents to work with GPT-Astra 6.3 We gave…"></a><br>
-<sub>“INCREDIBLE! We put FOUR Meta Muse agents to work with GPT-Astra 6.3 We gave them one job: find out what users are saying about the new model. 5 minutes later…”</sub><br>
+<a href="https://x.com/078sky/status/2131511120481460427"><img src="https://pbs.twimg.com/amplify_video_thumb/2131509958902484992/img/_hjPpWTI5eEQvZRb.jpg" width="260" alt="A blind read of 15 cardiac MRI studies"></a><br>
+<b><a href="https://x.com/078sky/status/2131511120481460427">A blind read of 15 cardiac MRI studies</a></b><br>
+<sub>From one prompt, the model downloaded 15 cardiac MRI studies, hid the labels, sealed an answer key, watched the videos, graded itself and rendered this video.</sub><br>
+<sub><b>How it was made</b>: author says: A single prompt</sub><br>
+<sub><a href="https://x.com/078sky">@078sky</a> · 36.3K views · 487 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/078sky/status/2131511120481460427">Post</a> · <a href="https://video.twimg.com/amplify_video/2131509958902484992/vid/avc1/1920x1080/WfkI1WMPEb1TAeio.mp4">▶ Watch (MP4)</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/AgentMsgr/status/2131949496934314048"><img src="https://pbs.twimg.com/amplify_video_thumb/2131945622454308864/img/YjPRNE-Iyu8FrM8q.jpg" width="260" alt="Four agents reading user reactions to the model"></a><br>
+<b><a href="https://x.com/AgentMsgr/status/2131949496934314048">Four agents reading user reactions to the model</a></b><br>
+<sub>In a 54-second demo, four Meta Muse agents using Astra read 316 posts in 5 minutes to find what users say about the model.</sub><br>
 <sub><b>How it was made</b>: AgentMsgr · author says: Four Meta Muse agents read 316 posts in 5 minutes</sub><br>
 <sub><a href="https://x.com/AgentMsgr">@AgentMsgr</a> · 14.7K views · 135 likes · Dec 13</sub><br>
 <sub><a href="https://x.com/AgentMsgr/status/2131949496934314048">Post</a> · <a href="https://video.twimg.com/amplify_video/2131945622454308864/vid/avc1/1080x1350/fTOJZgloePSH7-Jh.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/testingcatalog/status/2131549128211513574"><img src="https://pbs.twimg.com/amplify_video_thumb/2131548984187510785/img/XyL5KCksjouklJyb.jpg" width="260" alt="My X is full of GPT 6.3 Astra 🤯 I am testing a Persistent mode at this moment."></a><br>
-<sub>“My X is full of GPT 6.3 Astra 🤯 I am testing a Persistent mode at this moment. Got Pro and gave it a task to make TestingCatalog blog x1000 times better by…”</sub><br>
+<a href="https://x.com/testingcatalog/status/2131549128211513574"><img src="https://pbs.twimg.com/amplify_video_thumb/2131548984187510785/img/XyL5KCksjouklJyb.jpg" width="260" alt="A first test of Persistent Mode"></a><br>
+<b><a href="https://x.com/testingcatalog/status/2131549128211513574">A first test of Persistent Mode</a></b><br>
+<sub>An 8-second clip from a test of Persistent Mode; the post doesn't say what was built.</sub><br>
 <sub><b>How it was made</b>: author says: Ran in Persistent mode</sub><br>
 <sub><a href="https://x.com/testingcatalog">@testingcatalog</a> · 21.1K views · 330 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/testingcatalog/status/2131549128211513574">Post</a> · <a href="https://video.twimg.com/amplify_video/2131548984187510785/vid/avc1/3486x2160/dbresoNo-5wWiUQi.mp4">▶ Watch (MP4)</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
-<a href="https://x.com/Layton_Gott/status/2131790647367786527"><img src="https://pbs.twimg.com/amplify_video_thumb/2131789511843524608/img/e5_WEkRH7O_J2Mkk.jpg" width="260" alt="I asked GPT-6.3 Astra to recreate the White House in Blender."></a><br>
-<sub>“I asked GPT-6.3 Astra to recreate the White House in Blender. 4 hours of work using its new Persistent mode. The architecture, interiors, furniture, lighting…”</sub><br>
-<sub><b>How it was made</b>: Blender · author says: 4 hours in Persistent mode</sub><br>
-<sub><a href="https://x.com/Layton_Gott">@Layton_Gott</a> · 8.9K views · 111 likes · Dec 12</sub><br>
-<sub><a href="https://x.com/Layton_Gott/status/2131790647367786527">Post</a> · <a href="https://video.twimg.com/amplify_video/2131789511843524608/vid/avc1/1920x804/qf7iM6_p2B-0M-2Y.mp4">▶ Watch (MP4)</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/RezAIT00/status/2131765093293576291"><img src="https://pbs.twimg.com/amplify_video_thumb/2131764370459738112/img/RxGW7PM5A2FKkVWk.jpg" width="260" alt="🚨GPT 6.3 Astra is a FREAK of Nature."></a><br>
-<sub>“🚨GPT 6.3 Astra is a FREAK of Nature. This is World Slices XXL. I gave Astra 31 subagents, all on fast, to burn through my usage thanks @thsottiaux for the…”</sub><br>
+<a href="https://x.com/RezAIT00/status/2131765093293576291"><img src="https://pbs.twimg.com/amplify_video_thumb/2131764370459738112/img/RxGW7PM5A2FKkVWk.jpg" width="260" alt="31 subagents working for two hours"></a><br>
+<b><a href="https://x.com/RezAIT00/status/2131765093293576291">31 subagents working for two hours</a></b><br>
+<sub>A 3-minute project that the author says used 31 subagents on fast, took 2 hours and about $970 of tokens; the post doesn't say what was built.</sub><br>
 <sub><b>How it was made</b>: author says: 31 subagents, all on fast; Made in 2 hours; About $970 worth of tokens</sub><br>
 <sub><a href="https://x.com/RezAIT00">@RezAIT00</a> · 3.3K views · 115 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/RezAIT00/status/2131765093293576291">Post</a> · <a href="https://video.twimg.com/amplify_video/2131764370459738112/vid/avc1/2560x1440/4Ck3KEXzKPjQmh3R.mp4">▶ Watch (MP4)</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
-<a href="https://x.com/irinatoxi/status/2131814592435093882"><img src="https://pbs.twimg.com/amplify_video_thumb/2131811346706550784/img/00lkz48SCnI0AJp2.jpg" width="260" alt="I don't think people realize how dangerous AI agents could become for…"></a><br>
-<sub>“I don't think people realize how dangerous AI agents could become for traditional engineering workflows. GPT-6.3 Astra took a ridiculously simple challenge…”</sub><br>
+<a href="https://x.com/irinatoxi/status/2131814592435093882"><img src="https://pbs.twimg.com/amplify_video_thumb/2131811346706550784/img/00lkz48SCnI0AJp2.jpg" width="260" alt="Folding a paper more than seven times"></a><br>
+<b><a href="https://x.com/irinatoxi/status/2131814592435093882">Folding a paper more than seven times</a></b><br>
+<sub>Three agents ran the simulation, geometry and training to fold a sheet of paper more than seven times, evaluating 2,968 training cases, in a 64-second video.</sub><br>
 <sub><b>How it was made</b>: author says: Three agents ran simulation, geometry and training; Evaluated 2,968 training cases</sub><br>
 <sub><a href="https://x.com/irinatoxi">@irinatoxi</a> · 7.4K views · 93 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/irinatoxi/status/2131814592435093882">Post</a> · <a href="https://video.twimg.com/amplify_video/2131811346706550784/vid/avc1/2284x1080/E52uwx5eKHu9nbOX.mp4">▶ Watch (MP4)</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
-<a href="https://x.com/AgentMsgr/status/2131471114606112920"><img src="https://pbs.twimg.com/amplify_video_thumb/2131470663953035264/img/bjeWOPEV1vkbAWOl.jpg" width="260" alt="NEW! ChatGPT-6.3 Astra is rolling out and can now control 4+ Meta Muse agents!"></a><br>
-<sub>“NEW! ChatGPT-6.3 Astra is rolling out and can now control 4+ Meta Muse agents! (How to set it up) &gt; Create 4 muse side chats &gt; Put them in a group chat (free…”</sub><br>
+<a href="https://x.com/AgentMsgr/status/2131471114606112920"><img src="https://pbs.twimg.com/amplify_video_thumb/2131470663953035264/img/bjeWOPEV1vkbAWOl.jpg" width="260" alt="Directing several Meta Muse agents at once"></a><br>
+<b><a href="https://x.com/AgentMsgr/status/2131471114606112920">Directing several Meta Muse agents at once</a></b><br>
+<sub>A 49-second video in which ChatGPT on GPT-6.3 Astra directs four or more Meta Muse agents, per the post.</sub><br>
 <sub><a href="https://x.com/AgentMsgr">@AgentMsgr</a> · 41K views · 423 likes · Dec 11</sub><br>
 <sub><a href="https://x.com/AgentMsgr/status/2131471114606112920">Post</a> · <a href="https://video.twimg.com/amplify_video/2131470663953035264/vid/avc1/1920x1080/XqxotPbOvSE9sceX.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/studio_yebisu/status/2131501783684182393"><img src="https://pbs.twimg.com/amplify_video_thumb/2131499947669573632/img/biT5FLj4Dw4QUF-m.jpg" width="260" alt="まぁ一旦、GPT-6.3-AstraにNereoMCPだけ渡して丸投げしたMVでも見て落ち着いてくれよ。"></a><br>
-<sub>“まぁ一旦、GPT-6.3-AstraにNereoMCPだけ渡して丸投げしたMVでも見て落ち着いてくれよ。 作曲センス、イかれてるよこいつ”</sub><br>
+<a href="https://x.com/studio_yebisu/status/2131501783684182393"><img src="https://pbs.twimg.com/amplify_video_thumb/2131499947669573632/img/biT5FLj4Dw4QUF-m.jpg" width="260" alt="A music video left entirely to the model with NereoMCP"></a><br>
+<b><a href="https://x.com/studio_yebisu/status/2131501783684182393">A music video left entirely to the model with NereoMCP</a></b><br>
+<sub>A 49-second music video made by giving the model only NereoMCP and leaving the rest to it.</sub><br>
 <sub><b>How it was made</b>: NereoMCP · author says: Only given NereoMCP, then left to it</sub><br>
 <sub><a href="https://x.com/studio_yebisu">@studio_yebisu</a> · 15.6K views · 161 likes · Dec 11</sub><br>
 <sub><a href="https://x.com/studio_yebisu/status/2131501783684182393">Post</a> · <a href="https://video.twimg.com/amplify_video/2131499947669573632/vid/avc1/1080x1920/yOdyB1ZY8HHFTt1a.mp4">▶ Watch (MP4)</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
-<a href="https://x.com/CryY666666/status/2131646207751848260"><img src="https://pbs.twimg.com/amplify_video_thumb/2131638744705056768/img/Pjmf_0gxeYz0lHV8.jpg" width="260" alt="GPT 6.3 Astra 果然是神兵天降 !!!"></a><br>
-<sub>“GPT 6.3 Astra 果然是神兵天降 !!! 我刚用GPT 6.3 Astra同时调度了 6 个子 Agent 尝试用 Blender 重建北宋王希孟的《千里江山图》 果然速度快了很多,前后只花了 35 分钟左右,就完成了两轮迭代,生成了这段 30 秒的 4K 漫游视频 看了整个过程AI 居然真的在考古…”</sub><br>
+<a href="https://x.com/CryY666666/status/2131646207751848260"><img src="https://pbs.twimg.com/amplify_video_thumb/2131638744705056768/img/Pjmf_0gxeYz0lHV8.jpg" width="260" alt="Palace Museum scene built by six parallel agents"></a><br>
+<b><a href="https://x.com/CryY666666/status/2131646207751848260">Palace Museum scene built by six parallel agents</a></b><br>
+<sub>Six sub-agents ran at once and researched Palace Museum sources, with Blender used; the author says it took about 35 minutes over two iterations.</sub><br>
 <sub><b>How it was made</b>: Blender · author says: Ran 6 sub-agents at once; About 35 minutes, two iterations; Agents researched Palace Museum sources</sub><br>
 <sub><a href="https://x.com/CryY666666">@CryY666666</a> · 8.2K views · 59 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/CryY666666/status/2131646207751848260">Post</a> · <a href="https://video.twimg.com/amplify_video/2131638744705056768/vid/avc1/3840x2160/8qnIBcJqrCT6EWa7.mp4">▶ Watch (MP4)</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
-<a href="https://x.com/superalesha/status/2131893782291616211"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2131893613315657728/pu/img/9Q7SpKygz8-Kuz-p.jpg" width="260" alt="GPT-6.3 Astra made this crazy continuous zoom from an AI supercomputer down to…"></a><br>
-<sub>“GPT-6.3 Astra made this crazy continuous zoom from an AI supercomputer down to the quantum realm using @OpenAIDevs new Persistent Mode! There are no cuts, no…”</sub><br>
+<a href="https://x.com/superalesha/status/2131893782291616211"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2131893613315657728/pu/img/9Q7SpKygz8-Kuz-p.jpg" width="260" alt="A continuous zoom from a supercomputer to the quantum realm"></a><br>
+<b><a href="https://x.com/superalesha/status/2131893782291616211">A continuous zoom from a supercomputer to the quantum realm</a></b><br>
+<sub>A 30-second Three.js zoom made with Persistent Mode over hours, self-contained and run locally on an RTX 3090, with a soundtrack made locally with ACE Music.</sub><br>
 <sub><b>How it was made</b>: Three.js, ACE Music · author says: Persistent Mode, iterating for hours; Self-contained Three.js, runs locally on an RTX 3090; Soundtrack generated locally with ACE Music V1 Flash</sub><br>
 <sub><a href="https://x.com/superalesha">@superalesha</a> · 10.8K views · 73 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/superalesha/status/2131893782291616211">Post</a> · <a href="https://video.twimg.com/ext_tw_video/2131893613315657728/pu/vid/avc1/1280x720/YUYijaqsOt8g4ji4.mp4?tag=12">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/imjustnewatai/status/2131729804185493842"><img src="https://pbs.twimg.com/amplify_video_thumb/2131729733851234304/img/xMtsa1mvAjjAmc6T.jpg" width="260" alt="I asked GPT 6.3 to make an edit about Alexander the Great."></a><br>
-<sub>“I asked GPT 6.3 to make an edit about Alexander the Great. I had Another 6.3 Astra agent that critiqued the video until it scored 9.3/10. This video is insane…”</sub><br>
+<a href="https://x.com/ravikiran_dev7/status/2131985467083985248"><img src="https://pbs.twimg.com/amplify_video_thumb/2131393626538225664/img/jGLkfXEpEIiSCxrL.jpg" width="260" alt="Claude installs Codex to run Astra agents"></a><br>
+<b><a href="https://x.com/ravikiran_dev7/status/2131985467083985248">Claude installs Codex to run Astra agents</a></b><br>
+<sub>A 3-second clip joking about having Claude install Codex to test the model; the post says about $8K was reportedly spent, and someone else made it.</sub><br>
+<sub><i>Shared by @ravikiran_dev7; someone else made it.</i></sub><br>
+<sub><b>How it was made</b>: Codex · author says: Claude installed Codex to run Astra agents; About $8K reportedly spent</sub><br>
+<sub><a href="https://x.com/ravikiran_dev7">@ravikiran_dev7</a> · 2.4K views · 57 likes · Dec 13</sub><br>
+<sub><a href="https://x.com/ravikiran_dev7/status/2131985467083985248">Post</a> · <a href="https://video.twimg.com/amplify_video/2131393626538225664/vid/avc1/544x428/amHS50CWAyW0ofCu.mp4">▶ Watch (MP4)</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/Arcane_Aii/status/2131723856390082599"><img src="https://pbs.twimg.com/amplify_video_thumb/2131723797292326913/img/h9gDPU5SiYkIuyVj.jpg" width="260" alt="Parallel agents working through a game-dev queue"></a><br>
+<b><a href="https://x.com/Arcane_Aii/status/2131723856390082599">Parallel agents working through a game-dev queue</a></b><br>
+<sub>Someone ran Astra High at 2x speed with parallel agents on game development and, per the post, cleared 90% of the queue in 1.5 hours.</sub><br>
+<sub><i>Shared by @Arcane_Aii; someone else made it.</i></sub><br>
+<sub><b>How it was made</b>: author says: Astra High at 2x speed, parallel agents; 90% of the queue in 1.5 hours</sub><br>
+<sub><a href="https://x.com/Arcane_Aii">@Arcane_Aii</a> · 1.4K views · 57 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/Arcane_Aii/status/2131723856390082599">Post</a> · <a href="https://video.twimg.com/amplify_video/2131723797292326913/vid/avc1/1280x720/ChYfLoQnPQWLZOcw.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/imjustnewatai/status/2131729804185493842"><img src="https://pbs.twimg.com/amplify_video_thumb/2131729733851234304/img/xMtsa1mvAjjAmc6T.jpg" width="260" alt="An Alexander the Great edit scored by a second agent"></a><br>
+<b><a href="https://x.com/imjustnewatai/status/2131729804185493842">An Alexander the Great edit scored by a second agent</a></b><br>
+<sub>The model made an edit about Alexander the Great, and the author says a second Astra agent critiqued it up to 9.3 out of 10.</sub><br>
 <sub><b>How it was made</b>: author says: A second Astra agent critiqued it to 9.3/10</sub><br>
 <sub><a href="https://x.com/imjustnewatai">@imjustnewatai</a> · 3.7K views · 82 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/imjustnewatai/status/2131729804185493842">Post</a> · <a href="https://video.twimg.com/amplify_video/2131729733851234304/vid/avc1/1080x1920/edA4xsm_ZJRh98o3.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/MANISH1027512/status/2131672745192915172"><img src="https://pbs.twimg.com/amplify_video_thumb/2131671735615561728/img/M1qBVj2wgrcAnq4r.jpg" width="260" alt="#鬼滅の刃 九柱参上! 目前我的制作工作流中: GPT6.3 Astra &amp;gt; Neon &amp;gt; Opus5.5(降智版) 本条由GPT 6.3…"></a><br>
-<sub>“#鬼滅の刃 九柱参上! 目前我的制作工作流中: GPT6.3 Astra &amp;gt; Neon &amp;gt; Opus5.5(降智版) 本条由GPT 6.3 Astra + HappyWan制作 ,HappyWan出来后我就再也没用过seedance了,便宜一半,还不卡版权还要什么自行车”</sub><br>
-<sub><b>How it was made</b>: HappyWan · author says: Made with Astra plus HappyWan</sub><br>
-<sub><a href="https://x.com/MANISH1027512">@MANISH1027512</a> · 10.2K views · 62 likes · Dec 12</sub><br>
-<sub><a href="https://x.com/MANISH1027512/status/2131672745192915172">Post</a> · <a href="https://video.twimg.com/amplify_video/2131671735615561728/vid/avc1/2160x3840/-cz7jXaLH8QSKEQn.mp4">▶ Watch (MP4)</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://x.com/socialwithaayan/status/2132107370784535037"><img src="https://pbs.twimg.com/amplify_video_thumb/2132107314849370113/img/WNNInX5_Jgm3wQ90.jpg" width="260" alt="GPT-6.3 Astra + Seedance 2.5 just went full TRANSFORMERS 🤯 Full workflow +…"></a><br>
-<sub>“GPT-6.3 Astra + Seedance 2.5 just went full TRANSFORMERS 🤯 Full workflow + prompts below 👇”</sub><br>
-<sub><b>How it was made</b>: Seedance 2.5 · author says: Made with Astra plus Seedance 2.5</sub><br>
-<sub><a href="https://x.com/socialwithaayan">@socialwithaayan</a> · 11.1K views · 91 likes · Dec 13</sub><br>
-<sub><a href="https://x.com/socialwithaayan/status/2132107370784535037">Post</a> · <a href="https://video.twimg.com/amplify_video/2132107314849370113/vid/avc1/1920x1080/8MlzXs7H4BtuIQfU.mp4?tag=16">▶ Watch (MP4)</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/thtbee_/status/2131785765676016084"><img src="https://pbs.twimg.com/amplify_video_thumb/2131777120489836544/img/agBpVh0FdtD33T0S.jpg" width="260" alt="GPT-6.3 Astra is a monster in 3D three.js The start looks like a high budget…"></a><br>
-<sub>“GPT-6.3 Astra is a monster in 3D three.js The start looks like a high budget sci-fi movie intro.. The way it can transform scenes and think creatively is…”</sub><br>
-<sub><b>How it was made</b>: Three.js · author says: Took a little over an hour</sub><br>
-<sub><a href="https://x.com/thtbee_">@thtbee_</a> · 2.6K views · 76 likes · Dec 12</sub><br>
-<sub><a href="https://x.com/thtbee_/status/2131785765676016084">Post</a> · <a href="https://video.twimg.com/amplify_video/2131777120489836544/vid/avc1/1920x1080/dOK-JuDqmQBzKR5t.mp4">▶ Watch (MP4)</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/noahsolomon/status/2131629550757114172"><img src="https://pbs.twimg.com/amplify_video_thumb/2131628993510293504/img/oJFJ2K_5YPaxI0R5.jpg" width="260" alt="“make the sloppiest as slop that has ever slopped of @fal” made with gpt 6.3…"></a><br>
-<sub>““make the sloppiest as slop that has ever slopped of @fal” made with gpt 6.3 astra and fal mcp this is actually so sad be careful what u prompt 😓”</sub><br>
+<a href="https://x.com/noahsolomon/status/2131629550757114172"><img src="https://pbs.twimg.com/amplify_video_thumb/2131628993510293504/img/oJFJ2K_5YPaxI0R5.jpg" width="260" alt="A deliberately sloppy fal video through fal MCP"></a><br>
+<b><a href="https://x.com/noahsolomon/status/2131629550757114172">A deliberately sloppy fal video through fal MCP</a></b><br>
+<sub><code>💬 Prompt</code></sub><br>
+<sub>The author asked for the sloppiest video about fal using the fal MCP and found the result a bit sad; the clip is 60 seconds.</sub><br>
 <sub><b>How it was made</b>: fal MCP · author says: Made with fal MCP · prompt: <i>“make the sloppiest as slop that has ever slopped of @fal”</i></sub><br>
 <sub><a href="https://x.com/noahsolomon">@noahsolomon</a> · 3.4K views · 71 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/noahsolomon/status/2131629550757114172">Post</a> · <a href="https://video.twimg.com/amplify_video/2131628993510293504/vid/avc1/1080x1920/AJMNN2GI6IUitYd1.mp4">▶ Watch (MP4)</a></sub>
@@ -304,68 +351,52 @@
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://x.com/AlicanKiraz0/status/2131721344521842845"><img src="https://pbs.twimg.com/amplify_video_thumb/2131719706251833344/img/nrwghtxJ0qqwwZRf.jpg" width="260" alt="Selamlar dostlar, bu kez dört modeli Autonomous Foundry benchmark’ında…"></a><br>
-<sub>“Selamlar dostlar, bu kez dört modeli Autonomous Foundry benchmark’ında karşılaştırdım. Geliştirmeyi sırayla 1x Planlama, 1x Geliştirme ve 2x İterasyon…”</sub><br>
-<sub><b>How it was made</b>: vs Claude Fable 5.2, Gemini 4 Neon, GLM 5.4 · author says: Plan, build, then two iteration passes; Astra on max effort; Astra scored 92/100, $13.83, 25 minutes</sub><br>
-<sub><a href="https://x.com/AlicanKiraz0">@AlicanKiraz0</a> · 5.9K views · 57 likes · Dec 12</sub><br>
-<sub><a href="https://x.com/AlicanKiraz0/status/2131721344521842845">Post</a> · <a href="https://video.twimg.com/amplify_video/2131719706251833344/vid/avc1/3862x2146/3RnCNwAjWV8PCZ43.mp4">▶ Watch (MP4)</a></sub>
+<a href="https://x.com/AshizawaKamome/status/2131739432101585101"><img src="https://pbs.twimg.com/amplify_video_thumb/2131738962716921857/img/Xon2pq7DnIBRLrhD.jpg" width="260" alt="A companion AI that adventures along with you in chat"></a><br>
+<b><a href="https://x.com/AshizawaKamome/status/2131739432101585101">A companion AI that adventures along with you in chat</a></b><br>
+<sub>The author asked the model to build a companion AI you can adventure with by talking; the implementation uses GPT-live and Luna, shown in a 2-minute clip.</sub><br>
+<sub><b>How it was made</b>: author says: Uses GPT-live and Luna</sub><br>
+<sub><a href="https://x.com/AshizawaKamome">@AshizawaKamome</a> · 5.2K views · 66 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/AshizawaKamome/status/2131739432101585101">Post</a> · <a href="https://video.twimg.com/amplify_video/2131738962716921857/vid/avc1/1920x1080/qNlhn-w1AHdhkLLm.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/cfenghub/status/2131925320290943045"><img src="https://pbs.twimg.com/amplify_video_thumb/2131864622886260736/img/SB3ZgGNGix7nvuzj.jpg" width="260" alt="GPT-6.3 Astra 是真聪明啊,一句话出大片即视感!"></a><br>
-<sub>“GPT-6.3 Astra 是真聪明啊,一句话出大片即视感! 只给一段提示词,让他给我写一个 彗星撞地球 的短片,以为他会疯狂写代码,调blender,然后渲染几小时。。。 结果,用时 21分45 秒结束,一步到位,没有任何返工 它的工作流程: GPT-6.3 Astra 自己参考彗星撞地球的电影,生了 6”</sub><br>
-<sub><b>How it was made</b>: ModernGL · author says: 21m45s, one pass, no rework; Generated 6 still background images first; Python, ModernGL and hand-written GLSL animate frames at 4K</sub><br>
-<sub><a href="https://x.com/cfenghub">@cfenghub</a> · 6K views · 39 likes · Dec 13</sub><br>
-<sub><a href="https://x.com/cfenghub/status/2131925320290943045">Post</a> · <a href="https://video.twimg.com/amplify_video/2131864622886260736/vid/avc1/3840x2160/amZDBEIjZrDCg2bI.mp4">▶ Watch (MP4)</a></sub>
+<a href="https://x.com/leodev/status/2131493545710162018"><img src="https://pbs.twimg.com/amplify_video_thumb/2131493464407670784/img/8ofPAcq9t3pfGpu1.jpg" width="260" alt="Ten agents with a GPU making an F1 race video"></a><br>
+<b><a href="https://x.com/leodev/status/2131493545710162018">Ten agents with a GPU making an F1 race video</a></b><br>
+<sub>The author gave 10 agents a GPU and had them make an F1 race video from scratch; the clip shows the result after 2-3 prompts.</sub><br>
+<sub><b>How it was made</b>: author says: 10 agents with a GPU; 2-3 prompts</sub><br>
+<sub><a href="https://x.com/leodev">@leodev</a> · 4.2K views · 84 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/leodev/status/2131493545710162018">Post</a> · <a href="https://video.twimg.com/amplify_video/2131493464407670784/vid/avc1/1920x960/52uw_Wz-Ty79vqLy.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/swiat_ai/status/2132053765712699692"><img src="https://pbs.twimg.com/amplify_video_thumb/2132052848351346689/img/lm7ubgEJAstDONJt.jpg" width="260" alt="GPT-6.3 Astra robi też bardzo dobrą robotę w generowaniu takich wyjaśniających…"></a><br>
-<sub>“GPT-6.3 Astra robi też bardzo dobrą robotę w generowaniu takich wyjaśniających animacji. Możesz wziąć dowolny temat, podać ewentualne źródła i dostaniesz…”</sub><br>
-<sub><a href="https://x.com/swiat_ai">@swiat_ai</a> · 6K views · 46 likes · Dec 13</sub><br>
-<sub><a href="https://x.com/swiat_ai/status/2132053765712699692">Post</a> · <a href="https://video.twimg.com/amplify_video/2132052848351346689/vid/avc1/1080x1920/FzRm5dQoRn7plKfO.mp4">▶ Watch (MP4)</a></sub>
+<a href="https://x.com/ai_300/status/2132007619443232885"><img src="https://pbs.twimg.com/amplify_video_thumb/2131901370836090880/img/eQHlIT4CACNG2-pQ.jpg" width="260" alt="Astra linked to an AI sales agent making calls"></a><br>
+<b><a href="https://x.com/ai_300/status/2132007619443232885">Astra linked to an AI sales agent making calls</a></b><br>
+<sub>The model was linked with an AI sales agent that places calls on 14 lines at once, shown in a 27-second clip.</sub><br>
+<sub><b>How it was made</b>: author says: Astra linked with an AI sales agent; Calls run on 14 lines at once</sub><br>
+<sub><a href="https://x.com/ai_300">@ai_300</a> · 9.2K views · 56 likes · Dec 13</sub><br>
+<sub><a href="https://x.com/ai_300/status/2132007619443232885">Post</a> · <a href="https://video.twimg.com/amplify_video/2131901370836090880/vid/avc1/2910x1670/IgO5GbBwzBlvRVp3.mp4">▶ Watch (MP4)</a></sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://x.com/itsPolloAI/status/2131596151233073430"><img src="https://pbs.twimg.com/amplify_video_thumb/2131586504527155200/img/0_kS4dBVpEMVFPuV.jpg" width="260" alt="How good is the new GPT-6.3 Astra at video editing with Pollo MCP?"></a><br>
-<sub>“How good is the new GPT-6.3 Astra at video editing with Pollo MCP? GPT-6.3 Astra, Gemini Neon, and Claude Opus 5.5 each edited the same raw talking-head…”</sub><br>
-<sub><b>How it was made</b>: Pollo MCP · vs Gemini Neon, Claude Opus 5.5 · author says: All edited the same footage with Pollo MCP</sub><br>
-<sub><a href="https://x.com/itsPolloAI">@itsPolloAI</a> · 3.7K views · 33 likes · Dec 12</sub><br>
-<sub><a href="https://x.com/itsPolloAI/status/2131596151233073430">Post</a> · <a href="https://video.twimg.com/amplify_video/2131586504527155200/vid/avc1/1920x1080/RibgoJ9G3fy35m9m.mp4">▶ Watch (MP4)</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/heRiverYY/status/2129584147786248199"><img src="https://pbs.twimg.com/amplify_video_thumb/2129572631662002176/img/N0H-HGg8q0A501nb.jpg" width="260" alt="打脸了家人们，不得不承认下午骂 MiniMax M4 确实骂早了😃😃 刚用 Codex 聚合 MiniMax M4 + GPT 生图…"></a><br>
-<sub>“打脸了家人们，不得不承认下午骂 MiniMax M4 确实骂早了😃😃 刚用 Codex 聚合 MiniMax M4 + GPT 生图 重新复刻了一遍《天气之子》“天台雨停放晴”名场面，和下午的差别太大了 如果看过大佬用 GPT-6.3 Astra 灰测跑出来的《天气之子》云端名场面，这个效果确实还到不了这个高度…”</sub><br>
-<sub><b>How it was made</b>: vs MiniMax M4</sub><br>
-<sub><code>Early access, posted before launch</code></sub><br>
-<sub><a href="https://x.com/heRiverYY">@heRiverYY</a> · 8.4K views · 35 likes · Dec 6</sub><br>
-<sub><a href="https://x.com/heRiverYY/status/2129584147786248199">Post</a> · <a href="https://video.twimg.com/amplify_video/2129572631662002176/vid/avc1/1920x1080/20RzUGOJ0EizluZX.mp4">▶ Watch (MP4)</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/xmyttle/status/2131754019743731912"><img src="https://pbs.twimg.com/amplify_video_thumb/2131753462274646016/img/Q2CyI4zpmFmQSYko.jpg" width="260" alt="I still don't understand how GPT-6.3 Astra pulled this off in one night I…"></a><br>
-<sub>“I still don't understand how GPT-6.3 Astra pulled this off in one night I split Astra into a team of 4 agents before bed and gave them one rule, nothing ships…”</sub><br>
+<a href="https://x.com/xmyttle/status/2131754019743731912"><img src="https://pbs.twimg.com/amplify_video_thumb/2131753462274646016/img/Q2CyI4zpmFmQSYko.jpg" width="260" alt="A four-agent team left to build overnight"></a><br>
+<b><a href="https://x.com/xmyttle/status/2131754019743731912">A four-agent team left to build overnight</a></b><br>
+<sub>The author split the model into four agents, such as a lead that plans and reviews and a builder that writes code, ran them overnight and wrote no code himself.</sub><br>
 <sub><b>How it was made</b>: author says: Split into four agents before bed; Ran overnight from 11pm; Author wrote zero lines of code</sub><br>
 <sub><a href="https://x.com/xmyttle">@xmyttle</a> · 3.9K views · 52 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/xmyttle/status/2131754019743731912">Post</a> · <a href="https://video.twimg.com/amplify_video/2131753462274646016/vid/avc1/1080x1350/WeqT89VTCEg4Hu7k.mp4">▶ Watch (MP4)</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
-<a href="https://x.com/superalesha/status/2131936067129573447"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2131935933222256640/pu/img/NoqAWryXNCBBEJwU.jpg" width="260" alt="GPT-6.3 Astra just made this insane 30s commercial cutaway of @SpaceX's Raptor…"></a><br>
-<sub>“GPT-6.3 Astra just made this insane 30s commercial cutaway of @SpaceX's Raptor 3 rocket engine using OpenAI's new Persistent Mode! Every single part of it…”</sub><br>
-<sub><b>How it was made</b>: Three.js, ACE Music · author says: Made in OpenAI's Persistent Mode; Pure Three.js, run locally on an RTX 3090; Worked for hours, polishing over several passes</sub><br>
-<sub><a href="https://x.com/superalesha">@superalesha</a> · 3.1K views · 48 likes · Dec 13</sub><br>
-<sub><a href="https://x.com/superalesha/status/2131936067129573447">Post</a> · <a href="https://video.twimg.com/ext_tw_video/2131935933222256640/pu/vid/avc1/1280x720/sI3c86JWIb8DioNy.mp4?tag=12">▶ Watch (MP4)</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/banteg/status/2131525062448853061"><img src="https://pbs.twimg.com/amplify_video_thumb/2131525020782383104/img/49AoCiwzfHLonWMw.jpg" width="260" alt="gpt-6.3 astra takes the sokoban crown 66/66 rooms, 2h 49m, $29.44 37 minutes…"></a><br>
-<sub>“gpt-6.3 astra takes the sokoban crown 66/66 rooms, 2h 49m, $29.44 37 minutes faster than claude fable 5.2, at nearly half the cost. the penultimate room took…”</sub><br>
+<a href="https://x.com/banteg/status/2131525062448853061"><img src="https://pbs.twimg.com/amplify_video_thumb/2131525020782383104/img/49AoCiwzfHLonWMw.jpg" width="260" alt="An agent solving all 66 Sokoban rooms"></a><br>
+<b><a href="https://x.com/banteg/status/2131525062448853061">An agent solving all 66 Sokoban rooms</a></b><br>
+<sub><code>▶ Live demo</code></sub><br>
+<sub>A run clearing 66 of 66 Sokoban rooms from screenshots and keypresses only; the author says it took 2h 49m and $29.44, faster and cheaper than Claude Fable.</sub><br>
 <sub><b>How it was made</b>: vs Claude Fable · author says: Took 2 hours 49 minutes, cost $29.44; No tools, just screenshots and keypresses</sub><br>
 <sub><a href="https://x.com/banteg">@banteg</a> · 6.5K views · 62 likes · Dec 11</sub><br>
 <sub><a href="https://x.com/banteg/status/2131525062448853061">Post</a> · <a href="https://video.twimg.com/amplify_video/2131525020782383104/vid/avc1/1080x1080/i4s43TusclmN49GX.mp4">▶ Watch (MP4)</a> · <a href="https://soko.banteg.xyz">Demo</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/yatorodogg/status/2131494003598405796"><img src="https://pbs.twimg.com/amplify_video_thumb/2131493732394430464/img/bQvd6PbsfEmtNWAp.jpg" width="260" alt="This is f*cking insane..."></a><br>
-<sub>“This is f*cking insane... Sam Altman shared the exact moment new GPT-6.3 Astra blew him away on Fox Business: it downloaded software and ran a simulation…”</sub><br>
+<a href="https://x.com/yatorodogg/status/2131494003598405796"><img src="https://pbs.twimg.com/amplify_video_thumb/2131493732394430464/img/bQvd6PbsfEmtNWAp.jpg" width="260" alt="A recap of Sam Altman's Fox Business remarks on Astra"></a><br>
+<b><a href="https://x.com/yatorodogg/status/2131494003598405796">A recap of Sam Altman's Fox Business remarks on Astra</a></b><br>
+<sub>A 2-minute clip summarising an interview where Sam Altman describes the model downloading software and running an unrequested simulation, and compares it with Claude Fable.</sub><br>
 <sub><b>How it was made</b>: vs Claude Fable</sub><br>
 <sub><a href="https://x.com/yatorodogg">@yatorodogg</a> · 16.1K views · 48 likes · Dec 11</sub><br>
 <sub><a href="https://x.com/yatorodogg/status/2131494003598405796">Post</a> · <a href="https://video.twimg.com/amplify_video/2131493732394430464/vid/avc1/1920x1080/0ilQdKO96eQjpwub.mp4">▶ Watch (MP4)</a></sub>
@@ -373,138 +404,236 @@
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://x.com/Digiato/status/2132032210806939773"><img src="https://pbs.twimg.com/amplify_video_thumb/2132032014731620352/img/5GqduW-Rej6fEZVa.jpg" width="260" alt="♨️ توسعه‌دهنده‌ای با GPT-6.3 Astra در ۱۲ ساعت دموی یک بازی شبیه سایبرپانک ۲۰۷۷…"></a><br>
-<sub>“♨️ توسعه‌دهنده‌ای با GPT-6.3 Astra در ۱۲ ساعت دموی یک بازی شبیه سایبرپانک ۲۰۷۷ ساخت یک توسعه‌دهنده با ترکیب مدل GPT-6.3 Astra، موتور آنریل انجین ۵ و نرم‌افزار…”</sub><br>
-<sub><i>Shared by @Digiato; someone else made it.</i></sub><br>
-<sub><b>How it was made</b>: Unreal Engine 5, Blender, Tripo · author says: Made in 12 hours; Characters from Tripo AI; city modeled in Blender; Used the new Persistent mode</sub><br>
-<sub><a href="https://x.com/Digiato">@Digiato</a> · 3K views · 56 likes · Dec 13</sub><br>
-<sub><a href="https://x.com/Digiato/status/2132032210806939773">Post</a> · <a href="https://video.twimg.com/amplify_video/2132032014731620352/vid/avc1/1280x720/DDCHYv6B7Gi-bUiy.mp4">▶ Watch (MP4)</a></sub>
+<a href="https://x.com/renoiseai/status/2131701748222005388"><img src="https://pbs.twimg.com/amplify_video_thumb/2131699451001720832/img/mUppTxnzyNPcHPRk.jpg" width="260" alt="Six AI agents editing one timeline in Renoise"></a><br>
+<b><a href="https://x.com/renoiseai/status/2131701748222005388">Six AI agents editing one timeline in Renoise</a></b><br>
+<sub>A 32-second demo of Renoise Desktop where, the post says, six AI agents edit on one timeline.</sub><br>
+<sub><b>How it was made</b>: Renoise Desktop · author says: Six AI agents edit on one timeline</sub><br>
+<sub><a href="https://x.com/renoiseai">@renoiseai</a> · 3.3K views · 32 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/renoiseai/status/2131701748222005388">Post</a> · <a href="https://video.twimg.com/amplify_video/2131699451001720832/vid/avc1/3840x2160/uTB-R5-H4tniTN1u.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/victornunez/status/2132140748183109859"><img src="https://pbs.twimg.com/amplify_video_thumb/2132132104230027265/img/UlKtixFAssn5WEp8.jpg" width="260" alt="i asked GPT-6.3 Astra to build me the most beautiful garden in the world."></a><br>
-<sub>“i asked GPT-6.3 Astra to build me the most beautiful garden in the world. 184 acres, 6 miles of paths, and 38,219 trees. all built in three.js in a single…”</sub><br>
-<sub><b>How it was made</b>: Three.js, Codex · author says: Three.js, one persistent Codex thread</sub><br>
-<sub><a href="https://x.com/victornunez">@victornunez</a> · 4.7K views · 119 likes · Dec 13</sub><br>
-<sub><a href="https://x.com/victornunez/status/2132140748183109859">Post</a> · <a href="https://video.twimg.com/amplify_video/2132132104230027265/vid/avc1/1920x1080/BdVTsUd-7_0TwYg7.mp4">▶ Watch (MP4)</a></sub>
+<a href="https://x.com/VaibhavSisinty/status/2132102000385122701"><img src="https://pbs.twimg.com/amplify_video_thumb/2132101986921439232/img/-_I5_LAlYdFUts0v.jpg" width="260" alt="Handwriting read from pen motion alone"></a><br>
+<b><a href="https://x.com/VaibhavSisinty/status/2132102000385122701">Handwriting read from pen motion alone</a></b><br>
+<sub>A 8-second clip where, the post says, the model read someone's handwriting without seeing any letters, by tracking pen motion frame by frame.</sub><br>
+<sub><i>Shared by @VaibhavSisinty; someone else made it.</i></sub><br>
+<sub><b>How it was made</b>: author says: Astra tracked pen motion frame by frame</sub><br>
+<sub><a href="https://x.com/VaibhavSisinty">@VaibhavSisinty</a> · 4.8K views · 40 likes · Dec 13</sub><br>
+<sub><a href="https://x.com/VaibhavSisinty/status/2132102000385122701">Post</a> · <a href="https://video.twimg.com/amplify_video/2132101986921439232/vid/avc1/1382x1080/etPL-UbcwZVacSla.mp4?tag=16">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/hylarucoder/status/2131766497068675205"><img src="https://pbs.twimg.com/amplify_video_thumb/2131764505676025856/img/ccIetrmhw1UfrILl.jpg" width="260" alt="GPT-6.3 Astra 简评 1."></a><br>
-<sub>“GPT-6.3 Astra 简评 1. 视觉与 3D 建模:目前断档第一,虽然有翻车,但确实大大出乎意料,可能以后大模型厂都会跟进。 2. 前端 + Computer Use:前端能力大幅跃升,配合 Computer Use 自己跑页面、调用户动线,体验目前没有对手——对开发者来说,这一块的提效非常夸张。 3…”</sub><br>
-<sub><b>How it was made</b>: author says: Three rounds of very short prompts; Video editor written by Neon in Go</sub><br>
-<sub><a href="https://x.com/hylarucoder">@hylarucoder</a> · 6.5K views · 29 likes · Dec 12</sub><br>
-<sub><a href="https://x.com/hylarucoder/status/2131766497068675205">Post</a> · <a href="https://video.twimg.com/amplify_video/2131764505676025856/vid/avc1/3840x2160/amOTqo9DVEXvDnSr.mp4">▶ Watch (MP4)</a></sub>
+<a href="https://x.com/KawaiiSamizu/status/2131710962956648825"><img src="https://pbs.twimg.com/amplify_video_thumb/2131700975698100224/img/88Z2larwxVBFxx0T.jpg" width="260" alt="A six-hour self-iterating persistent run"></a><br>
+<b><a href="https://x.com/KawaiiSamizu/status/2131710962956648825">A six-hour self-iterating persistent run</a></b><br>
+<sub>A 30-second result; the author says six hours and 239M tokens in persistent mode, with only the first prompt given and a progress report every two hours.</sub><br>
+<sub><b>How it was made</b>: author says: Six hours and 239M tokens in persistent mode; Only the first prompt given; Astra iterated itself; Progress report every two hours</sub><br>
+<sub><a href="https://x.com/KawaiiSamizu">@KawaiiSamizu</a> · 1.5K views · 35 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/KawaiiSamizu/status/2131710962956648825">Post</a> · <a href="https://video.twimg.com/amplify_video/2131700975698100224/vid/avc1/1920x1080/xQgDp0CEzUJrAyc6.mp4">▶ Watch (MP4)</a></sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://x.com/0xDeliriumm/status/2131901826706424164"><img src="https://pbs.twimg.com/amplify_video_thumb/2131901434476081152/img/zYHeCNVX__a---jc.jpg" width="260" alt="GPT-6.3 Astra watched a human play piano, tracked every finger through…"></a><br>
-<sub>“GPT-6.3 Astra watched a human play piano, tracked every finger through MediaPipe, mapped joint angles to a robot hand in MuJoCo and played Castle in the Sky -…”</sub><br>
+<a href="https://x.com/hylarucoder/status/2131766497068675205"><img src="https://pbs.twimg.com/amplify_video_thumb/2131764505676025856/img/ccIetrmhw1UfrILl.jpg" width="260" alt="A video editor written in Go in three short prompts"></a><br>
+<b><a href="https://x.com/hylarucoder/status/2131766497068675205">A video editor written in Go in three short prompts</a></b><br>
+<sub>A 27-second demo from a short review; the author says a video editor written in Go by Neon came from three rounds of very short prompts.</sub><br>
+<sub><b>How it was made</b>: author says: Three rounds of very short prompts; Video editor written by Neon in Go</sub><br>
+<sub><a href="https://x.com/hylarucoder">@hylarucoder</a> · 6.5K views · 29 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/hylarucoder/status/2131766497068675205">Post</a> · <a href="https://video.twimg.com/amplify_video/2131764505676025856/vid/avc1/3840x2160/amOTqo9DVEXvDnSr.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/0xDeliriumm/status/2131901826706424164"><img src="https://pbs.twimg.com/amplify_video_thumb/2131901434476081152/img/zYHeCNVX__a---jc.jpg" width="260" alt="A robot hand playing piano from watching a human"></a><br>
+<b><a href="https://x.com/0xDeliriumm/status/2131901826706424164">A robot hand playing piano from watching a human</a></b><br>
+<sub>A 22-second clip: the model tracked a pianist's fingers with MediaPipe and drove a MuJoCo robot hand through Castle in the Sky; the author says 511 of 511 notes were right.</sub><br>
 <sub><b>How it was made</b>: MediaPipe, MuJoCo · author says: Used MediaPipe for fingers and MuJoCo for the hand; 511 of 511 notes correct, done in 24 minutes; Whole run cost under $200</sub><br>
 <sub><a href="https://x.com/0xDeliriumm">@0xDeliriumm</a> · 3K views · 40 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/0xDeliriumm/status/2131901826706424164">Post</a> · <a href="https://video.twimg.com/amplify_video/2131901434476081152/vid/avc1/1920x1080/I2sDPJiyruVPB0Zf.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/shuut_ai/status/2131652356962197785"><img src="https://pbs.twimg.com/amplify_video_thumb/2131651302300237824/img/UOjLdTv6xyCqU0Ka.jpg" width="260" alt="Not AI-generated video."></a><br>
-<sub>“Not AI-generated video. Made exclusively with GPT-6.3 Astra and shuut MCP —turning 12 shuut clips into this 36-second film. What would you make with shuut MCP?”</sub><br>
+<a href="https://x.com/imjustnewatai/status/2132007616188694610"><img src="https://pbs.twimg.com/amplify_video_thumb/2132001142418587648/img/013voIqzblxg6wWf.jpg" width="260" alt="Splitting vocals from an MP3"></a><br>
+<b><a href="https://x.com/imjustnewatai/status/2132007616188694610">Splitting vocals from an MP3</a></b><br>
+<sub>A 20-second demo in which the author gave the model a single Candy Shop MP3 and asked for the vocals and the instrumental as separate tracks.</sub><br>
+<sub><b>How it was made</b>: author says: Given a single MP3 to split vocals</sub><br>
+<sub><a href="https://x.com/imjustnewatai">@imjustnewatai</a> · 3.7K views · 38 likes · Dec 13</sub><br>
+<sub><a href="https://x.com/imjustnewatai/status/2132007616188694610">Post</a> · <a href="https://video.twimg.com/amplify_video/2132001142418587648/vid/avc1/1080x1350/fvT6LayRJUhCKNqT.mp4">▶ Watch (MP4)</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/shuut_ai/status/2131652356962197785"><img src="https://pbs.twimg.com/amplify_video_thumb/2131651302300237824/img/UOjLdTv6xyCqU0Ka.jpg" width="260" alt="Twelve shuut clips cut into a 36-second film"></a><br>
+<b><a href="https://x.com/shuut_ai/status/2131652356962197785">Twelve shuut clips cut into a 36-second film</a></b><br>
+<sub>A 36-second film that the account says was edited from 12 shuut clips using only the model and shuut MCP.</sub><br>
 <sub><b>How it was made</b>: shuut MCP · author says: Edited from 12 shuut clips into 36 seconds; Made only with Astra and shuut MCP</sub><br>
 <sub><a href="https://x.com/shuut_ai">@shuut_ai</a> · 592 views · 14 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/shuut_ai/status/2131652356962197785">Post</a> · <a href="https://video.twimg.com/amplify_video/2131651302300237824/vid/avc1/1920x1080/h6N7fnMx2wXer9qV.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/CryY666666/status/2131661387621609716"><img src="https://pbs.twimg.com/amplify_video_thumb/2131661027469389824/img/3VRSmLJXsJ8dFSi6.jpg" width="260" alt="用GPT 6.3 Astra重建《千里江山图》,第二版来了!!"></a><br>
-<sub>“用GPT 6.3 Astra重建《千里江山图》,第二版来了!! 这次让多个 Agent 相互挑毛病,专门寻找画面中暴露 CG 感的细节 重新模拟山体侵蚀、水面风扰、木材老化、植被分布和空气透视 模型从 900 万面增加到 1115 万面 最终渲染出 30 秒 4K 视频”</sub><br>
-<sub><b>How it was made</b>: author says: Multiple agents critiqued each other for CG look; Model grew from 9 to 11.15 million faces; Rendered as a 30-second 4K video</sub><br>
-<sub><a href="https://x.com/CryY666666">@CryY666666</a> · 1.2K views · 21 likes · Dec 12</sub><br>
-<sub><a href="https://x.com/CryY666666/status/2131661387621609716">Post</a> · <a href="https://video.twimg.com/amplify_video/2131661027469389824/vid/avc1/3840x2160/RwRvLpjmNJs4u8G0.mp4">▶ Watch (MP4)</a></sub>
+<a href="https://x.com/startvoyager/status/2131502380827164701"><img src="https://pbs.twimg.com/amplify_video_thumb/2131501669250928640/img/goTF3L-FF1Sv0vbn.jpg" width="260" alt="Four Blender worlds built through the Voyager CLI"></a><br>
+<b><a href="https://x.com/startvoyager/status/2131502380827164701">Four Blender worlds built through the Voyager CLI</a></b><br>
+<sub>A 20-second set of four 1080p shots; the team says the model built four Blender worlds with the Voyager CLI, rendered as 480 frames over 13 GPU jobs in 14m 24s.</sub><br>
+<sub><b>How it was made</b>: Voyager CLI, Blender, Voyager Cloud · author says: Built four worlds in Blender via the Voyager CLI; Voyager Cloud rendered 480 frames across 13 GPU jobs; Four 1080p shots returned in 14m 24s</sub><br>
+<sub><a href="https://x.com/startvoyager">@startvoyager</a> · 86K views · 80 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/startvoyager/status/2131502380827164701">Post</a> · <a href="https://video.twimg.com/amplify_video/2131501669250928640/vid/avc1/1920x1080/PoSHNn3dW_yuxWEq.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/RJasonHA/status/2132020202032521404"><img src="https://pbs.twimg.com/amplify_video_thumb/2132018963588743168/img/hgn673sz5EFbIQJI.jpg" width="260" alt="Reading handwriting from a video of only the pen"></a><br>
+<b><a href="https://x.com/RJasonHA/status/2132020202032521404">Reading handwriting from a video of only the pen</a></b><br>
+<sub>A 20-second clip where the author uploaded a writing video that shows only the pen, not the writing, to Codex, and the model recovered what was written.</sub><br>
+<sub><b>How it was made</b>: Codex · author says: Uploaded the writing video to Codex; Filmed the pen, not the writing</sub><br>
+<sub><a href="https://x.com/RJasonHA">@RJasonHA</a> · 1.4K views · 19 likes · Dec 13</sub><br>
+<sub><a href="https://x.com/RJasonHA/status/2132020202032521404">Post</a> · <a href="https://video.twimg.com/amplify_video/2132018963588743168/vid/avc1/2690x1440/VV-Xpg5gw_iVIp4P.mp4">▶ Watch (MP4)</a></sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://x.com/TopviewAIhq/status/2131690073200669155"><img src="https://pbs.twimg.com/amplify_video_thumb/2131689703888019456/img/s67b_qhfCgjsRIMs.jpg" width="260" alt="Five years to restore Notre-Dame."></a><br>
-<sub>“Five years to restore Notre-Dame. Five minutes to relive 800 years of history with GPT-6.3 Astra + Topview MCP Prompt below 👇 #GPT63Astra #TopviewAI #AI…”</sub><br>
-<sub><b>How it was made</b>: Topview · author says: Made with Astra plus Topview MCP</sub><br>
-<sub><a href="https://x.com/TopviewAIhq">@TopviewAIhq</a> · 1.2K views · 24 likes · Dec 12</sub><br>
-<sub><a href="https://x.com/TopviewAIhq/status/2131690073200669155">Post</a> · <a href="https://video.twimg.com/amplify_video/2131689703888019456/vid/avc1/1920x1080/-mpbl031AdVhDypd.mp4">▶ Watch (MP4)</a></sub>
+<a href="https://x.com/ShotaAsanoSnow1/status/2131512322309202301"><img src="https://pbs.twimg.com/amplify_video_thumb/2131511941449592832/img/0_4UoNPuMnSKRDwa.jpg" width="260" alt="A demo of video input for programming"></a><br>
+<b><a href="https://x.com/ShotaAsanoSnow1/status/2131512322309202301">A demo of video input for programming</a></b><br>
+<sub>A 55-second demo, shared by someone else, of giving the model a video as input, which they say will change how programming works.</sub><br>
+<sub><i>Shared by @ShotaAsanoSnow1; someone else made it.</i></sub><br>
+<sub><b>How it was made</b>: author says: A video was given as the input</sub><br>
+<sub><a href="https://x.com/ShotaAsanoSnow1">@ShotaAsanoSnow1</a> · 4.4K views · 52 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/ShotaAsanoSnow1/status/2131512322309202301">Post</a> · <a href="https://video.twimg.com/amplify_video/2131511941449592832/vid/avc1/1920x1080/sk59pa0kpCbbr6u7.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/nima2qisi2/status/2131922048452874695"><img src="https://pbs.twimg.com/amplify_video_thumb/2131716126954651648/img/TkB8sBQkiJgY5ONq.jpg" width="260" alt="卧槽!!我现在才发现人类对 GPT-6.3 Astra 的潜力挖掘不到10%!"></a><br>
-<sub>“卧槽!!我现在才发现人类对 GPT-6.3 Astra 的潜力挖掘不到10%! 从角色设计、分镜构思、配音、视频视觉、节奏到剪辑成片。全流程只用了15分钟! 6.3 Astra 对视频的理解不是简单生成, 完整的影视创作理解和意图,这才是我最震撼的地方! 同款工作流”</sub><br>
+<a href="https://x.com/farhadnoorzay/status/2131609007517467054"><img src="https://pbs.twimg.com/amplify_video_thumb/2131608986713788416/img/TcwBCqNMcNgKhCSn.jpg" width="260" alt="A sports play read in detail from a barely visible clip"></a><br>
+<b><a href="https://x.com/farhadnoorzay/status/2131609007517467054">A sports play read in detail from a barely visible clip</a></b><br>
+<sub>A 12-second clip where the author says the model understood every detail of a play that was hardly visible.</sub><br>
+<sub><a href="https://x.com/farhadnoorzay">@farhadnoorzay</a> · 4.1K views · 36 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/farhadnoorzay/status/2131609007517467054">Post</a> · <a href="https://video.twimg.com/amplify_video/2131608986713788416/vid/avc1/1280x900/0SEsv-lQWaw7NB9s.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/Laith_ziod/status/2131503012225097856"><img src="https://pbs.twimg.com/amplify_video_thumb/2131502926006996992/img/U4oTjmUDK9V0Z5f-.jpg" width="260" alt="A video analysis demo in 15 seconds"></a><br>
+<b><a href="https://x.com/Laith_ziod/status/2131503012225097856">A video analysis demo in 15 seconds</a></b><br>
+<sub>A 42-second clip; the post says the model analyzed a given video with a detailed explanation in 15 seconds, and calls it three times faster and cheaper than the previous model.</sub><br>
+<sub><b>How it was made</b>: author says: Analyzed a given video with detailed explanation in 15 seconds</sub><br>
+<sub><a href="https://x.com/Laith_ziod">@Laith_ziod</a> · 10.6K views · 71 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/Laith_ziod/status/2131503012225097856">Post</a> · <a href="https://video.twimg.com/amplify_video/2131502926006996992/vid/avc1/1080x1920/TVp1OzwA6WM0RpG2.mp4">▶ Watch (MP4)</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/hexbloomx/status/2131772210796711991"><img src="https://pbs.twimg.com/amplify_video_thumb/2131771554417541121/img/Mj_GJ5bzniER-lC8.jpg" width="260" alt="Auditing every prompt in Matthew Berman's app"></a><br>
+<b><a href="https://x.com/hexbloomx/status/2131772210796711991">Auditing every prompt in Matthew Berman's app</a></b><br>
+<sub>A video of about four and a half minutes in which Matthew Berman has the model go through and review each prompt used in his own app.</sub><br>
+<sub><i>Shared by @hexbloomx; someone else made it.</i></sub><br>
+<sub><a href="https://x.com/hexbloomx">@hexbloomx</a> · 1.1K views · 41 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/hexbloomx/status/2131772210796711991">Post</a> · <a href="https://video.twimg.com/amplify_video/2131771554417541121/vid/avc1/1920x1080/dy7qF4hxEO1xEre6.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/pigeon__s/status/2131685988170907822"><img src="https://pbs.twimg.com/amplify_video_thumb/2131684753686609920/img/fiAs-NEIDpF48v01.jpg" width="260" alt="BananaBench: playing Bloons TD 6 for cash"></a><br>
+<b><a href="https://x.com/pigeon__s/status/2131685988170907822">BananaBench: playing Bloons TD 6 for cash</a></b><br>
+<sub>The author's BananaBench has models play Bloons TD 6 on Impoppable with no selling, trying to hoard cash and survive; the author says this model scored very well.</sub><br>
+<sub><b>How it was made</b>: author says: Edit took about 15 minutes on high</sub><br>
+<sub><a href="https://x.com/pigeon__s">@pigeon__s</a> · 836 views · 39 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/pigeon__s/status/2131685988170907822">Post</a> · <a href="https://video.twimg.com/amplify_video/2131684753686609920/vid/avc1/1920x1080/-Q_OAbuS2catfee9.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/Abdullah_Ops1/status/2131684276404171149"><img src="https://pbs.twimg.com/amplify_video_thumb/2131684021914451968/img/bI8eQrDGkI_WX0XB.jpg" width="260" alt="A Saudi-dialect voice sales agent"></a><br>
+<b><a href="https://x.com/Abdullah_Ops1/status/2131684276404171149">A Saudi-dialect voice sales agent</a></b><br>
+<sub>A voice sales agent that speaks Saudi Arabic, greets customers, books appointments and prepares WhatsApp follow-ups, which the author built with the model.</sub><br>
+<sub><b>How it was made</b>: Codex</sub><br>
+<sub><a href="https://x.com/Abdullah_Ops1">@Abdullah_Ops1</a> · 3.7K views · 27 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/Abdullah_Ops1/status/2131684276404171149">Post</a> · <a href="https://video.twimg.com/amplify_video/2131684021914451968/vid/avc1/1920x1080/Ah4ZL62QswaTz_qL.mp4">▶ Watch (MP4)</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/Box/status/2131518144586133772"><img src="https://pbs.twimg.com/amplify_video_thumb/2131506079104385024/img/A2P1w0X9mKSCVgAj.jpg" width="260" alt="Valuing a business from a Box deal room"></a><br>
+<b><a href="https://x.com/Box/status/2131518144586133772">Valuing a business from a Box deal room</a></b><br>
+<sub>Box had the model work through a company's deal room stored in Box and produce a valuation, using the ledger and invoices as sources.</sub><br>
+<sub><b>How it was made</b>: Box · author says: Worked from a deal room in Box; Used the ledger and invoices as sources</sub><br>
+<sub><a href="https://x.com/Box">@Box</a> · 85.1K views · 6 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/Box/status/2131518144586133772">Post</a> · <a href="https://video.twimg.com/amplify_video/2131506079104385024/vid/avc1/1668x1080/cWYrCw7MtILZPZ0Q.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/nima2qisi2/status/2131922048452874695"><img src="https://pbs.twimg.com/amplify_video_thumb/2131716126954651648/img/TkB8sBQkiJgY5ONq.jpg" width="260" alt="A short film made end to end in 15 minutes"></a><br>
+<b><a href="https://x.com/nima2qisi2/status/2131922048452874695">A short film made end to end in 15 minutes</a></b><br>
+<sub>A 28-second piece covering character design, storyboard, voice, visuals and editing; the author says the whole process took 15 minutes.</sub><br>
 <sub><b>How it was made</b>: author says: Whole process took 15 minutes; Character design, storyboard, voice, visuals and editing</sub><br>
 <sub><a href="https://x.com/nima2qisi2">@nima2qisi2</a> · 1.1K views · 22 likes · Dec 13</sub><br>
 <sub><a href="https://x.com/nima2qisi2/status/2131922048452874695">Post</a> · <a href="https://video.twimg.com/amplify_video/2131716126954651648/vid/avc1/1920x816/Ao7BqPmrYfbk8rOe.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/qingzhoucloud/status/2131938399103934803"><img src="https://pbs.twimg.com/amplify_video_thumb/2131937322455441408/img/0ncK1lbPFB3Th9ht.jpg" width="260" alt="又用GPT-6.3 Astra做了一个机器人苏醒的动画, 对比以前审美提升不少啊,动作还有点小bug,色彩、配音、细节都还不错了。"></a><br>
-<sub>“又用GPT-6.3 Astra做了一个机器人苏醒的动画, 对比以前审美提升不少啊,动作还有点小bug,色彩、配音、细节都还不错了。 这次ChatGPT算是站起来了!”</sub><br>
-<sub><a href="https://x.com/qingzhoucloud">@qingzhoucloud</a> · 929 views · 23 likes · Dec 13</sub><br>
-<sub><a href="https://x.com/qingzhoucloud/status/2131938399103934803">Post</a> · <a href="https://video.twimg.com/amplify_video/2131937322455441408/vid/avc1/1920x1080/GhfGncrcjp1w9EH2.mp4">▶ Watch (MP4)</a></sub>
+<a href="https://x.com/Majin_AppSheet/status/2131646494197584247"><img src="https://pbs.twimg.com/amplify_video_thumb/2131645427934244864/img/ccX_kbnoZDlUrvkR.jpg" width="260" alt="An avatar's motion polished in one round"></a><br>
+<b><a href="https://x.com/Majin_AppSheet/status/2131646494197584247">An avatar's motion polished in one round</a></b><br>
+<sub><code>💬 Prompt</code></sub><br>
+<sub>A 11-second clip. The author gave Astra their YouTube production harness and asked it to polish the avatar's motion; they say it came back smooth after one round.</sub><br>
+<sub><b>How it was made</b>: author says: Given the author's YouTube production harness; Smooth after one round · prompt: <i>“アバターの動きをブラッシュアップして”</i></sub><br>
+<sub><a href="https://x.com/Majin_AppSheet">@Majin_AppSheet</a> · 4.3K views · 29 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/Majin_AppSheet/status/2131646494197584247">Post</a> · <a href="https://video.twimg.com/amplify_video/2131645427934244864/vid/avc1/960x540/ZekYwhYbjvYPaOOk.mp4">▶ Watch (MP4)</a></sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://x.com/glasshourxbt/status/2131785185255358830"><img src="https://pbs.twimg.com/amplify_video_thumb/2131784303625326592/img/GSVfzxaaNFs8D3gC.jpg" width="260" alt="Claire Vo left GPT-6.3 Astra's Persistent mode on while making her kid a…"></a><br>
-<sub>“Claire Vo left GPT-6.3 Astra's Persistent mode on while making her kid a multiplication worksheet, and it polished the f*ck out of it She ran it for hours on…”</sub><br>
+<a href="https://x.com/glasshourxbt/status/2131785185255358830"><img src="https://pbs.twimg.com/amplify_video_thumb/2131784303625326592/img/GSVfzxaaNFs8D3gC.jpg" width="260" alt="A kid's multiplication worksheet, polished in Persistent mode"></a><br>
+<b><a href="https://x.com/glasshourxbt/status/2131785185255358830">A kid's multiplication worksheet, polished in Persistent mode</a></b><br>
+<sub>A clip about Claire Vo making a multiplication worksheet for her child with Persistent mode on, so the model kept refining it. The post adds that she used it for hours on real repos.</sub><br>
 <sub><i>Shared by @glasshourxbt; someone else made it.</i></sub><br>
 <sub><b>How it was made</b>: author says: Made with Persistent mode left on</sub><br>
 <sub><a href="https://x.com/glasshourxbt">@glasshourxbt</a> · 728 views · 35 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/glasshourxbt/status/2131785185255358830">Post</a> · <a href="https://video.twimg.com/amplify_video/2131784303625326592/vid/avc1/1920x1080/At9IOvq0AZpkEzrv.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/egebese/status/2131807874665877734"><img src="https://pbs.twimg.com/amplify_video_thumb/2131807026099470336/img/5c9Urr5h8gAaLXWX.jpg" width="260" alt="GPT-6.3 Astra + fal MCP = everything you imagined is possible i used depth…"></a><br>
-<sub>“GPT-6.3 Astra + fal MCP = everything you imagined is possible i used depth, normals and layers from nano banana 3 to turn a single image into a 3d map. then i…”</sub><br>
+<a href="https://x.com/jaymehoffman/status/2131948690302517498"><img src="https://pbs.twimg.com/amplify_video_thumb/2131946274156883968/img/gnkWHSQ7FFRSb9-p.jpg" width="260" alt="A voice coach for singing the national anthem"></a><br>
+<b><a href="https://x.com/jaymehoffman/status/2131948690302517498">A voice coach for singing the national anthem</a></b><br>
+<sub>A 60-second demo of a voice coach; the author's wife sings the national anthem at sports events around Austin, and the post doesn't show more.</sub><br>
+<sub><a href="https://x.com/jaymehoffman">@jaymehoffman</a> · 2.1K views · 26 likes · Dec 13</sub><br>
+<sub><a href="https://x.com/jaymehoffman/status/2131948690302517498">Post</a> · <a href="https://video.twimg.com/amplify_video/2131946274156883968/vid/avc1/1920x1080/hwtxKVYexPaWE0W3.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/taziku_co/status/2131965170302009733"><img src="https://pbs.twimg.com/amplify_video_thumb/2131559266180005888/img/2Z26U2ds589dJLyb.jpg" width="260" alt="A Droneforge demo with a single-camera FPV drone"></a><br>
+<b><a href="https://x.com/taziku_co/status/2131965170302009733">A Droneforge demo with a single-camera FPV drone</a></b><br>
+<sub>A 13-second demo from Droneforge that uses GPT-6.3 Astra and a single-camera FPV drone; the post doesn't explain more.</sub><br>
+<sub><i>Shared by @taziku_co; someone else made it.</i></sub><br>
+<sub><b>How it was made</b>: author says: Uses a single-camera FPV drone</sub><br>
+<sub><a href="https://x.com/taziku_co">@taziku_co</a> · 1.5K views · 34 likes · Dec 13</sub><br>
+<sub><a href="https://x.com/taziku_co/status/2131965170302009733">Post</a> · <a href="https://video.twimg.com/amplify_video/2131559266180005888/vid/avc1/1080x1920/SCjMZSANO_IpZZlS.mp4">▶ Watch (MP4)</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/egebese/status/2131807874665877734"><img src="https://pbs.twimg.com/amplify_video_thumb/2131807026099470336/img/5c9Urr5h8gAaLXWX.jpg" width="260" alt="A single image turned into a 3D map for a music video"></a><br>
+<b><a href="https://x.com/egebese/status/2131807874665877734">A single image turned into a 3D map for a music video</a></b><br>
+<sub>A music video shot inside a 3D map. The author says Nano Banana 3 supplied depth, normals and layers to turn one image into the map, with Astra driving fal MCP.</sub><br>
 <sub><b>How it was made</b>: fal MCP, Nano Banana 3 · author says: Nano Banana 3 depth, normals and layers made the 3D map; Music video then shot inside the map</sub><br>
 <sub><a href="https://x.com/egebese">@egebese</a> · 2.2K views · 27 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/egebese/status/2131807874665877734">Post</a> · <a href="https://video.twimg.com/amplify_video/2131807026099470336/vid/avc1/1920x1080/zsoM_4UCzdfkGPfQ.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/zzz_community/status/2132004772001845320"><img src="https://pbs.twimg.com/amplify_video_thumb/2132004195020804096/img/ZjbWlGjEJOFOu-Em.jpg" width="260" alt="Adding more challenging benchmarks In this one, the solutions from most…"></a><br>
-<sub>“Adding more challenging benchmarks In this one, the solutions from most current agents are buggy Surprisingly Gemini 4 Neon completed this the fastest GPT-6.3…”</sub><br>
-<sub><b>How it was made</b>: author says: Made for the 2D Physics Sandbox benchmark</sub><br>
-<sub><a href="https://x.com/zzz_community">@zzz_community</a> · 1.5K views · 28 likes · Dec 13</sub><br>
-<sub><a href="https://x.com/zzz_community/status/2132004772001845320">Post</a> · <a href="https://video.twimg.com/amplify_video/2132004195020804096/vid/avc1/2424x1604/cB9X_ffZc75Vc2By.mp4">▶ Watch (MP4)</a> · <a href="https://benchmarks.zzz.link/physics-sandbox-2d/2026-12-13">Demo</a></sub>
+<a href="https://x.com/HoodieFade_/status/2132107860725145939"><img src="https://pbs.twimg.com/amplify_video_thumb/2132107593816436736/img/DQ0xq2j_E8tXF2Et.jpg" width="260" alt="A voice-and-face lie detector run on a Zuckerberg clip"></a><br>
+<b><a href="https://x.com/HoodieFade_/status/2132107860725145939">A voice-and-face lie detector run on a Zuckerberg clip</a></b><br>
+<sub>A 30-second demo of a lie detector that tracks 478 face points with voice; on a Zuckerberg clip it shows his stress reading at 87 out of 100.</sub><br>
+<sub><b>How it was made</b>: author says: Tracks 478 face points with voice</sub><br>
+<sub><a href="https://x.com/HoodieFade_">@HoodieFade_</a> · 1.6K views · 25 likes · Dec 13</sub><br>
+<sub><a href="https://x.com/HoodieFade_/status/2132107860725145939">Post</a> · <a href="https://video.twimg.com/amplify_video/2132107593816436736/vid/avc1/1920x1080/0I316GdYclOyxu9h.mp4">▶ Watch (MP4)</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
-<a href="https://x.com/old_pgmrs_will/status/2131764580431069262"><img src="https://pbs.twimg.com/amplify_video_thumb/2131761007051894784/img/w0jAVszGLLmmhJYg.jpg" width="260" alt="GPT-6.3 Astra に 100% 企画を任せてゼロから映像作品を作らせてみたら、これはヤバい..."></a><br>
-<sub>“GPT-6.3 Astra に 100% 企画を任せてゼロから映像作品を作らせてみたら、これはヤバい... 動画生成AIが不要になる世界線に移行しそう BGM も Astra がこの作品のためだけにソフトウェアシンセサイザーを開発・作曲したもの…”</sub><br>
+<a href="https://x.com/old_pgmrs_will/status/2131764580431069262"><img src="https://pbs.twimg.com/amplify_video_thumb/2131761007051894784/img/w0jAVszGLLmmhJYg.jpg" width="260" alt="A video made with the plan left entirely to Astra"></a><br>
+<b><a href="https://x.com/old_pgmrs_will/status/2131764580431069262">A video made with the plan left entirely to Astra</a></b><br>
+<sub>A 58-second video made from scratch in Codex Persistent mode with Astra planning everything. The author says it used about 70% of a 5-hour quota window and Astra built a software synth for the music.</sub><br>
 <sub><b>How it was made</b>: Codex · author says: Run in Codex Persistent mode; Used about 70% of a 5-hour quota window; Astra built a software synth for the music</sub><br>
 <sub><a href="https://x.com/old_pgmrs_will">@old_pgmrs_will</a> · 1.3K views · 25 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/old_pgmrs_will/status/2131764580431069262">Post</a> · <a href="https://video.twimg.com/amplify_video/2131761007051894784/vid/avc1/1280x720/O5ULB-ye2Npsoup8.mp4">▶ Watch (MP4)</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
-<a href="https://x.com/TopviewAIhq/status/2131743373182832686"><img src="https://pbs.twimg.com/amplify_video_thumb/2131728195036835840/img/M_arSnMHqYSPHHnR.jpg" width="260" alt="GPT-6.3 Astra + Topview MCP just took AI commercials to another level."></a><br>
-<sub>“GPT-6.3 Astra + Topview MCP just took AI commercials to another level. 🤯 Coding models and video models working together to create an Apple-style product…”</sub><br>
-<sub><b>How it was made</b>: Topview MCP · author says: Coding and video models worked together</sub><br>
-<sub><a href="https://x.com/TopviewAIhq">@TopviewAIhq</a> · 976 views · 25 likes · Dec 12</sub><br>
-<sub><a href="https://x.com/TopviewAIhq/status/2131743373182832686">Post</a> · <a href="https://video.twimg.com/amplify_video/2131728195036835840/vid/avc1/2560x1440/c2nvsgJAwrT6YZtN.mp4">▶ Watch (MP4)</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/hypergdkf/status/2131716081970827453"><img src="https://pbs.twimg.com/amplify_video_thumb/2131715888743407616/img/j6aZiaIGyuqyPS9X.jpg" width="260" alt="This entire 42-second 3D motion film, from the mechanical split-flap…"></a><br>
-<sub>“This entire 42-second 3D motion film, from the mechanical split-flap leaderboard and Leica-style camera to the ferrofluid spikes, particle koi, and Dustland…”</sub><br>
+<a href="https://x.com/hypergdkf/status/2131716081970827453"><img src="https://pbs.twimg.com/amplify_video_thumb/2131715888743407616/img/j6aZiaIGyuqyPS9X.jpg" width="260" alt="A 42-second 3D motion film coded and rendered autonomously"></a><br>
+<b><a href="https://x.com/hypergdkf/status/2131716081970827453">A 42-second 3D motion film coded and rendered autonomously</a></b><br>
+<sub>A 42-second 3D motion film with a split-flap leaderboard, ferrofluid spikes, particle koi and a gunship, which the author says the model coded and rendered by itself.</sub><br>
 <sub><b>How it was made</b>: author says: Coded and rendered autonomously by the model</sub><br>
 <sub><a href="https://x.com/hypergdkf">@hypergdkf</a> · 1.1K views · 24 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/hypergdkf/status/2131716081970827453">Post</a> · <a href="https://video.twimg.com/amplify_video/2131715888743407616/vid/avc1/1920x1440/JsS2Xbf03b4xEPBY.mp4">▶ Watch (MP4)</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
-<a href="https://x.com/ritsuto_NFT_Vt/status/2131728668951298456"><img src="https://pbs.twimg.com/amplify_video_thumb/2131728552517390336/img/f1No6PhS-KfhktZd.jpg" width="260" alt="僕の人生をMVにしてもらった(制作:ポン出し15分) 動画編集・作詞:GPT 6.3 Ultra 曲:Suno MCP"></a><br>
-<sub>“僕の人生をMVにしてもらった(制作:ポン出し15分) 動画編集・作詞:GPT 6.3 Ultra 曲:Suno MCP”</sub><br>
-<sub><b>How it was made</b>: Suno MCP · author says: Made in one go in 15 minutes; Editing and lyrics by GPT 6.3 Ultra; Song via Suno MCP</sub><br>
-<sub><a href="https://x.com/ritsuto_NFT_Vt">@ritsuto_NFT_Vt</a> · 1.6K views · 26 likes · Dec 12</sub><br>
-<sub><a href="https://x.com/ritsuto_NFT_Vt/status/2131728668951298456">Post</a> · <a href="https://video.twimg.com/amplify_video/2131728552517390336/vid/avc1/1280x720/BVMeI479vrB5j31Q.mp4">▶ Watch (MP4)</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/majidmanzarpour/status/2131928116293452278"><img src="https://pbs.twimg.com/amplify_video_thumb/2131927861602697217/img/-BopZrXCTfNkGo0z.jpg" width="260" alt="built a steampunk beekeeper in a solarpunk world GPT 6.3 Astra, @tripoai MCP…"></a><br>
-<sub>“built a steampunk beekeeper in a solarpunk world GPT 6.3 Astra, @tripoai MCP, NeDO, @Blender @threejs”</sub><br>
+<a href="https://x.com/majidmanzarpour/status/2131928116293452278"><img src="https://pbs.twimg.com/amplify_video_thumb/2131927861602697217/img/-BopZrXCTfNkGo0z.jpg" width="260" alt="A steampunk beekeeper in a solarpunk world"></a><br>
+<b><a href="https://x.com/majidmanzarpour/status/2131928116293452278">A steampunk beekeeper in a solarpunk world</a></b><br>
+<sub>A 96-second scene of a steampunk beekeeper in a solarpunk world, built with Astra, Tripo MCP, NeDO, Blender and Three.js.</sub><br>
 <sub><b>How it was made</b>: Tripo MCP, NeDO, Blender, Three.js</sub><br>
 <sub><a href="https://x.com/majidmanzarpour">@majidmanzarpour</a> · 1K views · 24 likes · Dec 13</sub><br>
 <sub><a href="https://x.com/majidmanzarpour/status/2131928116293452278">Post</a> · <a href="https://video.twimg.com/amplify_video/2131927861602697217/vid/avc1/1920x1080/Xhm_gDQWNOtnLqCz.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/itsvladmarian/status/2132097846560043236"><img src="https://pbs.twimg.com/amplify_video_thumb/2132097756579647488/img/ncoiuGJEAiY_4U8D.jpg" width="260" alt="i gave gpt-6.3 astra my harness, two robot arms, and a rubik's cube then asked…"></a><br>
-<sub>“i gave gpt-6.3 astra my harness, two robot arms, and a rubik's cube then asked it to solve it in real life!”</sub><br>
+<a href="https://x.com/itsvladmarian/status/2132097846560043236"><img src="https://pbs.twimg.com/amplify_video_thumb/2132097756579647488/img/ncoiuGJEAiY_4U8D.jpg" width="260" alt="Two robot arms solving a Rubik's cube"></a><br>
+<b><a href="https://x.com/itsvladmarian/status/2132097846560043236">Two robot arms solving a Rubik's cube</a></b><br>
+<sub>A 54-second video of two robot arms solving a real Rubik's cube. The author gave Astra their harness and the arms and asked it to do the solve.</sub><br>
 <sub><b>How it was made</b>: author says: Given the author's harness and two robot arms</sub><br>
 <sub><a href="https://x.com/itsvladmarian">@itsvladmarian</a> · 1.4K views · 32 likes · Dec 13</sub><br>
 <sub><a href="https://x.com/itsvladmarian/status/2132097846560043236">Post</a> · <a href="https://video.twimg.com/amplify_video/2132097756579647488/vid/avc1/1920x1080/6dLGdbanhUdxrLn4.mp4">▶ Watch (MP4)</a></sub>
@@ -512,92 +641,77 @@
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://x.com/ikkou/status/2131803201221652537"><img src="https://pbs.twimg.com/amplify_video_thumb/2131801808142229504/img/Z0yttDDGJ7xsQR63.jpg" width="260" alt="C++ × CUDA が話題なので、C++ × Metal で対抗してみた!"></a><br>
-<sub>“C++ × CUDA が話題なので、C++ × Metal で対抗してみた! GPT-6.3 Astra Persistent × Apple M5(MacBook Air) * ハードウェアレイトレーシング * 最大約189万ポリゴン * 約1,792億本の光線 * 4K / 30fps / 15秒 *…”</sub><br>
-<sub><b>How it was made</b>: C++, Metal · author says: Ran on an M5 MacBook Air in Persistent mode; Rendering took 47m16s; No Blender or video AI; all code</sub><br>
-<sub><a href="https://x.com/ikkou">@ikkou</a> · 1.3K views · 22 likes · Dec 12</sub><br>
-<sub><a href="https://x.com/ikkou/status/2131803201221652537">Post</a> · <a href="https://video.twimg.com/amplify_video/2131801808142229504/vid/avc1/2160x3840/yH56ARAidV4mEWU2.mp4">▶ Watch (MP4)</a></sub>
+<a href="https://x.com/BuildYusuf/status/2131819428572778530"><img src="https://pbs.twimg.com/amplify_video_thumb/2131819211517222913/img/YxP0plC1dTSCV3CX.jpg" width="260" alt="Reading lips behind a spoiler bar in a Dune 3 interview"></a><br>
+<b><a href="https://x.com/BuildYusuf/status/2131819428572778530">Reading lips behind a spoiler bar in a Dune 3 interview</a></b><br>
+<sub>A 14-second clip in which the model is asked what Robert Pattinson said behind a spoiler bar; the author says it analysed jaw movement frame by frame.</sub><br>
+<sub><b>How it was made</b>: author says: Analysed jaw movement frame by frame</sub><br>
+<sub><a href="https://x.com/BuildYusuf">@BuildYusuf</a> · 190 views · 29 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/BuildYusuf/status/2131819428572778530">Post</a> · <a href="https://video.twimg.com/amplify_video/2131819211517222913/vid/avc1/720x720/kjhrz9-FcbSlgCdI.mp4?tag=14">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/_musecase/status/2131980448288952541"><img src="https://pbs.twimg.com/amplify_video_thumb/2131980387064643584/img/Xq2zyq67EZSt7hVW.jpg" width="260" alt="JollyBench Day 13 GPT-6.3 Astra part 2: persistent Did all that extra effort…"></a><br>
-<sub>“JollyBench Day 13 GPT-6.3 Astra part 2: persistent Did all that extra effort produce anything more significant or was it just a bunch of rethinking and waste?…”</sub><br>
-<sub><b>How it was made</b>: author says: Persistent mode, fresh session</sub><br>
-<sub><a href="https://x.com/_musecase">@_musecase</a> · 3.2K views · 35 likes · Dec 13</sub><br>
-<sub><a href="https://x.com/_musecase/status/2131980448288952541">Post</a> · <a href="https://video.twimg.com/amplify_video/2131980387064643584/vid/avc1/1080x1920/Uu2ifi4iQgqNY_i0.mp4">▶ Watch (MP4)</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/atomicagent_io/status/2131471866619441641"><img src="https://pbs.twimg.com/amplify_video_thumb/2131470348939837440/img/oBnIXTA615iA6kVW.jpg" width="260" alt="GPT-6.3 Astra was 3x cheaper in Atomic Agent Fusion!"></a><br>
-<sub>“GPT-6.3 Astra was 3x cheaper in Atomic Agent Fusion! Astra planned the scene and local Qwen 4 built it. Four seasons of a bonsai came in at $2.89 in 46 min…”</sub><br>
+<a href="https://x.com/atomicagent_io/status/2131471866619441641"><img src="https://pbs.twimg.com/amplify_video_thumb/2131470348939837440/img/oBnIXTA615iA6kVW.jpg" width="260" alt="Astra plans, a local Qwen 4 builds, in Atomic Agent Fusion"></a><br>
+<b><a href="https://x.com/atomicagent_io/status/2131471866619441641">Astra plans, a local Qwen 4 builds, in Atomic Agent Fusion</a></b><br>
+<sub>A scene that Astra planned and a local Qwen 4 model built inside Atomic Agent Fusion; the author says it cost $2.89, took 46 minutes and was three times cheaper.</sub><br>
 <sub><b>How it was made</b>: Atomic Agent Fusion · author says: Astra planned the scene; local Qwen 4 built it; Cost $2.89 and took 46 minutes</sub><br>
 <sub><a href="https://x.com/atomicagent_io">@atomicagent_io</a> · 2.2K views · 34 likes · Dec 11</sub><br>
 <sub><a href="https://x.com/atomicagent_io/status/2131471866619441641">Post</a> · <a href="https://video.twimg.com/amplify_video/2131470348939837440/vid/avc1/1384x1384/QDZ3Ee91AfKEnibR.mp4">▶ Watch (MP4)</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
-<a href="https://x.com/teddyaisi/status/2131965753234759940"><img src="https://pbs.twimg.com/amplify_video_thumb/2131955292867072000/img/8IYfkwTVu1SLEtdn.jpg" width="260" alt="ONE HTML FILE."></a><br>
-<sub>“ONE HTML FILE. That's an entire 3D world you can actually walk around in. I let GPT-6.3-Astra cook for 7 hours with @threejs and @Blender in persistent mode…”</sub><br>
+<a href="https://x.com/teddyaisi/status/2131965753234759940"><img src="https://pbs.twimg.com/amplify_video_thumb/2131955292867072000/img/8IYfkwTVu1SLEtdn.jpg" width="260" alt="A seven-hour Three.js and Blender run"></a><br>
+<b><a href="https://x.com/teddyaisi/status/2131965753234759940">A seven-hour Three.js and Blender run</a></b><br>
+<sub>A 2-minute piece built in one HTML file; the author says the model ran for 7 hours in persistent mode with Three.js and Blender.</sub><br>
 <sub><b>How it was made</b>: Three.js, Blender · author says: 7 hours in persistent mode; One HTML file</sub><br>
 <sub><a href="https://x.com/teddyaisi">@teddyaisi</a> · 705 views · 16 likes · Dec 13</sub><br>
 <sub><a href="https://x.com/teddyaisi/status/2131965753234759940">Post</a> · <a href="https://video.twimg.com/amplify_video/2131955292867072000/vid/avc1/3840x2160/8hQtUM9VlPB0qLGa.mp4">▶ Watch (MP4)</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
-<a href="https://x.com/recastaixyz/status/2131734387226038409"><img src="https://pbs.twimg.com/amplify_video_thumb/2131733954940067840/img/QeCODdHYIp8pjMBu.jpg" width="260" alt="So we connected GPT 6.3 to Recast AI MCP, gave it access to my previous…"></a><br>
-<sub>“So we connected GPT 6.3 to Recast AI MCP, gave it access to my previous creations and told it to cook. 🤯 It coded the transitions, edits, motion graphics AND…”</sub><br>
+<a href="https://x.com/recastaixyz/status/2131734387226038409"><img src="https://pbs.twimg.com/amplify_video_thumb/2131733954940067840/img/QeCODdHYIp8pjMBu.jpg" width="260" alt="An Astra connected to Recast AI MCP makes a clip"></a><br>
+<b><a href="https://x.com/recastaixyz/status/2131734387226038409">An Astra connected to Recast AI MCP makes a clip</a></b><br>
+<sub>A 32-second clip; the authors say Astra was connected to Recast AI MCP with their past work, then coded the transitions and graphics and made its own beat at $0 new generation cost.</sub><br>
 <sub><b>How it was made</b>: Recast AI · author says: Connected to Recast AI MCP with past work; Coded transitions and graphics, made its own beat; $0 in new generation costs</sub><br>
 <sub><a href="https://x.com/recastaixyz">@recastaixyz</a> · 579 views · 15 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/recastaixyz/status/2131734387226038409">Post</a> · <a href="https://video.twimg.com/amplify_video/2131733954940067840/vid/avc1/1920x1080/xZjEmPYtpKI9Rm5p.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/Tao100086/status/2131507973969289453"><img src="https://pbs.twimg.com/amplify_video_thumb/2131505455042318336/img/1WJCg5mK2uvixstQ.jpg" width="260" alt="6.3 Astra版本的百变鹈鹕来了,孩子做的不错了,看的出来中间过程很有Agentic的自主性,自我思考修正。"></a><br>
-<sub>“6.3 Astra版本的百变鹈鹕来了,孩子做的不错了,看的出来中间过程很有Agentic的自主性,自我思考修正。 最后出片用了Plus账号的30%的5H limits,5%的周额度。”</sub><br>
+<a href="https://x.com/Tao100086/status/2131507973969289453"><img src="https://pbs.twimg.com/amplify_video_thumb/2131505455042318336/img/1WJCg5mK2uvixstQ.jpg" width="260" alt="A shape-shifting pelican, the Astra version"></a><br>
+<b><a href="https://x.com/Tao100086/status/2131507973969289453">A shape-shifting pelican, the Astra version</a></b><br>
+<sub>A 33-second shape-changing pelican; the author says the process looked agentic, with self-correction, and used 30% of a Plus 5-hour limit and 5% of the weekly one.</sub><br>
 <sub><b>How it was made</b>: author says: Used 30% of Plus 5-hour limit, 5% of weekly</sub><br>
 <sub><a href="https://x.com/Tao100086">@Tao100086</a> · 5.6K views · 35 likes · Dec 11</sub><br>
 <sub><a href="https://x.com/Tao100086/status/2131507973969289453">Post</a> · <a href="https://video.twimg.com/amplify_video/2131505455042318336/vid/avc1/1920x1080/YnI2Tfokq-AbiAAT.mp4">▶ Watch (MP4)</a></sub>
 </td>
+<td width="33%" valign="top">
+<a href="https://x.com/fiyalkin/status/2131739649181663569"><img src="https://pbs.twimg.com/amplify_video_thumb/2131738373668683776/img/dSzgwOhx5X3QB1jC.jpg" width="260" alt="A cross-chain swap widget and explainer video"></a><br>
+<b><a href="https://x.com/fiyalkin/status/2131739649181663569">A cross-chain swap widget and explainer video</a></b><br>
+<sub>A widget that adds cross-chain token swaps to a neobank using Delora Protocol; the author says it ran 33 seconds after the request and the explainer video took 5 minutes.</sub><br>
+<sub><b>How it was made</b>: author says: Widget running 33 seconds later; Explainer video made in 5 minutes</sub><br>
+<sub><a href="https://x.com/fiyalkin">@fiyalkin</a> · 1.2K views · 18 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/fiyalkin/status/2131739649181663569">Post</a> · <a href="https://video.twimg.com/amplify_video/2131738373668683776/vid/avc1/1920x1080/kg4AaFawPlLCNXv9.mp4">▶ Watch (MP4)</a></sub>
+</td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://x.com/lucian__03/status/2132117497143050627"><img src="https://pbs.twimg.com/amplify_video_thumb/2132116764473573376/img/d6sWxc7IyzFjuEk_.jpg" width="260" alt="GPT-6.3 Astra한테 세상에서 가장 복잡한 기계 내부를 만들어보라고 했습니다..."></a><br>
-<sub>“GPT-6.3 Astra한테 세상에서 가장 복잡한 기계 내부를 만들어보라고 했습니다... 이번에도 외부 3D 모델 1도 사용하지 않았고, 외부 이미지도 사용하지 않았습니다. → 오직 Three.js 기반의 코드로만 만들어준 결과물입니다. 근데 이번에는 단순히 수많은 톱니바퀴를…”</sub><br>
+<a href="https://x.com/lucian__03/status/2132117497143050627"><img src="https://pbs.twimg.com/amplify_video_thumb/2132116764473573376/img/d6sWxc7IyzFjuEk_.jpg" width="260" alt="The inside of the world's most complex machine"></a><br>
+<b><a href="https://x.com/lucian__03/status/2132117497143050627">The inside of the world's most complex machine</a></b><br>
+<sub>A 21-second Three.js machine interior; the author says it used only Three.js code with no external models, synthesized machine sounds, and Persistent mode.</sub><br>
 <sub><b>How it was made</b>: Three.js · author says: Only Three.js code, no external models or images; Machine sounds also synthesized in code; Made with Astra's Persistent mode</sub><br>
 <sub><a href="https://x.com/lucian__03">@lucian__03</a> · 830 views · 21 likes · Dec 13</sub><br>
 <sub><a href="https://x.com/lucian__03/status/2132117497143050627">Post</a> · <a href="https://video.twimg.com/amplify_video/2132116764473573376/vid/avc1/3840x2160/XkMdq-owj0oj1lFp.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/mirochill/status/2132087433797804229"><img src="https://pbs.twimg.com/amplify_video_thumb/2132087317590351872/img/IBsxxKc8dbM7kI0u.jpg" width="260" alt="Quelques one-shots d'animaux sur Blender avec 6.3 Astra Persistent"></a><br>
-<sub>“Quelques one-shots d'animaux sur Blender avec 6.3 Astra Persistent”</sub><br>
+<a href="https://x.com/mirochill/status/2132087433797804229"><img src="https://pbs.twimg.com/amplify_video_thumb/2132087317590351872/img/IBsxxKc8dbM7kI0u.jpg" width="260" alt="Blender animals, each in one shot, in Persistent mode"></a><br>
+<b><a href="https://x.com/mirochill/status/2132087433797804229">Blender animals, each in one shot, in Persistent mode</a></b><br>
+<sub>A 38-second set of animals in Blender; the author says each was one shot and made with Astra's Persistent mode.</sub><br>
 <sub><b>How it was made</b>: Blender · author says: Each animal one-shot in Blender; Used Astra's Persistent mode</sub><br>
 <sub><a href="https://x.com/mirochill">@mirochill</a> · 431 views · 19 likes · Dec 13</sub><br>
 <sub><a href="https://x.com/mirochill/status/2132087433797804229">Post</a> · <a href="https://video.twimg.com/amplify_video/2132087317590351872/vid/avc1/1280x720/5UJDhb3wzC5BxihZ.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/mseymari_/status/2131862424064340236"><img src="https://pbs.twimg.com/amplify_video_thumb/2131844502314774528/img/NDX7iGb0EwKlrd0d.jpg" width="260" alt="کاربری با GPT-6.3 Astra آپارتمان Rick Deckard در فیلم Blade Runner رو داخل…"></a><br>
-<sub>“کاربری با GPT-6.3 Astra آپارتمان Rick Deckard در فیلم Blade Runner رو داخل Unreal Engine⁠ 5.9 بازسازی کرده!!! اگر دقیق‌تر بخوام بگم مدل GPT-6.3 Astra با بررسی…”</sub><br>
-<sub><i>Shared by @mseymari_; someone else made it.</i></sub><br>
-<sub><b>How it was made</b>: Blender, Unreal Engine 5.9 · author says: Built from Blade Runner images and references; Blender via MCP, run live in Unreal Engine 5.9</sub><br>
-<sub><a href="https://x.com/mseymari_">@mseymari_</a> · 819 views · 19 likes · Dec 12</sub><br>
-<sub><a href="https://x.com/mseymari_/status/2131862424064340236">Post</a> · <a href="https://video.twimg.com/amplify_video/2131844502314774528/vid/avc1/3840x2160/YU1bWsPaDTcvaEMt.mp4">▶ Watch (MP4)</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://x.com/Untethered_X/status/2131659527212966205"><img src="https://pbs.twimg.com/amplify_video_thumb/2131659261235412992/img/UqwtkRCmIAW-LMla.jpg" width="260" alt="GPT-6.3 Astra × Blender。"></a><br>
-<sub>“GPT-6.3 Astra × Blender。 0 模型,0 贴图,一段纯 Python 代码, 直出 20 秒《沙丘》风巨物降临镜头。 没有抽卡,没有扭曲的像素, 每一帧都是可随时修改的真实 3D 几何体与体积光。 这才是 3D 工作流的终局形态。”</sub><br>
-<sub><b>How it was made</b>: Blender, Python · author says: No models or textures, only Python code; 20-second shot</sub><br>
-<sub><a href="https://x.com/Untethered_X">@Untethered_X</a> · 1K views · 11 likes · Dec 12</sub><br>
-<sub><a href="https://x.com/Untethered_X/status/2131659527212966205">Post</a> · <a href="https://video.twimg.com/amplify_video/2131659261235412992/vid/avc1/1920x816/76uUv-CBSdQwdE5a.mp4">▶ Watch (MP4)</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/sammy_capital/status/2132089370416992640"><img src="https://pbs.twimg.com/amplify_video_thumb/2132086266749399040/img/L4VHlWxRihFT3dPZ.jpg" width="260" alt="this is a f*cking goldmine."></a><br>
-<sub>“this is a f*cking goldmine. GPT-6.3 Astra built this Amalfi cliffside villa and its infinity pool. Nobody opened Blender No downloaded models. No image…”</sub><br>
-<sub><b>How it was made</b>: Blender, Python · author says: No downloaded models or image textures · prompt: <i>“Build an Amalfi cliffside villa with a terrace and pool in Blender, from Python only. No downloaded models, no image textures”</i></sub><br>
-<sub><a href="https://x.com/sammy_capital">@sammy_capital</a> · 972 views · 19 likes · Dec 13</sub><br>
-<sub><a href="https://x.com/sammy_capital/status/2132089370416992640">Post</a> · <a href="https://video.twimg.com/amplify_video/2132086266749399040/vid/avc1/1080x1350/VJetZMs8RSwa5QX4.mp4">▶ Watch (MP4)</a> · <a href="https://github.com/FreeCAD/FreeCAD">Code</a> · <a href="https://github.com/openscad/openscad">Code</a> · <a href="https://github.com/CadQuery/cadquery">Code</a> · <a href="https://github.com/mrdoob/three.js">Code</a> · <a href="https://github.com/ahujasid/mcp-for-blender">Code</a> · <a href="https://github.com/MaximeHerpin/modular_tree">Code</a> · <a href="https://github.com/rlguy/Blender-FLIP-Fluids">Code</a> · <a href="https://github.com/mitsuba-renderer/mitsuba3">Code</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/bei351009016/status/2132117645290090632"><img src="https://pbs.twimg.com/amplify_video_thumb/2132096143483891713/img/VqVfysCmYlUuWLyH.jpg" width="260" alt="我已经不满足于Live 2D了, GPT 6.3 Astra + tripo mcp + Blender mcp分分钟制作一个3D数字人…"></a><br>
-<sub>“我已经不满足于Live 2D了, GPT 6.3 Astra + tripo mcp + Blender mcp分分钟制作一个3D数字人, 还加了NeDo做衣服物理和XPBD做头发物理效果。 但是使用物理动作捕捉做的动作看上去还有一点点僵硬。”</sub><br>
+<a href="https://x.com/bei351009016/status/2132117645290090632"><img src="https://pbs.twimg.com/amplify_video_thumb/2132096143483891713/img/VqVfysCmYlUuWLyH.jpg" width="260" alt="A 3D digital human via Tripo and Blender MCP"></a><br>
+<b><a href="https://x.com/bei351009016/status/2132117645290090632">A 3D digital human via Tripo and Blender MCP</a></b><br>
+<sub>A 10-second 3D digital human made with Astra driving Tripo and Blender over MCP; the author says NeDo gives cloth physics, XPBD hair, and motion comes from physics-based capture.</sub><br>
 <sub><b>How it was made</b>: Tripo, Blender, MCP · author says: Tripo and Blender driven via MCP; Cloth physics with NeDo, hair with XPBD; Motion from physics-based motion capture</sub><br>
 <sub><a href="https://x.com/bei351009016">@bei351009016</a> · 1.5K views · 14 likes · Dec 13</sub><br>
 <sub><a href="https://x.com/bei351009016/status/2132117645290090632">Post</a> · <a href="https://video.twimg.com/amplify_video/2132096143483891713/vid/avc1/1440x1800/NYw1eULmGr5f2mF9.mp4">▶ Watch (MP4)</a></sub>
@@ -605,146 +719,147 @@
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://x.com/infernoxbt/status/2132019686409933203"><img src="https://pbs.twimg.com/amplify_video_thumb/2131846017381191680/img/Zh-Vw0H9aK7Eh8Nz.jpg" width="260" alt="F*CK YES... GPT 6.3 Astra is INSANE at motion design this was created entirely…"></a><br>
-<sub>“F*CK YES... GPT 6.3 Astra is INSANE at motion design this was created entirely inside ChatGPT with minimal prompting. music, sound effects and visual assets…”</sub><br>
+<a href="https://x.com/Madhav_goyal_/status/2131958446065098783"><img src="https://pbs.twimg.com/amplify_video_thumb/2131958431225630720/img/OeSTCVLG2hNcAfSP.jpg" width="260" alt="Astra solving 9 of 10 LIBERO-Long tasks"></a><br>
+<b><a href="https://x.com/Madhav_goyal_/status/2131958446065098783">Astra solving 9 of 10 LIBERO-Long tasks</a></b><br>
+<sub>A 38-second clip from a thread in which the author reports Astra succeeding at nine of ten simulated LIBERO-Long tasks.</sub><br>
+<sub><a href="https://x.com/Madhav_goyal_">@Madhav_goyal_</a> · 603 views · 11 likes · Dec 13</sub><br>
+<sub><a href="https://x.com/Madhav_goyal_/status/2131958446065098783">Post</a> · <a href="https://video.twimg.com/amplify_video/2131958431225630720/vid/avc1/780x720/gjJrrMfJLe7mFjrh.mp4?tag=16">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/infernoxbt/status/2132019686409933203"><img src="https://pbs.twimg.com/amplify_video_thumb/2131846017381191680/img/Zh-Vw0H9aK7Eh8Nz.jpg" width="260" alt="A motion design piece made inside ChatGPT"></a><br>
+<b><a href="https://x.com/infernoxbt/status/2132019686409933203">A motion design piece made inside ChatGPT</a></b><br>
+<sub>A one-minute motion design piece; the author says it was made inside ChatGPT with minimal prompting, with music, effects and assets through Magnific MCP.</sub><br>
 <sub><b>How it was made</b>: ChatGPT, Magnific MCP · author says: Made inside ChatGPT with minimal prompting; Music, SFX and assets via Magnific MCP</sub><br>
 <sub><a href="https://x.com/infernoxbt">@infernoxbt</a> · 443 views · 9 likes · Dec 13</sub><br>
 <sub><a href="https://x.com/infernoxbt/status/2132019686409933203">Post</a> · <a href="https://video.twimg.com/amplify_video/2131846017381191680/vid/avc1/1280x720/MsHZxPdkOQTd2RHB.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/irinatoxi/status/2132050622929060301"><img src="https://pbs.twimg.com/amplify_video_thumb/2132048315906756609/img/d9hbKvtmWzYoGNZ1.jpg" width="260" alt="I gave GPT-6.3 Astra the evidence of an event and asked it to figure out what…"></a><br>
-<sub>“I gave GPT-6.3 Astra the evidence of an event and asked it to figure out what happened before. The experiment was simple: show AI the final positions of…”</sub><br>
+<a href="https://x.com/irinatoxi/status/2132050622929060301"><img src="https://pbs.twimg.com/amplify_video_thumb/2132048315906756609/img/d9hbKvtmWzYoGNZ1.jpg" width="260" alt="Three Astra agents reconstructing what happened before an event"></a><br>
+<b><a href="https://x.com/irinatoxi/status/2132050622929060301">Three Astra agents reconstructing what happened before an event</a></b><br>
+<sub>A 37-second demo; the author says three Astra agents worked together from evidence of an event and tested shots through physics simulations.</sub><br>
 <sub><b>How it was made</b>: author says: Three Astra agents worked together; Tested shots through physics simulations</sub><br>
 <sub><a href="https://x.com/irinatoxi">@irinatoxi</a> · 694 views · 12 likes · Dec 13</sub><br>
 <sub><a href="https://x.com/irinatoxi/status/2132050622929060301">Post</a> · <a href="https://video.twimg.com/amplify_video/2132048315906756609/vid/avc1/1948x1080/_kxaEk8K693nE8wF.mp4">▶ Watch (MP4)</a></sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://x.com/jurlycat/status/2131985763130630605"><img src="https://pbs.twimg.com/amplify_video_thumb/2131985721263362048/img/odyXM6xV6cPwA_dk.jpg" width="260" alt="Someone turned a single anime illustration into a real-time VTuber using Nano…"></a><br>
-<sub>“Someone turned a single anime illustration into a real-time VTuber using Nano Banana 3 and GPT-6.3 Astra. • Nano Banana 3 split the character into 47 layers •…”</sub><br>
-<sub><i>Shared by @jurlycat; someone else made it.</i></sub><br>
-<sub><b>How it was made</b>: Nano Banana 3, WebGL 2, MediaPipe · author says: Nano Banana 3 split it into 47 layers; Astra refined head, eye and mouth motion; MediaPipe tracks 52 expressions locally</sub><br>
-<sub><a href="https://x.com/jurlycat">@jurlycat</a> · 529 views · 11 likes · Dec 13</sub><br>
-<sub><a href="https://x.com/jurlycat/status/2131985763130630605">Post</a> · <a href="https://video.twimg.com/amplify_video/2131985721263362048/vid/avc1/1000x1400/o7HDU_OLSjV8Gerc.mp4">▶ Watch (MP4)</a> · <a href="https://github.com/Misakago/langcore-live2d-studio">Code</a></sub>
-</td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://x.com/Densitylucky/status/2131599931677020439"><img src="https://pbs.twimg.com/amplify_video_thumb/2131558663294984192/img/peQU_i5ShJydfxnX.jpg" width="260" alt="只发了两个字“你好”,让 GPT-6.3 Astra 给自己做了一条 42 秒的 3D 宣传片,看完真的有点被戳到 😭…"></a><br>
-<sub>“只发了两个字“你好”,让 GPT-6.3 Astra 给自己做了一条 42 秒的 3D 宣传片,看完真的有点被戳到 😭 一只戴着红围巾、坐着小纸船的小机器人“阿斯特拉”,在月光海面上自己写了台词、配了中文语音和钢琴曲…”</sub><br>
-<sub><b>How it was made</b>: author says: Prompt was just 'hello' in Chinese; Astra wrote the lines, Chinese voice and piano · prompt: <i>“你好”</i></sub><br>
-<sub><a href="https://x.com/Densitylucky">@Densitylucky</a> · 736 views · 13 likes · Dec 12</sub><br>
-<sub><a href="https://x.com/Densitylucky/status/2131599931677020439">Post</a> · <a href="https://video.twimg.com/amplify_video/2131558663294984192/vid/avc1/1920x1080/X6Z4r73EU8V7o9fF.mp4">▶ Watch (MP4)</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/TimJayas/status/2131711714366464101"><img src="https://pbs.twimg.com/amplify_video_thumb/2131711154871533568/img/Phdf3PKeoToi4wHC.jpg" width="260" alt="HOLY i’m able to run this GPT-6.3 Astra build in my phone browser 💀 this took…"></a><br>
-<sub>“HOLY i’m able to run this GPT-6.3 Astra build in my phone browser 💀 this took 3 hours to build with GPT-6.3 Astra on persistent effort”</sub><br>
-<sub><b>How it was made</b>: author says: Took 3 hours on persistent effort; Runs in a phone browser</sub><br>
-<sub><a href="https://x.com/TimJayas">@TimJayas</a> · 1.4K views · 13 likes · Dec 12</sub><br>
-<sub><a href="https://x.com/TimJayas/status/2131711714366464101">Post</a> · <a href="https://video.twimg.com/amplify_video/2131711154871533568/vid/avc1/1206x2356/NeDU7Fhm4moEHFbu.mp4">▶ Watch (MP4)</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/bamitav/status/2131914076498624741"><img src="https://pbs.twimg.com/amplify_video_thumb/2131914051634728960/img/f2AygDDJEZEmDUvl.jpg" width="260" alt="GPT-6.3 Astra meets Physical AI!"></a><br>
-<sub>“GPT-6.3 Astra meets Physical AI! A simulation featuring Unitree's G1 humanoid demonstrates how Astra could analyse robot movements, understand spatial…”</sub><br>
+<a href="https://x.com/bamitav/status/2131914076498624741"><img src="https://pbs.twimg.com/amplify_video_thumb/2131914051634728960/img/f2AygDDJEZEmDUvl.jpg" width="260" alt="Astra with video, audio and physics sims"></a><br>
+<b><a href="https://x.com/bamitav/status/2131914076498624741">Astra with video, audio and physics sims</a></b><br>
+<sub>A 96-second demo that combines video, audio, object recognition and NVIDIA physics simulations; someone else made it.</sub><br>
 <sub><i>Shared by @bamitav; someone else made it.</i></sub><br>
 <sub><b>How it was made</b>: author says: Combined video, audio, object recognition, NVIDIA physics sims</sub><br>
 <sub><a href="https://x.com/bamitav">@bamitav</a> · 1.1K views · 8 likes · Dec 13</sub><br>
 <sub><a href="https://x.com/bamitav/status/2131914076498624741">Post</a> · <a href="https://video.twimg.com/amplify_video/2131914051634728960/vid/avc1/716x1274/fs2VTQ-wwQ7TTxY_.mp4">▶ Watch (MP4)</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
-<a href="https://x.com/huagechen/status/2132055910596198805"><img src="https://pbs.twimg.com/amplify_video_thumb/2131607858836021248/img/SAOxLp-jksItvUsZ.jpg" width="260" alt="AI 持久模式是智商税?我早上刚说完就被打脸了💥 有人用 GPT-6.3 Astra 智能体做了东京地铁模拟器,13 条线路全能开,41 万浏览。"></a><br>
-<sub>“AI 持久模式是智商税?我早上刚说完就被打脸了💥 有人用 GPT-6.3 Astra 智能体做了东京地铁模拟器,13 条线路全能开,41 万浏览。 AA 测它花 3 倍钱少 1 分,可长链路编程活只有它啃得下来。 贵有贵的道理,还是智商税?”</sub><br>
+<a href="https://x.com/IntimacyLabX/status/2131766119123812371"><img src="https://pbs.twimg.com/amplify_video_thumb/2131765881214803970/img/EOAy59Y1cgTZsXBh.jpg" width="260" alt="Six parallel Astra agents make a 27-second animation"></a><br>
+<b><a href="https://x.com/IntimacyLabX/status/2131766119123812371">Six parallel Astra agents make a 27-second animation</a></b><br>
+<sub>A 1080p animation made through ChatGPT Dots; the author says six Astra agents ran in parallel, one prompt, under five minutes.</sub><br>
+<sub><b>How it was made</b>: ChatGPT Dots, Codex · author says: Six Astra agents ran in parallel; One prompt, under 5 minutes; 27-second 1080p animation</sub><br>
+<sub><a href="https://x.com/IntimacyLabX">@IntimacyLabX</a> · 878 views · 10 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/IntimacyLabX/status/2131766119123812371">Post</a> · <a href="https://video.twimg.com/amplify_video/2131765881214803970/vid/avc1/1920x1080/HC-8KSGKGfaTebPl.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/huagechen/status/2132055910596198805"><img src="https://pbs.twimg.com/amplify_video_thumb/2131607858836021248/img/SAOxLp-jksItvUsZ.jpg" width="260" alt="A Tokyo subway simulator with 13 lines"></a><br>
+<b><a href="https://x.com/huagechen/status/2132055910596198805">A Tokyo subway simulator with 13 lines</a></b><br>
+<sub>A Tokyo subway simulator with all 13 lines running, built by someone else with an Astra agent and cited as proof persistent mode is worth it.</sub><br>
 <sub><i>Shared by @huagechen; someone else made it.</i></sub><br>
 <sub><a href="https://x.com/huagechen">@huagechen</a> · 485 views · 5 likes · Dec 13</sub><br>
 <sub><a href="https://x.com/huagechen/status/2132055910596198805">Post</a> · <a href="https://video.twimg.com/amplify_video/2131607858836021248/vid/avc1/1920x1080/fZB4pw4tHuZGR033.mp4">▶ Watch (MP4)</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
-<a href="https://x.com/zhang_baoqing/status/2132043418088206589"><img src="https://pbs.twimg.com/amplify_video_thumb/2131957509783224320/img/Kh_R7m-kr9yyS05f.jpg" width="260" alt="这个有点震惊到我了 随手录了一段自己敲键盘的视频 丢给 GPT-6.3 Astra Persistent 问它能看出自己打了什么字…"></a><br>
-<sub>“这个有点震惊到我了 随手录了一段自己敲键盘的视频 丢给 GPT-6.3 Astra Persistent 问它能看出自己打了什么字 模型靠声音加画面直接把原文还原出来了 上午你们传地那个写字视频 那个还能靠笔头的活动轨迹分析 但是这个没法分析轨迹啊”</sub><br>
-<sub><b>How it was made</b>: author says: Gave a typing video to Astra Persistent; Recovered text from sound plus visuals</sub><br>
-<sub><a href="https://x.com/zhang_baoqing">@zhang_baoqing</a> · 379 views · 5 likes · Dec 13</sub><br>
-<sub><a href="https://x.com/zhang_baoqing/status/2132043418088206589">Post</a> · <a href="https://video.twimg.com/amplify_video/2131957509783224320/vid/avc1/1080x1920/lzdZHjcsO8CSI_2v.mp4">▶ Watch (MP4)</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/kmushegi/status/2131472645778784422"><img src="https://pbs.twimg.com/amplify_video_thumb/2131472109763485696/img/W_l7xsWnKM-sgo2z.jpg" width="260" alt="i ordered an XLeRobot and while i wait for it to arrive i had GPT-6.3 Astra…"></a><br>
-<sub>“i ordered an XLeRobot and while i wait for it to arrive i had GPT-6.3 Astra build a MuJoCo sim of my apartment and a control harness that mimics the hardware…”</sub><br>
+<a href="https://x.com/kmushegi/status/2131472645778784422"><img src="https://pbs.twimg.com/amplify_video_thumb/2131472109763485696/img/W_l7xsWnKM-sgo2z.jpg" width="260" alt="A MuJoCo sim of an apartment for a home robot"></a><br>
+<b><a href="https://x.com/kmushegi/status/2131472645778784422">A MuJoCo sim of an apartment for a home robot</a></b><br>
+<sub>Astra built a MuJoCo simulation of the author's apartment and a control harness that mimics an XLeRobot's hardware, so chores can start in sim before it arrives.</sub><br>
 <sub><b>How it was made</b>: MuJoCo · author says: Control harness mimics the robot hardware</sub><br>
 <sub><a href="https://x.com/kmushegi">@kmushegi</a> · 385 views · 13 likes · Dec 11</sub><br>
 <sub><a href="https://x.com/kmushegi/status/2131472645778784422">Post</a> · <a href="https://video.twimg.com/amplify_video/2131472109763485696/vid/avc1/1204x644/W-OhRLhAJHLrstXk.mp4">▶ Watch (MP4)</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
-<a href="https://x.com/pridgenmd/status/2131540283368341835"><img src="https://pbs.twimg.com/amplify_video_thumb/2131535831353671680/img/Vkd-lMgMg-hGrpKC.jpg" width="260" alt="I asked @OpenAI’s brand new GPT-6.3 Astra to pass a block between two robotic…"></a><br>
-<sub>“I asked @OpenAI’s brand new GPT-6.3 Astra to pass a block between two robotic arms in a surgical training simulator. It succeeded 9 out of 10 times! Astra 6.2…”</sub><br>
+<a href="https://x.com/p_rabtsevich/status/2131502822831305092"><img src="https://pbs.twimg.com/amplify_video_thumb/2131488666606268416/img/p9lXHAZnXyvmvyZF.jpg" width="260" alt="Comparing two gameplay clips in Codex"></a><br>
+<b><a href="https://x.com/p_rabtsevich/status/2131502822831305092">Comparing two gameplay clips in Codex</a></b><br>
+<sub>The author gives Astra two gameplay clips in Codex, asks it to compare them and lets it change the game based on what it finds.</sub><br>
+<sub><b>How it was made</b>: Codex · author says: Gave it two gameplay clips to compare and fix</sub><br>
+<sub><a href="https://x.com/p_rabtsevich">@p_rabtsevich</a> · 709 views · 14 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/p_rabtsevich/status/2131502822831305092">Post</a> · <a href="https://video.twimg.com/amplify_video/2131488666606268416/vid/avc1/1920x1080/Fz1Nmao3MvGCwDbk.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/pridgenmd/status/2131540283368341835"><img src="https://pbs.twimg.com/amplify_video_thumb/2131535831353671680/img/Vkd-lMgMg-hGrpKC.jpg" width="260" alt="Passing a block between two surgical robot arms"></a><br>
+<b><a href="https://x.com/pridgenmd/status/2131540283368341835">Passing a block between two surgical robot arms</a></b><br>
+<sub>A 14-second simulation in which Astra is asked to hand a block from one robotic arm to the other in a surgical training simulator.</sub><br>
 <sub><a href="https://x.com/pridgenmd">@pridgenmd</a> · 3.3K views · 31 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/pridgenmd/status/2131540283368341835">Post</a> · <a href="https://video.twimg.com/amplify_video/2131535831353671680/vid/avc1/1920x1080/mMZuT5pIwasNdkf7.mp4">▶ Watch (MP4)</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
-<a href="https://x.com/imikerussell/status/2131510278424551483"><img src="https://pbs.twimg.com/amplify_video_thumb/2131510101483585536/img/8mUMXdKvOYMbJbpn.jpg" width="260" alt="This is insane."></a><br>
-<sub>“This is insane. I gave GPT-6.3 Astra one prompt in persistent mode. Make a 90 second film called One Day in Cyprus. There is no video model here. It wrote its…”</sub><br>
+<a href="https://x.com/akira_papa_IT/status/2131564640400482343"><img src="https://pbs.twimg.com/amplify_video_thumb/2131563970326843392/img/FDhGE-wGPprb23Bg.jpg" width="260" alt="Computer use running a test by itself"></a><br>
+<b><a href="https://x.com/akira_papa_IT/status/2131564640400482343">Computer use running a test by itself</a></b><br>
+<sub>The model runs a test through computer use, reading and checking test data at speed while the author keeps hands off; a 15-second clip.</sub><br>
+<sub><b>How it was made</b>: Codex · author says: Test handed off via computer use; The author did not touch the controls</sub><br>
+<sub><a href="https://x.com/akira_papa_IT">@akira_papa_IT</a> · 2.2K views · 31 likes · Dec 12</sub><br>
+<sub><a href="https://x.com/akira_papa_IT/status/2131564640400482343">Post</a> · <a href="https://video.twimg.com/amplify_video/2131563970326843392/vid/avc1/1566x962/7mxuhZw6-3NCimCN.mp4">▶ Watch (MP4)</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/imikerussell/status/2131510278424551483"><img src="https://pbs.twimg.com/amplify_video_thumb/2131510101483585536/img/8mUMXdKvOYMbJbpn.jpg" width="260" alt="A 90-second film from its own 3D renderer"></a><br>
+<b><a href="https://x.com/imikerussell/status/2131510278424551483">A 90-second film from its own 3D renderer</a></b><br>
+<sub>From one prompt in persistent mode, the model wrote its own 3D renderer instead of using a video model and made a 90-second video; the author says it took an hour.</sub><br>
 <sub><b>How it was made</b>: author says: One prompt in persistent mode; No video model; wrote its own 3D renderer; Took one hour</sub><br>
 <sub><a href="https://x.com/imikerussell">@imikerussell</a> · 689 views · 6 likes · Dec 11</sub><br>
 <sub><a href="https://x.com/imikerussell/status/2131510278424551483">Post</a> · <a href="https://video.twimg.com/amplify_video/2131510101483585536/vid/avc1/1920x1080/qArCnFgsppJBU6jd.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/ThirdPlayerAI/status/2131499750847602819"><img src="https://pbs.twimg.com/amplify_video_thumb/2131499716714299393/img/S9nDVoIGNROOSs1K.jpg" width="260" alt="我用 6.3 astra试做个机器人短片 灵感来源于马斯克说的 机器人造机器人 机器人再给人类提供物质 人类就可以闲了"></a><br>
-<sub>“我用 6.3 astra试做个机器人短片 灵感来源于马斯克说的 机器人造机器人 机器人再给人类提供物质 人类就可以闲了”</sub><br>
-<sub><a href="https://x.com/ThirdPlayerAI">@ThirdPlayerAI</a> · 649 views · 7 likes · Dec 11</sub><br>
-<sub><a href="https://x.com/ThirdPlayerAI/status/2131499750847602819">Post</a> · <a href="https://video.twimg.com/amplify_video/2131499716714299393/vid/avc1/1280x720/80DAbwWeU2uguLFd.mp4">▶ Watch (MP4)</a></sub>
+<a href="https://x.com/mika_systems/status/2131505029903515655"><img src="https://pbs.twimg.com/amplify_video_thumb/2131502438431559680/img/15YGhwlZOTIxNfyl.jpg" width="260" alt="An iOS app built by a four-model team"></a><br>
+<b><a href="https://x.com/mika_systems/status/2131505029903515655">An iOS app built by a four-model team</a></b><br>
+<sub><code>💬 Prompt</code></sub><br>
+<sub>The author says one idea went to App Store review in 2 h 12 min: Astra planned and checked, Fable 5.2 wrote code, run in Codex with Expo.</sub><br>
+<sub><b>How it was made</b>: Codex, Claude Code, Gemini CLI, Expo · author says: Idea to App Store review in 2h 12m; Astra planned and checked; Fable 5.2 wrote code; Run in Codex with max reasoning · prompt: <i>“you're the boss of a 4-model team. read my one-page idea and build it as an iOS app with Expo.”</i></sub><br>
+<sub><a href="https://x.com/mika_systems">@mika_systems</a> · 1.3K views · 7 likes · Dec 11</sub><br>
+<sub><a href="https://x.com/mika_systems/status/2131505029903515655">Post</a> · <a href="https://video.twimg.com/amplify_video/2131502438431559680/vid/avc1/1080x1350/xg5r3TJdM16Ilge9.mp4">▶ Watch (MP4)</a></sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://x.com/tlakomy/status/2131551614444208489"><img src="https://pbs.twimg.com/amplify_video_thumb/2131551532378103808/img/9XvR9EZIVaKy4sYm.jpg" width="260" alt="I was told AI would never get this good."></a><br>
-<sub>“I was told AI would never get this good. GPT-6.3 Astra + Runway MCP”</sub><br>
+<a href="https://x.com/tlakomy/status/2131551614444208489"><img src="https://pbs.twimg.com/amplify_video_thumb/2131551532378103808/img/9XvR9EZIVaKy4sYm.jpg" width="260" alt="A 2-minute video made through Runway MCP"></a><br>
+<b><a href="https://x.com/tlakomy/status/2131551614444208489">A 2-minute video made through Runway MCP</a></b><br>
+<sub>A 120-second piece made with GPT-6.3 Astra connected to a Runway MCP; the post doesn't say what it shows.</sub><br>
 <sub><b>How it was made</b>: Runway MCP</sub><br>
 <sub><a href="https://x.com/tlakomy">@tlakomy</a> · 1.2K views · 18 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/tlakomy/status/2131551614444208489">Post</a> · <a href="https://video.twimg.com/amplify_video/2131551532378103808/vid/avc1/960x540/j_L9qRD6pUK_aFVu.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/jerrod_lew/status/2131558758761517287"><img src="https://pbs.twimg.com/amplify_video_thumb/2131558649650974720/img/uQZ2fWnVgQypqDaL.jpg" width="260" alt="GPT-6.3 Astra and the Magnific MCP is fantastic."></a><br>
-<sub>“GPT-6.3 Astra and the Magnific MCP is fantastic. ChatGPT created a 3D scene in Magnific, generated images with Nano Banana 3 and then used Seedance 2.5 to…”</sub><br>
+<a href="https://x.com/jerrod_lew/status/2131558758761517287"><img src="https://pbs.twimg.com/amplify_video_thumb/2131558649650974720/img/uQZ2fWnVgQypqDaL.jpg" width="260" alt="A 3D scene built through Magnific MCP"></a><br>
+<b><a href="https://x.com/jerrod_lew/status/2131558758761517287">A 3D scene built through Magnific MCP</a></b><br>
+<sub>A 55-second piece where Astra built the 3D scene in Magnific, with images from Nano Banana 3 animated in Seedance 2.5.</sub><br>
 <sub><b>How it was made</b>: Magnific, Nano Banana 3, Seedance 2.5 · author says: Astra built the 3D scene in Magnific; Images made with Nano Banana 3; Animated with Seedance 2.5</sub><br>
 <sub><a href="https://x.com/jerrod_lew">@jerrod_lew</a> · 1.9K views · 36 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/jerrod_lew/status/2131558758761517287">Post</a> · <a href="https://video.twimg.com/amplify_video/2131558649650974720/vid/avc1/1920x1080/mJHY4zXe8G6mWz-M.mp4">▶ Watch (MP4)</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/xiaomovps/status/2131565486416752714"><img src="https://pbs.twimg.com/amplify_video_thumb/2131564764715499520/img/eiuJ8_sVJt1fbVJY.jpg" width="260" alt="卧槽,GPT-6.3 Astra 复刻了 SpaceX 海上火箭回收,太震撼了🔥 OpenAI 刚发布新一代旗舰 GPT-6.3…"></a><br>
-<sub>“卧槽,GPT-6.3 Astra 复刻了 SpaceX 海上火箭回收,太震撼了🔥 OpenAI 刚发布新一代旗舰 GPT-6.3 Astra,我第一时间塞进 Pi Agent 开 high 档实测了一把,感觉一切都回来了 我直接跑了一个 SpaceX 火箭回收,直接是用代码生成的,整体全靠一个个 40 KB 的…”</sub><br>
-<sub><b>How it was made</b>: Pi Agent, Chrome · author says: Ran in Pi Agent, under 16 minutes; 31 turns, 57 tool calls, $2.10 total; Checked 37 renders itself, fixed over 3 rounds</sub><br>
-<sub><a href="https://x.com/xiaomovps">@xiaomovps</a> · 1.9K views · 7 likes · Dec 12</sub><br>
-<sub><a href="https://x.com/xiaomovps/status/2131565486416752714">Post</a> · <a href="https://video.twimg.com/amplify_video/2131564764715499520/vid/avc1/1920x1080/etlmBbqOe0eiRv0s.mp4">▶ Watch (MP4)</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://x.com/tianren/status/2131554486267126240"><img src="https://pbs.twimg.com/amplify_video_thumb/2131553389553074176/img/5kBuxe-2-JQazlx2.jpg" width="260" alt="gpt 6.3 astra has something truly unique: a sense of when things happened in…"></a><br>
-<sub>“gpt 6.3 astra has something truly unique: a sense of when things happened in audio i tested astra against other audio native models like gemini 4 neon and…”</sub><br>
-<sub><b>How it was made</b>: vs Gemini 4 Neon, Qwen3-Omni · author says: Task: count sounds between spoken words</sub><br>
-<sub><a href="https://x.com/tianren">@tianren</a> · 854 views · 10 likes · Dec 12</sub><br>
-<sub><a href="https://x.com/tianren/status/2131554486267126240">Post</a> · <a href="https://video.twimg.com/amplify_video/2131553389553074176/vid/avc1/1080x1350/SJJHT1BS8so3A-m4.mp4">▶ Watch (MP4)</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/mikefutia/status/2131548458892812633"><img src="https://pbs.twimg.com/amplify_video_thumb/2131547577065652224/img/bTLTMfclxauKEG8_.jpg" width="260" alt="blown away by GPT 6.3 Astra for spying on competitor meta ads."></a><br>
-<sub>“blown away by GPT 6.3 Astra for spying on competitor meta ads. connect to ScaleBot MCP, ask Astra to find scaling AI drama ads from Resilia, and let it cook.”</sub><br>
+<a href="https://x.com/mikefutia/status/2131548458892812633"><img src="https://pbs.twimg.com/amplify_video_thumb/2131547577065652224/img/bTLTMfclxauKEG8_.jpg" width="260" alt="Checking competitor Meta ads via ScaleBot MCP"></a><br>
+<b><a href="https://x.com/mikefutia/status/2131548458892812633">Checking competitor Meta ads via ScaleBot MCP</a></b><br>
+<sub>A 24-second clip of the model looking into competitors' Meta ads through the ScaleBot MCP; the post gives no more detail.</sub><br>
 <sub><b>How it was made</b>: ScaleBot MCP</sub><br>
 <sub><a href="https://x.com/mikefutia">@mikefutia</a> · 2.5K views · 10 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/mikefutia/status/2131548458892812633">Post</a> · <a href="https://video.twimg.com/amplify_video/2131547577065652224/vid/avc1/1280x720/hZUkegpTo1XLETVm.mp4">▶ Watch (MP4)</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
-<a href="https://x.com/Arm4x/status/2131532273795408077"><img src="https://pbs.twimg.com/amplify_video_thumb/2131531627570376704/img/dyV6NbIyvnE56Kud.jpg" width="260" alt="GPT-6.3 Astra is amazing, this is about 20 minutes into building a Log Horizon…"></a><br>
-<sub>“GPT-6.3 Astra is amazing, this is about 20 minutes into building a Log Horizon MMO in Unreal Engine 5.9 with persistent reasoning. The goal is to match the…”</sub><br>
+<a href="https://x.com/Arm4x/status/2131532273795408077"><img src="https://pbs.twimg.com/amplify_video_thumb/2131531627570376704/img/dyV6NbIyvnE56Kud.jpg" width="260" alt="A Log Horizon MMO started in Unreal Engine 5.9"></a><br>
+<b><a href="https://x.com/Arm4x/status/2131532273795408077">A Log Horizon MMO started in Unreal Engine 5.9</a></b><br>
+<sub>A 5-second look at a Log Horizon MMO about 20 minutes into the build in Unreal Engine 5.9, using the model's persistent reasoning mode.</sub><br>
 <sub><b>How it was made</b>: Unreal Engine · author says: About 20 minutes into the build; Uses persistent reasoning mode</sub><br>
 <sub><a href="https://x.com/Arm4x">@Arm4x</a> · 4.4K views · 20 likes · Dec 11</sub><br>
 <sub><a href="https://x.com/Arm4x/status/2131532273795408077">Post</a> · <a href="https://video.twimg.com/amplify_video/2131531627570376704/vid/avc1/1920x1044/fFgbouWYgejYsBSw.mp4">▶ Watch (MP4)</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
-<a href="https://x.com/tlakomy/status/2131544982393925922"><img src="https://pbs.twimg.com/amplify_video_thumb/2131544923526586368/img/z0zZR5x3bONNMhYo.jpg" width="260" alt="GPT-6.3 Astra + Runway MCP experiments"></a><br>
-<sub>“GPT-6.3 Astra + Runway MCP experiments”</sub><br>
+<a href="https://x.com/tlakomy/status/2131544982393925922"><img src="https://pbs.twimg.com/amplify_video_thumb/2131544923526586368/img/z0zZR5x3bONNMhYo.jpg" width="260" alt="Runway MCP experiments"></a><br>
+<b><a href="https://x.com/tlakomy/status/2131544982393925922">Runway MCP experiments</a></b><br>
+<sub>A 40-second clip of experiments combining the model with a Runway MCP; the post doesn't say what they produce.</sub><br>
 <sub><b>How it was made</b>: Runway MCP</sub><br>
 <sub><a href="https://x.com/tlakomy">@tlakomy</a> · 810 views · 7 likes · Dec 12</sub><br>
 <sub><a href="https://x.com/tlakomy/status/2131544982393925922">Post</a> · <a href="https://video.twimg.com/amplify_video/2131544923526586368/vid/avc1/1280x720/_a0R_u5b3GS1vea9.mp4">▶ Watch (MP4)</a></sub>

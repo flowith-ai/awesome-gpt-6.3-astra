@@ -18,7 +18,7 @@ import { ROOT, UTM, getJson, opens, pool } from './lib.mjs';
 const args = process.argv.slice(2);
 const xSample = args.includes('--x') ? Number(args[args.indexOf('--x') + 1]) : Infinity;
 const EDGE = process.env.FLOWITH_EDGE || 'https://edge.flowith.io';
-const FILES = ['README.md', 'README.zh-CN.md', 'RESOURCES.md', 'RESOURCES.zh-CN.md', 'CHANGELOG.md', 'CONTRIBUTING.md',
+const FILES = ['README.md', 'README.zh-CN.md', 'RESOURCES.md', 'RESOURCES.zh-CN.md', 'INSIGHTS.md', 'INSIGHTS.zh-CN.md', 'CHANGELOG.md', 'CONTRIBUTING.md',
   'AGENTS.md', 'llms.txt', 'skills/gpt-6-3-astra-cases/SKILL.md',
   ...fs.readdirSync(path.join(ROOT, 'cases')).filter((f) => f.endsWith('.md')).sort().map((f) => `cases/${f}`),
   ...(fs.existsSync(path.join(ROOT, 'skills/gpt-6-3-astra-cases/recipes')) ? fs.readdirSync(path.join(ROOT, 'skills/gpt-6-3-astra-cases/recipes')).filter((f) => f.endsWith('.md')).sort().map((f) => `skills/gpt-6-3-astra-cases/recipes/${f}`) : [])];
