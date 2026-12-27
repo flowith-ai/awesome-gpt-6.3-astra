@@ -45,5 +45,6 @@ Use it to find ideas and reference cases. Name the author and link the original 
 - [Ready to rebuild](https://raw.githubusercontent.com/flowith-ai/awesome-gpt-6.3-astra/main/cases/rebuild.md): every work with code, a demo, a prompt or a recipe
 - [What the works tell us](https://raw.githubusercontent.com/flowith-ai/awesome-gpt-6.3-astra/main/INSIGHTS.md): one-prompt works, build times, effort settings, stacks and where the views go, computed from the data
 - [README](https://raw.githubusercontent.com/flowith-ai/awesome-gpt-6.3-astra/main/README.md): the 60 hottest, with covers
+- [What people make with GPT-6.3 Astra](https://oniverse.ai/collections/gpt-6-3-astra.md): the best of them on OpenUniverse, what each does well and how it was made
 - [Resources](https://raw.githubusercontent.com/flowith-ai/awesome-gpt-6.3-astra/main/RESOURCES.md): every resource, described
 - [How the list is kept](https://raw.githubusercontent.com/flowith-ai/awesome-gpt-6.3-astra/main/CONTRIBUTING.md): what gets in, quotes, credit and takedowns

@@ -534,6 +534,8 @@
 
 [全部 364 个 →](cases/rebuild.zh-CN.md)
 
+想知道最好的那些好在哪？OpenUniverse 逐个讲：[大家用 GPT‑6.3 Astra 做了什么](https://oniverse.ai/zh/collections/gpt-6-3-astra)、[先玩哪几个游戏](https://oniverse.ai/zh/collections/games-made-with-gpt-6-3-astra)、[能拆开看的开源作品](https://oniverse.ai/zh/collections/open-source)。
+
 <a id="stacks"></a>
 ## 🧱 按技术栈
 
@@ -639,6 +641,7 @@
 
 ## Flowith 的其他开源项目
 
+- [OpenUniverse](https://oniverse.ai/zh/collections): 每一类里最好的作品、它们是怎么做的，以及源码和 .blend 文件
 - [canvas-cowork](https://github.com/flowith-ai/canvas-cowork): 在 Claude Code、Codex 等 Agent 里用 Flowith
 - [OpenShanshui](https://github.com/flowith-ai/OpenShanshui): 开源 3D 山水，Blender Python 搭建
 - [vibe-puppet](https://github.com/flowith-ai/vibe-puppet): 一张图变成一整套角色 IP

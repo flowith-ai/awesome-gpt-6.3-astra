@@ -534,6 +534,8 @@ Every project, sorted the same way, is on its category page below.
 
 [All 364 →](cases/rebuild.md)
 
+Want to know what makes the best ones work? OpenUniverse goes through [what people make with GPT‑6.3 Astra](https://oniverse.ai/collections/gpt-6-3-astra), [the games to play first](https://oniverse.ai/collections/games-made-with-gpt-6-3-astra) and [open-source projects to take apart](https://oniverse.ai/collections/open-source).
+
 <a id="stacks"></a>
 ## 🧱 By stack
 
@@ -639,6 +641,7 @@ What each step makes lands on the same canvas, ready for the next. Nothing to in
 
 ## More from Flowith
 
+- [OpenUniverse](https://oniverse.ai/collections): The best works of each kind, how they were made, and their code and .blend files
 - [canvas-cowork](https://github.com/flowith-ai/canvas-cowork): Flowith in Claude Code, Codex and other agents
 - [OpenShanshui](https://github.com/flowith-ai/OpenShanshui): Open-source 3D ink landscape in Blender Python
 - [vibe-puppet](https://github.com/flowith-ai/vibe-puppet): One picture becomes a whole character IP
