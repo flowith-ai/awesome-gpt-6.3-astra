@@ -84,6 +84,7 @@ const L = {
     stackPageIntro: (n) => `**${n} works** whose posts name these tools. The ones with code, a demo, a prompt or a recipe come first, then the rest; each part is sorted by engagement.`,
     stackCols: ['Work', 'What you get', 'By', 'Views', 'Category'],
     insightsIntro: (n) => `What ${n} works and their authors' own words say about making things with GPT‑6.3 Astra. Every number is computed from the list each time it is built.`,
+    universe: (u) => `Want to know what makes the best ones work? OpenUniverse goes through [what people make with GPT‑6.3 Astra](${u('gpt-6-3-astra')}), [the games to play first](${u('games-made-with-gpt-6-3-astra')}) and [open-source projects to take apart](${u('open-source')}).`,
     insightsMore: 'All the numbers →',
     studioTitle: '🧰 Make your own, all on Flowith',
     studioLead: (r, names, url) => `1 in ${r} of the works here that name their tools also used a separate AI tool for pictures, clips, voice or music (${names}…), on top of a coding agent and often Blender. [Flowith](${url}) puts all of it on one canvas:`,
@@ -156,6 +157,7 @@ const L = {
     stackPageIntro: (n) => `**${n} 个作品**的帖子写到了这些工具。附了代码、演示、提示词或做法的排在前面，其余在后面，各自按互动热度排序。`,
     stackCols: ['作品', '附了什么', '作者', '播放', '分类'],
     insightsIntro: (n) => `从 ${n} 个作品和作者自己的话里，看用 GPT‑6.3 Astra 做东西是什么样子。每个数字都是每次生成页面时从清单里现算的。`,
+    universe: (u) => `想知道最好的那些好在哪？OpenUniverse 逐个讲：[大家用 GPT‑6.3 Astra 做了什么](${u('gpt-6-3-astra')})、[先玩哪几个游戏](${u('games-made-with-gpt-6-3-astra')})、[能拆开看的开源作品](${u('open-source')})。`,
     insightsMore: '全部数字 →',
     studioTitle: '🧰 自己做一个，全在 Flowith 上',
     studioLead: (r, names, url) => `这里写明了工具的作品里，每 ${r} 个就有 1 个除了写代码的 Agent（常常还有 Blender），还另开了 AI 工具做画面、视频、配音或配乐（${names}…）。[Flowith](${url}) 把这些都放在同一张画布上：`,
@@ -204,7 +206,11 @@ const L = {
   },
 };
 
+// OpenUniverse picks the works worth learning from, says how each was made, and keeps their code, demos and scene files at hand.
+const UNIVERSE = 'https://oniverse.ai';
+const universe = (lang, slug = '') => `${UNIVERSE}${lang === 'zh' ? '/zh' : ''}/collections${slug && '/' + slug}`;
 const MORE = [
+  { name: 'OpenUniverse', url: (lang) => universe(lang), en: 'The best works of each kind, how they were made, and their code and .blend files', zh: '每一类里最好的作品、它们是怎么做的，以及源码和 .blend 文件' },
   { repo: 'canvas-cowork', en: 'Flowith in Claude Code, Codex and other agents', zh: '在 Claude Code、Codex 等 Agent 里用 Flowith' },
   { repo: 'OpenShanshui', en: 'Open-source 3D ink landscape in Blender Python', zh: '开源 3D 山水，Blender Python 搭建' },
   { repo: 'vibe-puppet', en: 'One picture becomes a whole character IP', zh: '一张图变成一整套角色 IP' },
@@ -339,6 +345,7 @@ function readme(lang) {
   out.push(t.rebuildIntro(k) + '\n');
   out.push(workTable(rebuildList.slice(0, 12), lang, { category: false }) + '\n');
   out.push(`[${t.rebuildAll(k)}](cases/rebuild${sfx}.md)\n`);
+  out.push(t.universe((slug) => universe(lang, slug)) + '\n');
 
   out.push(`<a id="stacks"></a>\n## 🧱 ${t.stacks}\n`);
   out.push(t.stacksIntro + '\n');
@@ -371,7 +378,7 @@ function readme(lang) {
   out.push(`<a id="make"></a>\n`);
   out.push(studio(lang));
   out.push(`## ${t.more}\n`);
-  out.push(MORE.map((m) => `- [${m.repo}](https://github.com/flowith-ai/${m.repo}): ${m[lang]}`).join('\n') + '\n');
+  out.push(MORE.map((m) => `- [${m.name || m.repo}](${m.url ? m.url(lang) : `https://github.com/flowith-ai/${m.repo}`}): ${m[lang]}`).join('\n') + '\n');
   out.push(`---\n\n${t.footer.replace('FLOWITH', flowithUrl('/', 'footer'))}\n`);
   return out.join('\n');
 }
@@ -707,6 +714,7 @@ function llmsTxt() {
     `- [Ready to rebuild](${RAW}/cases/rebuild.md): every work with code, a demo, a prompt or a recipe`,
     `- [What the works tell us](${RAW}/INSIGHTS.md): one-prompt works, build times, effort settings, stacks and where the views go, computed from the data`,
     `- [README](${RAW}/README.md): the 60 hottest, with covers`,
+    `- [What people make with GPT-6.3 Astra](${universe('en', 'gpt-6-3-astra')}.md): the best of them on OpenUniverse, what each does well and how it was made`,
     `- [Resources](${RAW}/RESOURCES.md): every resource, described`,
     `- [How the list is kept](${RAW}/CONTRIBUTING.md): what gets in, quotes, credit and takedowns`,
   ];
